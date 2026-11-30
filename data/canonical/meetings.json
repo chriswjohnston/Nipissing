@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "source": "https://nipissingtownship.com/council/council-meeting-dates-agendas-minutes/",
   "meetings": [
     {
@@ -23,13 +23,14 @@
       "meeting_type": "Regular",
       "agenda_url": "https://nipissingtownship.com/wp-content/uploads/2026/11/Agenda-December-1-2026.pdf",
       "minutes_url": null,
-      "package_url": null,
+      "package_url": "https://nipissingtownship.com/wp-content/uploads/2026/11/Agenda-Package-December-1-2026.pdf",
       "extra_docs": [],
       "title": "",
       "video_url": null,
       "summary": null,
       "cancelled": false,
-      "agenda_archived": "files/archive/meetings/2026/Agenda-December-1-2026__87e01139.pdf"
+      "agenda_archived": "files/archive/meetings/2026/Agenda-December-1-2026__87e01139.pdf",
+      "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/Agenda-Package-December-1-2026__dd11f0d4.pdf"
     },
     {
       "date": "2026-11-26",

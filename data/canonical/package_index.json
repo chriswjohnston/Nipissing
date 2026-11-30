@@ -10133,6 +10133,342 @@
    ],
    "version": 1,
    "read": "2026-11-16"
+  },
+  "2026-12-01": {
+   "package": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/Agenda-Package-December-1-2026__dd11f0d4.pdf",
+   "pages": 152,
+   "items": [
+    {
+     "kind": "agenda",
+     "title": "Agenda",
+     "pages": [
+      1,
+      1
+     ]
+    },
+    {
+     "kind": "minutes",
+     "title": "MINUTES TOWNSHIP OF NIPISSING Tuesday, November 17, 2026 The inaugural meeting and regular meeting of the Township of Ni",
+     "pages": [
+      2,
+      5
+     ]
+    },
+    {
+     "kind": "resolution",
+     "number": null,
+     "title": "the 2027 Council meeting dates shall be as follows: January 5, 2027 January 19, 2027 February 2, 2027 February 16, 2027 March 9, 2027 March 23, 2027 April 6, 20",
+     "pages": [
+      6,
+      6
+     ]
+    },
+    {
+     "kind": "resolution",
+     "number": null,
+     "title": "we authorize the Township Office to close on Wednesday, December 9\" to allow for Staff to attend annual Health and Safety Training. For Against YEMM BARTON FOOT",
+     "pages": [
+      7,
+      7
+     ]
+    },
+    {
+     "kind": "resolution",
+     "number": null,
+     "title": "we authorize the following Holiday Hours for 2026: Township Office Thursday, December 24\" close at 12:00 p.m. (noon) Friday, December 25\" closed Monday, Decembe",
+     "pages": [
+      8,
+      8
+     ]
+    },
+    {
+     "kind": "resolution",
+     "number": null,
+     "title": "Section 13.(3) of the Emergency Management and Civil Protection Act, R.S.O. 1990, c. E. 9. (the “Emergency Management and Civil Protection Act”) provides that t",
+     "pages": [
+      9,
+      9
+     ]
+    },
+    {
+     "kind": "resolution",
+     "number": null,
+     "title": "the Township of Nipissing purchases and issues mobile devices including cell phones and laptop computers to Council and staff members; AND WHEREAS a policy is r",
+     "pages": [
+      10,
+      10
+     ]
+    },
+    {
+     "kind": "resolution",
+     "number": null,
+     "title": "require access to a cell phone/mobile device, including laptop computers, and to ensure that the use of the same is authorized, monitored and represents an appr",
+     "pages": [
+      11,
+      16
+     ],
+     "papers": [
+      12,
+      16
+     ]
+    },
+    {
+     "kind": "resolution",
+     "number": null,
+     "title": "the Municipal Elections Act, 1996, 12.1(3) provides that within 90 days after voting day in a regular election, the clerk shall prepare a report about the ident",
+     "pages": [
+      17,
+      20
+     ],
+     "papers": [
+      18,
+      20
+     ]
+    },
+    {
+     "kind": "resolution",
+     "number": null,
+     "title": "the Township of Nipissing advertised vacancies on the Recreation Committee (2) and the Cemetery Committee (2); NOW THEREFORE Council has received letters of int",
+     "pages": [
+      21,
+      21
+     ]
+    },
+    {
+     "kind": "resolution",
+     "number": null,
+     "title": "the Township of Nipissing is included in the District of Parry Sound Northeast group for the appointment of a representative to the North Bay Parry Sound Distri",
+     "pages": [
+      22,
+      25
+     ],
+     "papers": [
+      23,
+      25
+     ]
+    },
+    {
+     "kind": "resolution",
+     "number": null,
+     "title": "we authorize the Municipal Administrator-Clerk-Treasurer and sen, the Rural Ontario Municipal Association meeting in Toronto, January 24 to For Against YEMM BAR",
+     "pages": [
+      26,
+      26
+     ]
+    },
+    {
+     "kind": "resolution",
+     "number": null,
+     "title": "the Province of Ontario has introduced Bill 140, the Building Ontario Faster Act, 2026, which proposes significant legislative changes affecting municipalities,",
+     "pages": [
+      27,
+      72
+     ],
+     "papers": [
+      28,
+      72
+     ]
+    },
+    {
+     "kind": "report",
+     "pages": [
+      73,
+      78
+     ]
+    },
+    {
+     "kind": "report",
+     "pages": [
+      79,
+      79
+     ]
+    },
+    {
+     "kind": "minutes",
+     "title": "MINUTES TOWNSHIP OF NIPISSING Tuesday, February 20, 2024 A regular meeting of the Township of Nipissing Council was held",
+     "pages": [
+      80,
+      82
+     ]
+    },
+    {
+     "kind": "bylaw",
+     "number": "2024-10",
+     "title": "to Amend By-Law Number 2022-34, cited as the “Procedural By-Law” to update the public notice guidelines for meetings. WHEREAS the Township of Nipissing Council ",
+     "pages": [
+      83,
+      83
+     ]
+    },
+    {
+     "kind": "bylaw",
+     "number": "2024-11",
+     "title": "to Amend By-Law Number 2021-50, to regulate the parking of vehicles within the Corporation of the Township of Nipissing. WHEREAS the Township of Nipissing Counc",
+     "pages": [
+      84,
+      84
+     ]
+    },
+    {
+     "kind": "report",
+     "title": "Parking Concerns along Birchgrove Drive",
+     "from": "Kris Croskery-Hodgins, Municipal Administrator",
+     "date": "February 22, 2024",
+     "pages": [
+      85,
+      85
+     ]
+    },
+    {
+     "kind": "report",
+     "title": "Investigation Results — Non-Compliant Zoning Uses of Link’s Beach",
+     "from": "Kris Croskery-Hodgins, Municipal Administrator",
+     "date": "February 22, 2024",
+     "pages": [
+      86,
+      87
+     ]
+    },
+    {
+     "kind": "minutes",
+     "title": "MINUTES TOWNSHIP OF NIPISSING Tuesday, March 5, 2024 A regular meeting of the Township of Nipissing Council was held on",
+     "pages": [
+      88,
+      90
+     ]
+    },
+    {
+     "kind": "minutes",
+     "title": "MINUTES TOWNSHIP OF NIPISSING Tuesday, March 19, 2024 A regular meeting of the Township of Nipissing Council was held on",
+     "pages": [
+      91,
+      95
+     ]
+    },
+    {
+     "kind": "minutes",
+     "title": "MINUTES TOWNSHIP OF NIPISSING COMMITTEE OF ADJUSTMENT May 13, 2025 A meeting of the Township of Nipissing Committee of A",
+     "pages": [
+      96,
+      100
+     ]
+    },
+    {
+     "kind": "minutes",
+     "title": "MINUTES TOWNSHIP OF NIPISSING Tuesday, February 3, 2026 A regular meeting of the Township of Nipissing Council was held",
+     "pages": [
+      101,
+      103
+     ]
+    },
+    {
+     "kind": "bylaw",
+     "number": "2026-04",
+     "title": "to Amend Consolidated By-Law Number 2021-50, to regulate the parking of vehicles within the Corporation of the Township of Nipissing. ‘WHEREAS the Township of N",
+     "pages": [
+      104,
+      105
+     ]
+    },
+    {
+     "kind": "bylaw",
+     "number": "2026-26",
+     "title": "to Amend By-Law Number 2022-34, cited as the “Procedural By-Law” to update the public notice guidelines for meetings. WHEREAS the Township of Nipissing Council ",
+     "pages": [
+      106,
+      106
+     ]
+    },
+    {
+     "kind": "minutes",
+     "title": "MINUTES TOWNSHIP OF NIPISSING Thursday, August 20, 2026 A special meeting of the Township of Nipissing Council was held",
+     "pages": [
+      107,
+      108
+     ]
+    },
+    {
+     "kind": "minutes",
+     "title": "MINUTES TOWNSHIP OF NIPISSING Tuesday, October 6, 2026 A regular meeting of the Township of Nipissing Council was held o",
+     "pages": [
+      109,
+      111
+     ]
+    },
+    {
+     "kind": "minutes",
+     "title": "MINUTES TOWNSHIP OF NIPISSING Tuesday, October 20, 2026 A regular meeting of the Township of Nipissing Council was held",
+     "pages": [
+      112,
+      118
+     ]
+    },
+    {
+     "kind": "resolution",
+     "number": null,
+     "title": "we pass By-Law Number 2026-43, being a By-Law to amend Zoning By-Law 2020-20, as amended; To implement zoning amendments on 1036 Birchgrove Road, Part 1 on Plan",
+     "pages": [
+      119,
+      119
+     ]
+    },
+    {
+     "kind": "bylaw",
+     "number": "2026-43",
+     "title": "to Amend Zoning By-law 2020-20, as amended” WHEREAS the Corporation of the Township of Nipissing has received an application to amend Zoning By-law 2020-20 as a",
+     "pages": [
+      120,
+      121
+     ]
+    },
+    {
+     "kind": "bylaw",
+     "number": "2026-44",
+     "title": "to establish the remuneration and payment of expenses to members of Council. WHEREAS the Municipal Act, 2001, S.0. 2001, C. 25, Sections 283 and 284 provides th",
+     "pages": [
+      122,
+      123
+     ]
+    },
+    {
+     "kind": "resolution",
+     "number": null,
+     "title": "we pass By-Law Number 2026-45, being a By-Law to amend the Remuneration Schedule in the Township of Nipissing Pay Equity Plan. Read a first, second and third ti",
+     "pages": [
+      124,
+      124
+     ]
+    },
+    {
+     "kind": "bylaw",
+     "number": "2026-45",
+     "title": "to amend the Remuneration Schedule in the Township of Nipissing Pay Equity Plan. WHEREAS a Pay Equity Plan was adopted by Council; AND WHEREAS it is necessary t",
+     "pages": [
+      125,
+      150
+     ]
+    },
+    {
+     "kind": "resolution",
+     "number": null,
+     "title": "we receive the correspondence report as presented. For Against YEMM BARTON FOOTE MAHONEY RENNETTE Carried Mayor: Dave Yemm",
+     "pages": [
+      151,
+      151
+     ]
+    },
+    {
+     "kind": "resolution",
+     "number": null,
+     "title": "the statement of accounts dated: November 21, 23, and 25, 2026 Totaling $77,451.45 be approved. For Against YEMM BARTON FOOTE MAHONEY RENNETTE Carried Mayor: Da",
+     "pages": [
+      152,
+      152
+     ]
+    }
+   ],
+   "version": 1,
+   "read": "2026-11-30"
   }
  }
 }

@@ -1887,6 +1887,10 @@
       "date": "2026-12-01",
       "date_source": "filename+pdf",
       "archived": "files/archive/boards/adjustment/2026/AGENDA-December-1-2026-COA-1__3b83110a.pdf"
+    },
+    "https://nipissingtownship.com/wp-content/uploads/2026/11/Agenda-Package-December-1-2026.pdf": {
+      "status": "not-coa",
+      "checked": "2026-11-30"
     }
   },
   "meta": {
