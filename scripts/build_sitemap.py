@@ -30,6 +30,7 @@ def load(name: str, default):
 def main() -> None:
     urls = []   # (path, lastmod or None, priority)
     for page, pr in [("", "1.0"), ("council.html", "0.9"), ("laws.html", "0.9"), ("decisions.html", "0.9"),
+                     ("notices.html", "0.8"),
                      ("finances.html", "0.8"), ("terms.html", "0.7"), ("about.html", "0.5")]:
         urls.append((page, TODAY if pr != "0.5" else None, pr))
 
@@ -50,6 +51,10 @@ def main() -> None:
             if m.get("date") and m["date"] <= TODAY and not m.get("cancelled"):
                 special = "&type=Special" if m.get("meeting_type") == "Special" else ""
                 urls.append((f"meeting-detail.html?date={m['date']}&body={quote(b['id'])}{special}", m["date"], "0.4"))
+
+    for n in load("notices.json", {}).get("notices", []):
+        if n.get("slug"):
+            urls.append((f"notice-detail.html?id={quote(n['slug'])}", (n.get("modified") or n.get("date") or "")[:10] or None, "0.5"))
 
     seen, rows = set(), []
     for path, mod, pr in urls:

@@ -73,4 +73,24 @@ check('one video keeps the plain labels, with or without videos[]', () => {
   assert.equal(run(`meetingVideos(undefined)`).length, 0);
 });
 
+check('notice text, excerpts and edited dates', () => {
+  assert.equal(run(`noticeText('<p>Hart&nbsp;Road &amp; Mill St&#8211;closed</p><p>Dec 8</p>')`), 'Hart Road & Mill St–closed Dec 8');
+  const long = run(`noticeExcerpt({ content_html: '<p>' + 'word '.repeat(100) + '</p>' }, 50)`);
+  assert.ok(long.endsWith('…') && long.length <= 52);
+  assert.equal(run(`noticeExcerpt({ content_html: '<p>Short.</p>' })`), 'Short.');
+  assert.equal(run(`noticeEditedDate({ date: '2026-10-01', modified: '2026-10-13T09:00:00' })`), '2026-10-13');
+  assert.equal(run(`noticeEditedDate({ date: '2026-10-01', modified: '2026-10-01T09:05:00' })`), '');
+  assert.equal(run(`noticeEditedDate({ date: '2026-10-01' })`), '');
+});
+
+check('notice documents prefer the archived copy and leave out images', () => {
+  const docs = JSON.parse(JSON.stringify(run(`noticeDocuments({ attachments: [
+    { label: 'Notice', url: 'https://nipissingtownship.com/wp-content/uploads/n.pdf', archived: 'files/archive/notices/2026/n.pdf' },
+    { label: 'Live only', url: 'https://nipissingtownship.com/wp-content/uploads/m.pdf', archived: null },
+    { label: 'Map', url: 'https://nipissingtownship.com/wp-content/uploads/map.PNG' } ] })`)));
+  assert.equal(docs.length, 2);
+  assert.match(docs[0].href, /docs\/files\/archive\/notices\/2026\/n\.pdf$/);
+  assert.equal(docs[1].href, 'https://nipissingtownship.com/wp-content/uploads/m.pdf');
+});
+
 console.log(`shared.js: ${n} checks passed`);
