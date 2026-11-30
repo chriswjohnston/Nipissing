@@ -71,6 +71,7 @@ jobs:
           echo "FAILED_UPDATERS=${failed# }" >> "$GITHUB_ENV"
           # Keep each page's shared.css/shared.js ?v= in step with the files.
           if [ -f scripts/stamp_assets.py ]; then python scripts/stamp_assets.py; fi
+          python scripts/stamp_chrome.py
           python scripts/validate_data.py
       - name: Show canonical data counts
         run: |

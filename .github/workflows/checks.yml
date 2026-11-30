@@ -1,6 +1,7 @@
 name: Checks
 # Runs on every pull request: the document-reading tests, the shared.js
-# checks, the data validation, and that pages load the current shared files.
+# checks, the data validation, and that pages load the current shared files
+# and carry the current header and footer.
 on:
   pull_request:
   workflow_dispatch:
@@ -27,3 +28,5 @@ jobs:
       - name: Pages load the current shared.css / shared.js
         run: |
           if [ -f scripts/stamp_assets.py ]; then python scripts/stamp_assets.py --check; fi
+      - name: Pages carry the current header / footer
+        run: python scripts/stamp_chrome.py --check
