@@ -27,8 +27,9 @@ thing without logging a revision.
 
 Stored per notice:
   id, slug, title, url, date (YYYY-MM-DD, local), published, modified,
-  author, categories, content_html (cleaned), attachments[{label, url,
-  archived}], revisions[], first_captured, last_seen
+  author, categories, content_html (cleaned), image ({url, alt, archived}:
+  the post's featured image, the thumbnail on the township's news page),
+  attachments[{label, url, archived}], revisions[], first_captured, last_seen
 """
 
 from __future__ import annotations
@@ -115,7 +116,7 @@ def fetch_posts() -> Optional[List[Dict[str, Any]]]:
     page = 1
     while page <= 20:
         try:
-            r = requests.get(API, params={"per_page": 100, "page": page, "_embed": "author,wp:term",
+            r = requests.get(API, params={"per_page": 100, "page": page, "_embed": "author,wp:term,wp:featuredmedia",
                                           "orderby": "date", "order": "desc"},
                              headers=HEADERS, timeout=60)
         except requests.RequestException as e:
@@ -149,6 +150,10 @@ def to_record(post: Dict[str, Any]) -> Dict[str, Any]:
     terms = [t for group in (emb.get("wp:term") or []) for t in (group or [])
              if t.get("taxonomy") == "category"]
     published = post.get("date") or ""
+    image = None
+    media = (emb.get("wp:featuredmedia") or [None])[0]
+    if isinstance(media, dict) and media.get("source_url"):
+        image = {"url": media["source_url"], "alt": plain(media.get("alt_text") or ""), "archived": None}
     return {
         "id": post.get("id"),
         "slug": post.get("slug") or urlparse(url).path.strip("/").split("/")[-1],
@@ -160,6 +165,7 @@ def to_record(post: Dict[str, Any]) -> Dict[str, Any]:
         "author": (authors[0].get("name") if authors and isinstance(authors[0], dict) else None),
         "categories": [t.get("name") for t in terms if t.get("name")],
         "content_html": clean_html((post.get("content") or {}).get("rendered", ""), url),
+        "image": image,
     }
 
 
@@ -239,6 +245,15 @@ def keep_attachments(rec: Dict[str, Any]) -> None:
     rec["attachments"] = out
 
 
+def keep_image(rec: Dict[str, Any]) -> None:
+    """Copy a notice's featured image (its thumbnail on the news page)."""
+    img = rec.get("image")
+    if not img or not img.get("url"):
+        return
+    if not img.get("archived") or not (archive.DOCS_DIR / img["archived"]).exists():
+        img["archived"] = save_file(img["url"], (rec.get("date") or "")[:4])
+
+
 # ── merging ───────────────────────────────────────────────────────────────────
 
 def merge(stored: List[Dict[str, Any]], fresh: List[Dict[str, Any]]) -> Dict[str, int]:
@@ -271,6 +286,9 @@ def merge(stored: List[Dict[str, Any]], fresh: List[Dict[str, Any]]) -> Dict[str
             stats["unchanged"] += 1
         for k in ("id", "title", "url", "date", "published", "modified", "content_html"):
             old[k] = rec[k]
+        # The thumbnail is not part of the wording, so changing it is not an edit.
+        if rec["image"] and not (old.get("image") and old["image"].get("url") == rec["image"]["url"]):
+            old["image"] = rec["image"]
         old["author"] = rec["author"] or old.get("author")
         old["categories"] = rec["categories"] or old.get("categories") or []
     return stats
@@ -318,6 +336,7 @@ def main() -> int:
     for n in data["notices"]:
         if n.get("slug") in live or n.get("seed"):
             keep_attachments(n)
+            keep_image(n)
     save(data)
     gone = sum(1 for n in data["notices"] if n.get("slug") not in live)
     print(f"  {len(fresh)} on the township site: {stats['new']} new, {stats['edited']} edited, "

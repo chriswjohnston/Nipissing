@@ -16,11 +16,12 @@ import update_notices as un  # noqa: E402
 
 
 def post(id_=1, slug="road-closure", title="Road closure", date="2026-11-01T09:00:00",
-         modified="2026-11-01T09:00:00", content="<p>Hart Road is closed.</p>"):
+         modified="2026-11-01T09:00:00", content="<p>Hart Road is closed.</p>", image=None):
+    extra = {"wp:featuredmedia": [image]} if image else {}
     return {"id": id_, "slug": slug, "link": f"https://nipissingtownship.com/{slug}/", "date": date,
             "modified": modified, "title": {"rendered": title}, "content": {"rendered": content},
             "_embedded": {"author": [{"name": "Clerk"}],
-                          "wp:term": [[{"taxonomy": "category", "name": "Notices"}]]}}
+                          "wp:term": [[{"taxonomy": "category", "name": "Notices"}]], **extra}}
 
 
 def rec(**kw):
@@ -110,6 +111,39 @@ class Keeping(unittest.TestCase):
         self.assertEqual(stored[0]["revisions"], [])
 
 
+PINES = {"source_url": "https://nipissingtownship.com/wp-content/uploads/2026/11/Pines.png", "alt_text": "The Pines"}
+
+
+class Thumbnails(unittest.TestCase):
+    def test_featured_image_is_read(self):
+        r = rec(image=PINES)
+        self.assertEqual(r["image"], {"url": PINES["source_url"], "alt": "The Pines", "archived": None})
+
+    def test_no_image_or_an_error_object_means_none(self):
+        self.assertIsNone(rec()["image"])
+        self.assertIsNone(rec(image={"code": "rest_forbidden", "message": "no"})["image"])
+
+    def test_adding_a_thumbnail_later_is_not_an_edit(self):
+        stored = []
+        merged(stored, post())
+        stats = merged(stored, post(image=PINES))
+        self.assertEqual((stats["edited"], len(stored[0]["revisions"])), (0, 0))
+        self.assertEqual(stored[0]["image"]["url"], PINES["source_url"])
+
+    def test_saved_copy_is_not_lost_on_the_next_run(self):
+        stored = []
+        merged(stored, post(image=PINES))
+        stored[0]["image"]["archived"] = "files/archive/notices/2026/Pines.png"
+        merged(stored, post(image=PINES))
+        self.assertEqual(stored[0]["image"]["archived"], "files/archive/notices/2026/Pines.png")
+
+    def test_a_notice_keeps_its_thumbnail_after_the_township_drops_it(self):
+        stored = []
+        merged(stored, post(image=PINES))
+        merged(stored, post())
+        self.assertEqual(stored[0]["image"]["url"], PINES["source_url"])
+
+
 class Documents(unittest.TestCase):
     def test_which_links_are_kept(self):
         self.assertTrue(un.wanted("https://nipissingtownship.com/wp-content/uploads/2026/11/Notice.pdf"))
@@ -158,6 +192,12 @@ class Run(unittest.TestCase):
         self.assertEqual(set(notes), {"a", "b"})
         self.assertEqual(notes["a"]["attachments"][0]["url"], pdf)
         self.assertTrue(notes["a"]["attachments"][0]["archived"])
+
+    def test_featured_image_is_copied(self):
+        un.save_file = lambda url, year: f"files/archive/notices/{year}/thumb.png"
+        un.requests.get = lambda *a, **k: FakeResponse(200, [post(1, "a", image=PINES)])
+        un.main()
+        self.assertEqual(self.stored()[0]["image"]["archived"], "files/archive/notices/2026/thumb.png")
 
     def test_unreachable_site_keeps_everything(self):
         un.requests.get = lambda *a, **k: FakeResponse(200, [post(1, "a")])
