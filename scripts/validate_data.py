@@ -35,6 +35,7 @@ MEETINGS_FILE = CANONICAL_DIR / "meetings.json"
 BYLAWS_FILE = CANONICAL_DIR / "bylaws.json"
 RESOLUTIONS_FILE = CANONICAL_DIR / "resolutions.json"
 BOARDS_FILE = CANONICAL_DIR / "boards.json"
+NOTICES_FILE = CANONICAL_DIR / "notices.json"
 
 
 errors: List[str] = []
@@ -320,6 +321,34 @@ def validate_boards(payload: Dict[str, Any]) -> None:
     dupes(all_board_keys, "board meetings (board_id, date, meeting_type)")
 
 
+def validate_notices(payload: Dict[str, Any]) -> None:
+    """Notices the township posted to its news page (update_notices.py)."""
+    notices = expect_list(expect_dict(payload, "notices").get("notices"), "notices")
+    slugs = []
+    for n in notices:
+        if not isinstance(n, dict):
+            err("notices entry must be an object")
+            continue
+        slug = n.get("slug")
+        if not slug or not n.get("title") or not n.get("url"):
+            err(f"notice {slug or n.get('title') or '?'} needs a slug, title and url")
+            continue
+        slugs.append((slug,))
+        if not parse_iso_date(str(n.get("date") or "")):
+            err(f"notice {slug} has a missing or invalid date")
+        if not n.get("content_html") and not n.get("seed"):
+            warn(f"notice {slug} has no saved text")
+        for rev in n.get("revisions") or []:
+            if not isinstance(rev, dict) or "content_html" not in rev:
+                err(f"notice {slug} has a malformed earlier version")
+        for att in n.get("attachments") or []:
+            if not isinstance(att, dict) or not att.get("url"):
+                err(f"notice {slug} has an attachment without a url")
+            elif att.get("archived"):
+                validate_docs_reference(att["archived"], f"notice {slug} attachment")
+    dupes(slugs, "notice slug")
+
+
 def main() -> int:
     meetings_payload = expect_dict(load_json(MEETINGS_FILE), "meetings.json")
     bylaws_payload = expect_dict(load_json(BYLAWS_FILE), "bylaws.json")
@@ -331,6 +360,7 @@ def main() -> int:
     bylaw_numbers = {b.get("number") for b in bylaws if isinstance(b, dict) and b.get("number")}
     validate_resolutions(resolutions_payload, bylaw_numbers)
     validate_boards(boards_payload)
+    validate_notices(load_json(NOTICES_FILE) if NOTICES_FILE.exists() else {"notices": []})
 
     print("Validation summary")
     print(f"  errors: {len(errors)}")

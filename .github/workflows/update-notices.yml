@@ -1,0 +1,55 @@
+name: Update notices
+# The township removes notices from its news page, so this saves each one as it
+# appears. It only reads one small JSON feed, so it can run often. Run it by
+# hand from the Actions tab any time ("Run workflow").
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 */6 * * *"
+permissions:
+  contents: write
+# Its own queue: it only writes notices.json and the notices archive, so it
+# never has to wait for the daily record update.
+concurrency:
+  group: update-notices
+  cancel-in-progress: false
+jobs:
+  update-notices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4
+      - name: Check the township site is up
+        id: up
+        run: |
+          if curl -sS -o /dev/null --max-time 25 -A "Mozilla/5.0" --fail https://nipissingtownship.com/news/; then
+            echo "up=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning title=Township website unreachable::Skipping this run; stored notices kept. It resumes automatically when the site is back."
+            echo "up=0" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Save new and changed notices
+        if: steps.up.outputs.up == '1'
+        run: python scripts/update_notices.py
+      - name: Validate
+        if: steps.up.outputs.up == '1'
+        run: python scripts/validate_data.py
+      - name: Commit
+        if: steps.up.outputs.up == '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for p in data/canonical/notices.json data/runtime/archive_misses.json docs/files/archive/notices; do
+            [ -e "$p" ] && git add -A -- "$p"
+          done
+          git diff --cached --quiet || git commit -m "Auto-update notices"
+          # If main changed meanwhile, keep both; where the same lines changed,
+          # this run's fresh data wins.
+          git pull --rebase -X theirs origin main
+          git push

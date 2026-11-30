@@ -638,3 +638,21 @@ a.amend-mark:hover{text-decoration:underline}
   .law-page .print-foot{margin-top:16pt;padding-top:6pt;border-top:.75pt solid #000;font-family:var(--sans);font-size:8.5pt;color:#333}
   .law-page a{color:#000}
 }
+/* Notices */
+.notice-list{list-style:none;border-top:2px solid var(--ink);margin-bottom:36px}
+.notice-item{display:grid;grid-template-columns:136px minmax(0,1fr);gap:4px 24px;padding:16px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.notice-date{font-size:15px;font-weight:600;color:var(--muted)}
+.notice-title{font-family:var(--serif);font-size:20px;font-weight:600;line-height:1.3}
+.notice-title a{color:var(--ink);text-decoration:none}
+.notice-title a:hover{color:var(--ledger);text-decoration:underline}
+.notice-excerpt{margin-top:6px;color:var(--ink-2);max-width:68ch}
+.notice-meta{margin-top:8px;display:flex;flex-wrap:wrap;gap:2px 16px;font-size:14.5px;color:var(--muted)}
+.notice-body table{border-collapse:collapse;margin:14px 0;font-family:var(--sans);font-size:16px;max-width:100%;display:block;overflow-x:auto}
+.notice-body th,.notice-body td{border:1px solid var(--rule);padding:6px 10px;text-align:left;vertical-align:top}
+.notice-body img{max-width:100%;height:auto;margin:14px 0}
+.notice-body a{overflow-wrap:anywhere}
+.notice-pending{color:var(--muted);font-family:var(--sans);font-size:16px}
+.notice-version{padding:16px 0;border-top:1px solid var(--rule)}
+.notice-version h3{font-family:var(--sans);font-size:15px;font-weight:700;color:var(--ink);margin:0 0 4px}
+@media (max-width:640px){.notice-item{grid-template-columns:minmax(0,1fr)}}
+.page-head.notice-head h1{max-width:34ch}
