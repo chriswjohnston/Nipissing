@@ -299,6 +299,22 @@ function termHtml(t){
     </section>`);
   }
 
+  // Every other plan the township has posted that covers part of this term
+  // (accessibility, asset management, energy, community safety). The
+  // strategic plan has its own section above.
+  const t0 = Number(t.start.slice(0, 4)), t1 = Number(t.end.slice(0, 4));
+  const others = PLANS.filter(p => p.kind !== 'Strategic plan' && p.from && p.from <= t1 && (p.to || p.from) >= t0)
+    .sort((a, b) => a.kind.localeCompare(b.kind) || b.from - a.from);
+  if (others.length) {
+    parts.push(`<section class="filed" aria-labelledby="plans-on-file">
+      <h2 class="filed-tab" id="plans-on-file">Other plans on file</h2>
+      <div class="filed-body">
+        <ul class="mini-list">${others.map(p => `<li><strong><a href="${escHtml(p.archived ? archivedUrl(p.archived) : p.url)}" target="_blank" rel="noopener">${escHtml(p.title.replace(/\s+/g, ' '))}</a></strong><span>${escHtml(p.kind)}, ${escHtml(p.to && p.to !== p.from ? p.from + '\u2013' + p.to : String(p.from))}</span></li>`).join('')}</ul>
+        <p class="docs-key">Plans posted on the township’s Strategies &amp; Plans page that cover part of this term. A copy of each is kept here, in case the township page changes.</p>
+      </div>
+    </section>`);
+  }
+
   if (!hasRecords) return parts.join('');
 
   parts.push(`<section class="term-section" aria-labelledby="not-carried-title" id="not-carried">
