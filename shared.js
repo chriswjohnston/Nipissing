@@ -144,6 +144,49 @@ function meetingVideos(meeting) {
   }));
 }
 
+// --- Notices -------------------------------------------------------------------
+// Notices the township posted to its news page, kept as a running history
+// (data/canonical/notices.json). A notice is never removed from the record,
+// even after the township takes it down.
+async function loadNotices() {
+  const payload = await fetchJsonCandidates(['data/canonical/notices.json']);
+  const list = Array.isArray(payload?.notices) ? payload.notices : [];
+  const key = n => String(n.published || n.date || '');
+  return list.filter(n => n && n.slug && n.title).sort((a, b) => key(b).localeCompare(key(a)));
+}
+
+// Plain text of a notice's cleaned HTML, for search and list excerpts.
+function noticeText(html) {
+  return String(html || '')
+    .replace(/<\s*(br|\/p|\/li|\/h[1-6]|\/tr)\b[^>]*>/gi, ' ')
+    .replace(/<[^>]*>/g, '')
+    .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function noticeExcerpt(notice, max = 220) {
+  const t = noticeText(notice?.content_html);
+  if (t.length <= max) return t;
+  return t.slice(0, max).replace(/\s+\S*$/, '') + '…';
+}
+
+// Documents a notice links to (images show inline, so they are not listed).
+// Archived copy first, the township's own link as fallback.
+function noticeDocuments(notice) {
+  return (notice?.attachments || [])
+    .filter(a => a && a.url && !/\.(png|jpe?g|gif|webp)(\?|$)/i.test(a.url))
+    .map(a => ({ label: a.label || a.url.split('/').pop(), href: (a.archived && archivedUrl(a.archived)) || a.url }));
+}
+
+// The day a notice was last edited, when that is after the day it was posted.
+function noticeEditedDate(notice) {
+  const day = String(notice?.modified || '').slice(0, 10);
+  return day && day > String(notice?.date || '') ? day : '';
+}
+
 // Links to a meeting's documents for list rows. Plain text links.
 function meetingDocPills(meeting) {
   const pills = [];
