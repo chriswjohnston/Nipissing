@@ -12,6 +12,13 @@ Each cached video records:
   title_date (date parsed from the title, or null), body (see classify_body),
   special (True if "special" is in the title)
 
+A meeting can have more than one recording: closed session stops the stream
+and the Township starts a new one when it reopens. The first video stays in
+video_url (so list pages keep one "Video" link) and every recording, in order,
+is listed in videos[] whenever there is more than one. Matching only ever
+ADDS recordings; nothing already attached is removed. They are listed in
+upload order, so video_url is the earliest recording.
+
 Two ways a video gets matched to a meeting:
   1. Labelled: body known from the title, and title_date equals the meeting date.
   2. Unlabelled fallback (boards only): titles like
@@ -284,21 +291,67 @@ def unlabelled(cache: Dict[str, Dict[str, Any]]) -> Dict[str, List[Dict[str, Any
     return out
 
 
+def attached_urls(m: Dict[str, Any]) -> List[str]:
+    """Every video URL already on a meeting, primary first, no duplicates."""
+    urls = [m["video_url"]] if m.get("video_url") else []
+    urls += [v.get("url") for v in (m.get("videos") or []) if v.get("url")]
+    return list(dict.fromkeys(urls))
+
+
+def add_videos(m: Dict[str, Any], vids: List[Dict[str, Any]],
+               by_url: Optional[Dict[str, Dict[str, Any]]] = None) -> int:
+    """
+    Attach cache records `vids` to meeting `m` as additional recordings.
+    Videos already on the meeting are skipped. All recordings are then listed in
+    upload order (earliest first; legacy links with no known upload time stay
+    in front), which is the order the meeting ran: part 1 before closed
+    session, part 2 after. video_url always points at the first one, and
+    videos[] is only written once there are two or more.
+    `by_url` is the cache keyed by URL, used for titles and upload times.
+    Returns how many videos were added.
+    """
+    have = attached_urls(m)
+    new = list({v["url"]: v for v in vids if v["url"] not in have}.values())
+    if not new:
+        return 0
+    by_url = by_url or {}
+    known = {v.get("url"): v for v in (m.get("videos") or [])}
+    known.update({v["url"]: v for v in new})
+
+    def info(url: str) -> Dict[str, Any]:
+        return {**(by_url.get(url) or {}), **(known.get(url) or {})}
+
+    def order(url: str):
+        pub = info(url).get("published")
+        return (pub is not None, pub or "")
+
+    urls = sorted(have + [v["url"] for v in new], key=order)   # stable
+    entries = [{"url": u, "title": info(u).get("title", "")} for u in urls]
+    m["video_url"] = entries[0]["url"]
+    if len(entries) > 1:
+        m["videos"] = entries
+    return len(new)
+
+
 def attach_labelled(meetings: List[Dict[str, Any]], cache: Dict[str, Dict[str, Any]],
                     body: str) -> int:
     """
-    Fill empty video_url on meetings from title-labelled videos for `body`.
-    Never overwrites an existing link; skips cancelled meetings. When a Regular
-    and a Special meeting share a date, matches on the 'special' flag.
-    Returns the number of meetings filled.
+    Attach title-labelled videos for `body` to meetings: fill an empty
+    video_url, and add any further recordings of the same meeting (a stream
+    that stopped for closed session and restarted) to a meeting that already
+    has one. Never removes a link; skips cancelled meetings. When
+    a Regular and a Special meeting share a date, matches on the 'special'
+    flag. A video already on another meeting of this body is left there.
+    Returns the number of meetings that gained a video.
     """
     by_date = labelled(cache, body)
-    used = {m.get("video_url") for m in meetings if m.get("video_url")}
-    filled = 0
+    by_url = {v["url"]: v for v in cache.values() if v.get("url")}
+    claimed = {u for m in meetings for u in attached_urls(m)}
+    changed = 0
     for m in meetings:
-        if m.get("video_url") or m.get("cancelled"):
+        if m.get("cancelled"):
             continue
-        candidates = [v for v in by_date.get(m.get("date"), []) if v["url"] not in used]
+        candidates = [v for v in by_date.get(m.get("date"), []) if v["url"] not in claimed]
         if not candidates:
             continue
         same_day = sum(1 for x in meetings if x.get("date") == m.get("date"))
@@ -307,18 +360,18 @@ def attach_labelled(meetings: List[Dict[str, Any]], cache: Dict[str, Dict[str, A
             candidates = [v for v in candidates if bool(v.get("special")) == want_special]
         if not candidates:
             continue
-        # Several uploads for one meeting (live stream + re-upload, or a
-        # stream that restarted): use the earliest, keep them all in videos[].
-        candidates.sort(key=lambda v: v.get("published") or "9999")
-        m["video_url"] = candidates[0]["url"]
-        if len(candidates) > 1:
-            m["videos"] = [{"url": v["url"], "title": v.get("title", "")} for v in candidates]
-        used.update(v["url"] for v in candidates)
-        filled += 1
-        extra = f" (+{len(candidates) - 1} more part/upload)" if len(candidates) > 1 else ""
-        print(f"  video attached ({body}): {m['date']} {m.get('meeting_type', '')}{extra}")
-    print(f"  {filled} {body} meeting(s) gained a video")
-    return filled
+        first = not m.get("video_url")
+        added = add_videos(m, candidates, by_url)
+        if not added:
+            continue
+        claimed.update(v["url"] for v in candidates)
+        changed += 1
+        what = "video attached" if first else "extra recording added"
+        total = len(attached_urls(m))
+        print(f"  {what} ({body}): {m['date']} {m.get('meeting_type', '')} "
+              f"({total} recording{'s' if total != 1 else ''})")
+    print(f"  {changed} {body} meeting(s) gained a video")
+    return changed
 
 
 def attach_unlabelled(meetings_by_body: Dict[str, List[Dict[str, Any]]],
@@ -332,8 +385,7 @@ def attach_unlabelled(meetings_by_body: Dict[str, List[Dict[str, Any]]],
     Anything ambiguous is logged and left alone.
     """
     council_dates = council_dates or set()
-    used = {m.get("video_url") for ms in meetings_by_body.values()
-            for m in ms if m.get("video_url")}
+    used = {u for ms in meetings_by_body.values() for m in ms for u in attached_urls(m)}
     filled = 0
     for day, vids in sorted(unlabelled(cache).items()):
         vids = [v for v in vids if v["url"] not in used]

@@ -146,6 +146,17 @@ def validate_meetings(payload: Dict[str, Any]) -> List[Dict[str, Any]]:
             if value:
                 validate_docs_reference(value, f"meeting {date_val} field {field}")
 
+        videos = m.get("videos")
+        if videos is not None:
+            if not isinstance(videos, list) or len(videos) < 2:
+                err(f"meeting {date_val} videos must be a list of 2+ recordings (use video_url alone for one)")
+            else:
+                urls = [v.get("url") if isinstance(v, dict) else None for v in videos]
+                if not all(urls) or len(set(urls)) != len(urls):
+                    err(f"meeting {date_val} videos must each have a distinct url")
+                elif m.get("video_url") != urls[0]:
+                    err(f"meeting {date_val} video_url must be the first entry of videos")
+
         extra_docs = m.get("extra_docs", [])
         if extra_docs is None:
             extra_docs = []

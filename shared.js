@@ -126,6 +126,24 @@ function meetingTagClass(meeting) {
   return 'tag';
 }
 
+// Every recording of a meeting, in the order it ran. When closed session stops
+// the stream and the Township starts a new one, the meeting has two videos:
+// videos[] lists them all (video_url is the first). Older records only have
+// video_url. label is for detail pages, short for compact list rows.
+function meetingVideos(meeting) {
+  const urls = [];
+  const add = u => { if (u && !urls.includes(u)) urls.push(u); };
+  (meeting?.videos || []).forEach(v => add(v && v.url));
+  add(meeting?.video_url);
+  const many = urls.length > 1;
+  return urls.map((url, i) => ({
+    url,
+    label: many ? `Video, part ${i + 1}` : 'Video',
+    short: many ? `Video ${i + 1}` : 'Video',
+    hero: many ? `Watch part ${i + 1}` : 'Watch the video',
+  }));
+}
+
 // Links to a meeting's documents for list rows. Plain text links.
 function meetingDocPills(meeting) {
   const pills = [];
@@ -135,7 +153,7 @@ function meetingDocPills(meeting) {
   if (mu) pills.push(link('Minutes', mu));
   const pu = docUrl(meeting, 'package');
   if (pu) pills.push(link('Package', pu));
-  if (meeting?.video_url) pills.push(link('Video', meeting.video_url));
+  meetingVideos(meeting).forEach(v => pills.push(link(v.short, v.url)));
   return pills.join('');
 }
 

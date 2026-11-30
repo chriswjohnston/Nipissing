@@ -55,4 +55,22 @@ check('dates read as local days', () => {
   assert.equal(run(`fmtDate('')`), '');
 });
 
+check('a meeting streamed in two parts lists both videos in order', () => {
+  const v = JSON.parse(JSON.stringify(run(`meetingVideos({ video_url: 'https://www.youtube.com/watch?v=aaa',
+    videos: [{ url: 'https://www.youtube.com/watch?v=aaa' }, { url: 'https://www.youtube.com/watch?v=bbb' }] })`)));
+  assert.deepEqual(v.map(x => x.url), ['https://www.youtube.com/watch?v=aaa', 'https://www.youtube.com/watch?v=bbb']);
+  assert.deepEqual(v.map(x => x.label), ['Video, part 1', 'Video, part 2']);
+  assert.deepEqual(v.map(x => x.short), ['Video 1', 'Video 2']);
+  assert.deepEqual(v.map(x => x.hero), ['Watch part 1', 'Watch part 2']);
+});
+
+check('one video keeps the plain labels, with or without videos[]', () => {
+  const one = JSON.parse(JSON.stringify(run(`meetingVideos({ video_url: 'https://www.youtube.com/watch?v=aaa' })`)));
+  assert.equal(one.length, 1);
+  assert.deepEqual([one[0].label, one[0].short, one[0].hero], ['Video', 'Video', 'Watch the video']);
+  assert.equal(run(`meetingVideos({ video_url: 'https://www.youtube.com/watch?v=aaa', videos: [{ url: 'https://www.youtube.com/watch?v=aaa' }] })`).length, 1);
+  assert.equal(run(`meetingVideos({ video_url: null })`).length, 0);
+  assert.equal(run(`meetingVideos(undefined)`).length, 0);
+});
+
 console.log(`shared.js: ${n} checks passed`);

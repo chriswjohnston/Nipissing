@@ -15,13 +15,18 @@ names the body and the date. That misses most of the channel's history:
     the body nor the date. The previous fallback only tried boards, never
     council.
 
-Rules, in order, each only ever filling an EMPTY video_url:
+Rules, in order. Nothing already attached is ever removed:
   1. Title names the body and the date            -> exact match
-  2. Title names the body, no date                -> upload day, else the day before
+  2. Title names the body, no date                -> upload day, else the day after
+                                                      (a meeting that already has a
+                                                      video only takes same-day uploads)
   3. Untitled stream                               -> the one meeting (any body)
                                                       held that day, else the day
                                                       before; skipped if more than
                                                       one meeting is open
+Rules 1 and 2 also ADD further recordings to a meeting that already has a video:
+when closed session stops the stream, the Township starts a second one, and both
+belong to the same meeting (videos[] lists them in upload order; video_url is the first).
 External boards (library, health unit, PSDSSAB) are never matched — they are
 not streamed on the township channel. Reads the cached video list only; the
 updaters refresh it earlier in the run.
@@ -61,13 +66,26 @@ def open_meeting(m: Dict[str, Any]) -> bool:
         return False
 
 
-def attach(m: Dict[str, Any], vids: List[Dict[str, Any]], body: str, how: str) -> None:
-    vids = sorted(vids, key=lambda v: v.get("published") or "9999")
-    m["video_url"] = vids[0]["url"]
-    if len(vids) > 1:
-        m["videos"] = [{"url": v["url"], "title": v.get("title", "")} for v in vids]
-    extra = f" (+{len(vids) - 1} part/upload)" if len(vids) > 1 else ""
-    print(f"  {body:10} {m['date']} {m.get('meeting_type', ''):8} <- {how}: {vids[0]['title'][:60]}{extra}")
+def can_have_video(m: Dict[str, Any]) -> bool:
+    """A meeting that has taken place, whether or not it already has a video."""
+    if m.get("cancelled") or m.get("is_future"):
+        return False
+    try:
+        return date.fromisoformat(m["date"]) <= TODAY
+    except (KeyError, ValueError):
+        return False
+
+
+def attach(m: Dict[str, Any], vids: List[Dict[str, Any]], body: str, how: str,
+           by_url: Optional[Dict[str, Dict[str, Any]]] = None) -> int:
+    was_empty = not m.get("video_url")
+    added = youtube.add_videos(m, vids, by_url)
+    if added:
+        total = len(youtube.attached_urls(m))
+        label = how if was_empty else f"{how}, extra recording"
+        print(f"  {body:10} {m['date']} {m.get('meeting_type', ''):8} <- {label}: "
+              f"{vids[0]['title'][:60]} ({total} recording{'s' if total != 1 else ''})")
+    return added
 
 
 def main() -> None:
@@ -88,12 +106,9 @@ def main() -> None:
     vids = [v for v in cache.values() if v.get("url") and v.get("title")]
     for v in vids:
         v["_bodies"] = youtube.classify_bodies(v["title"])
-    used: Dict[str, set] = {body: {m.get("video_url") for m in ms if m.get("video_url")}
+    by_url = {v["url"]: v for v in vids}
+    used: Dict[str, set] = {body: {u for m in ms for u in youtube.attached_urls(m)}
                             for body, ms in by_body.items()}
-    for ms in by_body.values():
-        for m in ms:
-            for x in m.get("videos") or []:
-                used.setdefault(m.get("body_id") or "council", set()).add(x.get("url"))
     filled = {"titled": 0, "upload-day": 0, "untitled": 0}
 
     # Rules 1 + 2: labelled videos
@@ -102,16 +117,18 @@ def main() -> None:
         if not labelled:
             continue
         for m in ms:
-            if not open_meeting(m):
+            if not can_have_video(m):
                 continue
+            has_video = bool(youtube.attached_urls(m))
             free = [v for v in labelled if v["url"] not in used[body]]
             same_day = [x for x in ms if x.get("date") == m["date"]]
             exact = [v for v in free if v.get("title_date") == m["date"]]
             how = "titled"
             if not exact:
+                days = (m["date"],) if has_video else (
+                    m["date"], (date.fromisoformat(m["date"]) + timedelta(days=1)).isoformat())
                 exact = [v for v in free if not v.get("title_date")
-                         and v.get("local_date") in (m["date"], (date.fromisoformat(m["date"])
-                                                                 + timedelta(days=1)).isoformat())]
+                         and v.get("local_date") in days]
                 how = "upload-day"
             if len(same_day) > 1 and exact:
                 want_special = m.get("meeting_type") == "Special"
@@ -122,9 +139,9 @@ def main() -> None:
                 # Prefer an upload on the day itself over the day after.
                 today_ = [v for v in exact if v.get("local_date") == m["date"]]
                 exact = today_ or exact
-            attach(m, exact, body, how)
-            used[body].update(v["url"] for v in exact)
-            filled[how] += 1
+            if attach(m, exact, body, how, by_url):
+                used[body].update(v["url"] for v in exact)
+                filled[how] += 1
 
     # Rule 3: untitled streams, across all bodies (council included)
     all_used = set().union(*used.values()) if used else set()
@@ -148,8 +165,8 @@ def main() -> None:
             cands, when = open_on(prev_day(day)), "day before"
         if len(cands) == 1:
             body, m = cands[0]
-            attach(m, untitled[day], body, f"untitled stream, {when}")
-            filled["untitled"] += 1
+            if attach(m, untitled[day], body, f"untitled stream, {when}", by_url):
+                filled["untitled"] += 1
         elif len(cands) > 1:
             print(f"  ? {day}: untitled stream, {len(cands)} meetings open "
                   f"({', '.join(b for b, _ in cands)}) — left unmatched")
