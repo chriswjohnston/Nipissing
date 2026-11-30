@@ -4,8 +4,10 @@
   <url><loc>https://nipissing.news/council.html</loc><lastmod>2026-11-30</lastmod><priority>0.9</priority></url>
   <url><loc>https://nipissing.news/laws.html</loc><lastmod>2026-11-30</lastmod><priority>0.9</priority></url>
   <url><loc>https://nipissing.news/decisions.html</loc><lastmod>2026-11-30</lastmod><priority>0.9</priority></url>
+  <url><loc>https://nipissing.news/notices.html</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
   <url><loc>https://nipissing.news/finances.html</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
   <url><loc>https://nipissing.news/terms.html</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
+  <url><loc>https://nipissing.news/plans.html</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
   <url><loc>https://nipissing.news/about.html</loc><priority>0.5</priority></url>
   <url><loc>https://nipissing.news/law.html?id=minimum-maintenance-standards</loc><lastmod>2026-10-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://nipissing.news/law.html?id=trailer-licensing</loc><lastmod>2026-10-22</lastmod><priority>0.8</priority></url>
@@ -1778,4 +1780,13 @@
   <url><loc>https://nipissing.news/meeting-detail.html?date=2024-03-04&amp;body=recreation</loc><lastmod>2024-03-04</lastmod><priority>0.4</priority></url>
   <url><loc>https://nipissing.news/meeting-detail.html?date=2024-02-05&amp;body=recreation</loc><lastmod>2024-02-05</lastmod><priority>0.4</priority></url>
   <url><loc>https://nipissing.news/meeting-detail.html?date=2024-01-15&amp;body=recreation</loc><lastmod>2024-01-15</lastmod><priority>0.4</priority></url>
+  <url><loc>https://nipissing.news/notice-detail.html?id=community-board-member-volunteer-position</loc><lastmod>2026-11-25</lastmod><priority>0.5</priority></url>
+  <url><loc>https://nipissing.news/notice-detail.html?id=notice-of-public-hearing-of-application-for-minor-variance-township-of-nipissing-committee-of-adjustment</loc><lastmod>2026-11-19</lastmod><priority>0.5</priority></url>
+  <url><loc>https://nipissing.news/notice-detail.html?id=volunteer-opportunities</loc><lastmod>2026-11-18</lastmod><priority>0.5</priority></url>
+  <url><loc>https://nipissing.news/notice-detail.html?id=integrity-commissioner-service</loc><lastmod>2026-11-18</lastmod><priority>0.5</priority></url>
+  <url><loc>https://nipissing.news/notice-detail.html?id=notice-of-a-complete-application-and-a-public-meeting-for-a-zoning-by-law-amendment</loc><lastmod>2026-11-04</lastmod><priority>0.5</priority></url>
+  <url><loc>https://nipissing.news/notice-detail.html?id=chief-building-official-out-of-office-notice</loc><lastmod>2026-10-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://nipissing.news/notice-detail.html?id=electronic-landfill-cards</loc><lastmod>2026-10-13</lastmod><priority>0.5</priority></url>
+  <url><loc>https://nipissing.news/notice-detail.html?id=half-load-restrictions-in-effect-hart-road</loc><lastmod>2026-07-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://nipissing.news/notice-detail.html?id=public-notice-by-law-2026-19</loc><lastmod>2026-06-19</lastmod><priority>0.5</priority></url>
 </urlset>
