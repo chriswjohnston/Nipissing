@@ -119,6 +119,7 @@ function planHtml(p, terms){
   const notes = [
     p.listed === false ? 'No longer on the township’s page; this copy is kept.' : '',
     p.as_adopted?.note || '',
+    p.note || '',
     p.first_seen ? `First saved ${fmtDate(p.first_seen)}` : ''
   ].filter(Boolean);
   return `<li class="notice-item">
