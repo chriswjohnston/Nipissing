@@ -186,7 +186,7 @@ function renderLatest() {
     agenda && docLinkHtml('Agenda', agenda),
     docUrl(m, 'minutes') && docLinkHtml('Minutes', docUrl(m, 'minutes')),
     docUrl(m, 'package') && docLinkHtml('Agenda package', docUrl(m, 'package')),
-    m.video_url && docLinkHtml('Video', m.video_url),
+    ...meetingVideos(m).map(v => docLinkHtml(v.label, v.url)),
   ].filter(Boolean).join('');
 
   const decisions = keyDecisions(m.summary, 5);

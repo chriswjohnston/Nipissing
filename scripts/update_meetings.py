@@ -396,7 +396,7 @@ def relabel_specials(meetings: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
 
 # Fields that belong to the regular evening meeting when a closed special
 # session was held earlier the same day.
-REGULAR_SIDE_FIELDS = ("package_url", "package_archived", "video_url")
+REGULAR_SIDE_FIELDS = ("package_url", "package_archived", "video_url", "videos")
 
 
 def split_mixed_specials(meetings: List[Dict[str, Any]],
@@ -579,8 +579,10 @@ def main() -> None:
     # canonical and prevents the merge from re-bloating it on future runs.
     sanitize_extra_docs(final_meetings)
 
-    # Attach YouTube recordings from the shared cache (fills empty video_url
-    # only; never overwrites). Council videos are always title-labelled.
+    # Attach YouTube recordings from the shared cache: fills an empty video_url
+    # and adds further recordings of the same meeting (stream restarted after a
+    # closed session) to videos[]; never replaces a link. Council videos are
+    # always title-labelled.
     youtube.attach_labelled(final_meetings, youtube.refresh(), "council")
 
     # Mirror township PDFs (minutes/agendas in-repo, packages to Releases)

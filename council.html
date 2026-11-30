@@ -191,7 +191,7 @@ function renderUpcomingList(){
       showAgenda(m) && ['Agenda', docUrl(m, 'agenda')],
       docUrl(m, 'minutes') && ['Minutes', docUrl(m, 'minutes')],
       docUrl(m, 'package') && ['Package', docUrl(m, 'package')],
-      m.video_url && ['Video', m.video_url],
+      ...meetingVideos(m).map(v => [v.short, v.url]),
     ].filter(Boolean);
     return `
       <li class="upcoming-item">

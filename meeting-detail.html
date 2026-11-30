@@ -255,7 +255,8 @@ async function init(){
 
   const actions = [];
   if(minutesUrl) actions.push(buildHeroBtn('Read the minutes', minutesUrl, true));
-  if(meeting.video_url) actions.push(buildHeroBtn('Watch the video', meeting.video_url, !minutesUrl));
+  const videos = meetingVideos(meeting);
+  videos.forEach((v, i) => actions.push(buildHeroBtn(v.hero, v.url, !minutesUrl && i === 0)));
   document.getElementById('hero-actions').innerHTML = actions.join('');
 
   // A cancelled or postponed meeting never gets minutes, so don't promise a summary.
@@ -277,7 +278,7 @@ async function init(){
   if(agendaUrl) main.push(buildDoc('Agenda', agendaUrl));
   if(minutesUrl) main.push(buildDoc('Minutes', minutesUrl));
   if(packageUrl) main.push(buildDoc('Agenda package', packageUrl));
-  if(meeting.video_url) main.push(buildDoc('Video', meeting.video_url));
+  videos.forEach(v => main.push(buildDoc(v.label, v.url)));
 
   document.getElementById('main-docs').innerHTML =
     main.length ? main.join('')
