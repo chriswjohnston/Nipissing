@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plans — Nipissing Public Record</title>
+<meta name="description" content="Every plan the Township of Nipissing has posted — strategic, asset management, accessibility, energy and community safety — with a copy of each kept here, including older versions when a plan is replaced.">
+<meta name="theme-color" content="#1E4B3E">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css?v=d421a3e175">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- chrome:header nav=plans -->
+<header class="site-header">
+  <div class="wrap site-header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16v13H4z"/><path d="M4 7l2-3h5l2 3"/><path d="M8 12h8M8 16h5"/></svg></span>
+      <span class="brand-text">
+        <span class="brand-name">Nipissing Public Record</span>
+        <span class="brand-sub">An independent archive of township and board records</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="council.html" data-nav="meetings">Meetings</a></li>
+        <li><a href="laws.html" data-nav="laws">Laws</a></li>
+        <li><a href="decisions.html" data-nav="decisions">Decisions</a></li>
+        <li><a href="notices.html" data-nav="notices">Notices</a></li>
+        <li><a href="finances.html" data-nav="finances">Finances</a></li>
+        <li><a href="terms.html" data-nav="terms">Terms</a></li>
+        <li><a href="plans.html" data-nav="plans" aria-current="page">Plans</a></li>
+        <li><a href="about.html" data-nav="about">About the record</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<!-- /chrome:header -->
+
+<main id="main">
+  <div class="wrap page-head">
+    <h1>Plans</h1>
+    <p class="page-lede">The plans the township posts on its Strategies &amp; Plans page, with a copy of each kept here. When a plan is updated or replaced, the earlier one stays on this list. For how far council got on its strategic plan, see <a href="terms.html">Terms</a>.</p>
+  </div>
+
+  <div class="wrap body-results">
+    <div id="groups"></div>
+    <div class="state-msg" id="empty" hidden><strong>No plans on file yet</strong></div>
+    <div class="state-msg" id="loading"><strong>Loading plans…</strong></div>
+  </div>
+</main>
+
+<!-- chrome:footer -->
+<footer class="site-footer">
+  <div class="wrap site-footer-inner">
+    <div class="footer-about">
+      <h2 class="footer-name">Nipissing Public Record</h2>
+      <p>An independent archive, not run by or affiliated with the Township of Nipissing. Documents are copied from public sources and a copy of each is kept here.</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="about.html">How the record is kept</a></li>
+      <li><a href="https://github.com/chriswjohnston/Nipissing/issues/new?title=Missing+document%3A+&amp;body=%2A%2AWhat%27s+missing+or+wrong%3F%2A%2A%0A%28A+meeting%2C+by-law%2C+resolution+or+document.+Include+the+date+or+number+if+you+know+it.%29%0A%0A%2A%2ALink%2C+if+you+have+one%3A%2A%2A%0A%0A%2A%2AAnything+else%3F%2A%2A%0A" target="_blank" rel="noopener">Report a missing document</a></li>
+      <li><a href="https://nipissingtownship.com" target="_blank" rel="noopener">Township of Nipissing website</a></li>
+      <li><a href="https://github.com/chriswjohnston/Nipissing" target="_blank" rel="noopener">Source code on GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+<!-- /chrome:footer -->
+
+<script src="shared.js?v=e8cab7aa16"></script>
+<script>
+// Order of the groups; any new kind the township adds is shown after these.
+const KINDS = ['Strategic plan', 'Asset management', 'Accessibility', 'Energy', 'Community safety'];
+const BLURBS = {
+  'Strategic plan': 'Council’s priorities for its term. Each new term’s plan is added here; how far each action got is on the Terms page.',
+  'Asset management': 'Required by the province: what the township owns, what it is worth and how it will be kept up.',
+  'Accessibility': 'How the township is removing barriers for people with disabilities.',
+  'Energy': 'How the township plans to use less energy in its buildings and vehicles.',
+  'Community safety': 'The regional community safety and well-being plan.'
+};
+
+async function init(){
+  let plans = [], terms = [];
+  try { plans = (await (await fetch('data/canonical/plans.json', {cache: 'no-cache'})).json()).plans || []; } catch {}
+  try { terms = (await (await fetch('data/canonical/terms.json', {cache: 'no-cache'})).json()).terms || []; } catch {}
+  document.getElementById('loading').hidden = true;
+  if (!plans.length) { document.getElementById('empty').hidden = false; return; }
+
+  const kinds = [...new Set([...KINDS, ...plans.map(p => p.kind)])].filter(k => plans.some(p => p.kind === k));
+  document.getElementById('groups').innerHTML = kinds.map(k => {
+    const list = plans.filter(p => p.kind === k).sort((a, b) => (b.from || 0) - (a.from || 0) || (b.first_seen || '').localeCompare(a.first_seen || ''));
+    return `<section class="term-section" aria-labelledby="k-${escHtml(k.replace(/\W+/g, '-'))}">
+      <h2 class="section-title" id="k-${escHtml(k.replace(/\W+/g, '-'))}">${escHtml(k === 'Strategic plan' ? 'Strategic plans' : k)}</h2>
+      ${BLURBS[k] ? `<p class="section-note">${escHtml(BLURBS[k])}</p>` : ''}
+      <ul class="notice-list">${list.map(p => planHtml(p, terms)).join('')}</ul>
+    </section>`;
+  }).join('');
+}
+
+function planHtml(p, terms){
+  const years = p.from ? (p.to && p.to !== p.from ? `${p.from}–${p.to}` : String(p.from)) : '';
+  const copy = p.archived ? archivedUrl(p.archived) : p.url;
+  const term = p.kind === 'Strategic plan' && p.from &&
+    terms.find(t => Number(t.start.slice(0, 4)) <= p.from && p.from <= Number(t.end.slice(0, 4)));
+  const links = [
+    `<a href="${escHtml(copy)}" target="_blank" rel="noopener">${p.archived ? 'Archived copy (PDF)' : 'Read the plan'}</a>`,
+    p.as_adopted?.archived ? `<a href="${escHtml(archivedUrl(p.as_adopted.archived))}" target="_blank" rel="noopener">As adopted${p.as_adopted.bylaw ? `, By-law ${escHtml(p.as_adopted.bylaw)}` : ''}</a>` : '',
+    term ? `<a href="terms.html?id=${encodeURIComponent(term.id)}">How the term went</a>` : '',
+    p.archived ? `<a href="${escHtml(p.url)}" target="_blank" rel="noopener">Township’s link</a>` : ''
+  ].filter(Boolean).join('');
+  const notes = [
+    p.listed === false ? 'No longer on the township’s page; this copy is kept.' : '',
+    p.as_adopted?.note || '',
+    p.first_seen ? `First saved ${fmtDate(p.first_seen)}` : ''
+  ].filter(Boolean);
+  return `<li class="notice-item">
+    <span class="notice-date">${escHtml(years)}</span>
+    <div>
+      <h3 class="notice-title"><a href="${escHtml(copy)}" target="_blank" rel="noopener">${escHtml(p.title.replace(/\s+/g, ' '))}</a></h3>
+      <p class="notice-meta">${links}</p>
+      ${notes.length ? `<p class="docs-key" style="margin-top:6px">${notes.map(escHtml).join(' · ')}</p>` : ''}
+    </div>
+  </li>`;
+}
+
+init();
+</script>
+</body>
+</html>
