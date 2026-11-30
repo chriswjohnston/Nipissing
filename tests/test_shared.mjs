@@ -93,4 +93,14 @@ check('notice documents prefer the archived copy and leave out images', () => {
   assert.equal(docs[1].href, 'https://nipissingtownship.com/wp-content/uploads/m.pdf');
 });
 
+check('notice thumbnails prefer the saved copy', () => {
+  const a = JSON.parse(JSON.stringify(run(`noticeImage({ image: { url: 'https://nipissingtownship.com/wp-content/uploads/p.png', alt: 'The Pines', archived: 'files/archive/notices/2026/p.png' } })`)));
+  assert.match(a.src, /docs\/files\/archive\/notices\/2026\/p\.png$/);
+  assert.equal(a.alt, 'The Pines');
+  const b = JSON.parse(JSON.stringify(run(`noticeImage({ image: { url: 'https://nipissingtownship.com/wp-content/uploads/p.png', archived: null } })`)));
+  assert.equal(b.src, 'https://nipissingtownship.com/wp-content/uploads/p.png');
+  assert.equal(run(`noticeImage({})`), null);
+  assert.equal(run(`noticeImage({ image: null })`), null);
+});
+
 console.log(`shared.js: ${n} checks passed`);

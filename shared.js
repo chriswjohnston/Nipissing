@@ -181,6 +181,14 @@ function noticeDocuments(notice) {
     .map(a => ({ label: a.label || a.url.split('/').pop(), href: (a.archived && archivedUrl(a.archived)) || a.url }));
 }
 
+// A notice's thumbnail (the featured image on the township's news page):
+// the saved copy first, the township's own link as fallback.
+function noticeImage(notice) {
+  const img = notice?.image;
+  if (!img || !img.url) return null;
+  return { src: (img.archived && archivedUrl(img.archived)) || img.url, alt: img.alt || '' };
+}
+
 // The day a notice was last edited, when that is after the day it was posted.
 function noticeEditedDate(notice) {
   const day = String(notice?.modified || '').slice(0, 10);
