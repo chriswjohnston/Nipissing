@@ -149,12 +149,12 @@ function itemHtml(n){
   const img = noticeImage(n);
   return `<li class="notice-item${img ? ' has-thumb' : ''}">
     <time class="notice-date" datetime="${escHtml(n.date)}">${escHtml(fmtDate(n.date))}</time>
+    ${img ? `<a class="notice-thumb-cell" href="notice-detail.html?id=${encodeURIComponent(n.slug)}" tabindex="-1" aria-hidden="true"><img class="notice-thumb" src="${escHtml(img.src)}" alt="" loading="lazy"></a>` : '<span class="notice-thumb-cell"></span>'}
     <div>
       <h3 class="notice-title"><a href="notice-detail.html?id=${encodeURIComponent(n.slug)}">${escHtml(n.title)}</a></h3>
       ${excerpt ? `<p class="notice-excerpt">${escHtml(excerpt)}</p>` : ''}
       ${meta.length ? `<p class="notice-meta">${meta.map(m => `<span>${m}</span>`).join('')}</p>` : ''}
     </div>
-    ${img ? `<a href="notice-detail.html?id=${encodeURIComponent(n.slug)}" tabindex="-1" aria-hidden="true"><img class="notice-thumb" src="${escHtml(img.src)}" alt="" loading="lazy"></a>` : ''}
   </li>`;
 }
 
