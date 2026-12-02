@@ -1,6 +1,35 @@
 {
   "notices": [
     {
+      "id": 9056,
+      "slug": "office-closure",
+      "title": "Office Closure",
+      "url": "https://nipissingtownship.com/office-closure/",
+      "date": "2026-12-02",
+      "published": "2026-12-02T10:05:07",
+      "modified": "2026-12-02T10:05:12",
+      "author": null,
+      "categories": [
+        "News"
+      ],
+      "content_html": "<p>The Municipal Office will be closed on Wednesday December 9, 2026 to the public to allow staff to participate in mandatory training. We will respond to any inquiries the following business day. Thank you.</p>\n<p>For General Inquiries please email <a href=\"mailto:admin@nipissingtownship.com\">admin@nipissingtownship.com</a></p>\n<p>For Roads related concerns please email <a href=\"mailto:roads@nipissingtownship.com\">roads@nipissingtownship.com</a></p>\n<figure><img alt=\"\" src=\"https://nipissingtownship.com/wp-content/uploads/2026/12/staff-training-1.jpg\"/></figure>",
+      "image": {
+        "url": "https://nipissingtownship.com/wp-content/uploads/2026/12/Staff-training-2.jpg",
+        "alt": "",
+        "archived": "files/archive/notices/2026/Staff-training-2__2a6cd312.jpg"
+      },
+      "first_captured": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "revisions": [],
+      "attachments": [
+        {
+          "url": "https://nipissingtownship.com/wp-content/uploads/2026/12/staff-training-1.jpg",
+          "label": "staff-training-1.jpg",
+          "archived": "files/archive/notices/2026/staff-training-1__1b0e40e4.jpg"
+        }
+      ]
+    },
+    {
       "id": 8903,
       "slug": "community-board-member-volunteer-position",
       "title": "Community Board Member – Volunteer Position",
@@ -22,7 +51,7 @@
       ],
       "revisions": [],
       "first_captured": "2026-11-30",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "image": {
         "url": "https://nipissingtownship.com/wp-content/uploads/2026/11/The-Pines-Logo.png",
         "alt": "",
@@ -66,7 +95,7 @@
       ],
       "revisions": [],
       "first_captured": "2026-11-30",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "image": {
         "url": "https://nipissingtownship.com/wp-content/uploads/2026/11/jw-key-map-1.png",
         "alt": "",
@@ -118,7 +147,7 @@
       "attachments": [],
       "revisions": [],
       "first_captured": "2026-11-30",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "image": {
         "url": "https://nipissingtownship.com/wp-content/uploads/2026/11/rfp.jpg",
         "alt": "",
@@ -157,7 +186,7 @@
       ],
       "revisions": [],
       "first_captured": "2026-11-30",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "image": {
         "url": "https://nipissingtownship.com/wp-content/uploads/2026/11/Map-1.png",
         "alt": "",
@@ -186,7 +215,7 @@
       ],
       "revisions": [],
       "first_captured": "2026-11-30",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": 4138,
@@ -210,7 +239,7 @@
       ],
       "revisions": [],
       "first_captured": "2026-11-30",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "image": {
         "url": "https://nipissingtownship.com/wp-content/uploads/2026/06/Landfill-Card-New.png",
         "alt": "",
@@ -233,7 +262,7 @@
       "attachments": [],
       "revisions": [],
       "first_captured": "2026-11-30",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "image": {
         "url": "https://nipissingtownship.com/wp-content/uploads/2026/07/half-loads.jpg",
         "alt": "",
@@ -267,7 +296,7 @@
       ],
       "revisions": [],
       "first_captured": "2026-11-30",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "image": {
         "url": "https://nipissingtownship.com/wp-content/uploads/2026/06/FISHING-PICTURE-Thumbnail.jpg",
         "alt": "",
@@ -275,6 +304,6 @@
       }
     }
   ],
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "source": "https://nipissingtownship.com/news/"
 }
