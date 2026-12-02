@@ -54,6 +54,8 @@ BEING_RE = re.compile(r"being\s+a\s+by-?\s?law", re.I)
 # "MINUTES", "Museum Board Minutes", "Minutes of the ... meeting"; not "The minutes of the Council meeting shall".
 MINUTES_RE = re.compile(r"^\W{0,40}(?:MINUTES\b|Minutes\s+(?:of|for)\b|(?:[A-Z][\w&'.-]*\s+){1,8}(?:Meeting\s+)?Minutes\b)")
 CORR_RE = re.compile(r"\bCORRESPONDENCE\b")
+# A letter to council: dated, addressed to the Mayor and Members of Council, "Dear ...".
+LETTER_RE = re.compile(r"^\W{0,10}[A-Z][a-z]+\.?\s+\d{1,2}(?:st|nd|rd|th)?,?\s+\d{4}.{0,200}?\bMayor\s+and\s+(?:Members\s+of\s+)?Council\b.{0,400}?\bDear\b", re.I | re.S)
 AGENDA_RE = re.compile(r"^\W{0,60}(?:\S+\s+){0,12}AGENDA\b", re.I)
 
 
@@ -205,6 +207,10 @@ def classify(text: str, first: bool) -> Optional[Dict[str, Any]]:
     if m and BEING_RE.search(flat[:600]) and not minutes_page and not passing:
         return {"kind": "bylaw", "number": f"{m.group(1)}-{int(m.group(2)):02d}",
                 "title": one_line(re.split(BEING_RE, flat, maxsplit=1)[-1])[:160]}
+    if LETTER_RE.search(flat[:900]):
+        m = re.search(r"\bRe\s*:\s*(.{6,160}?)(?:\s+Dear\b|$)", flat[:900], re.I)
+        return {"kind": "correspondence", "letter": True,
+                "title": "Letter to council: " + one_line(m.group(1)) if m else "Letter to council"}
     if CORR_RE.search(flat[:300]):
         return {"kind": "correspondence", "title": "Correspondence"}
     if MINUTES_RE.search(flat[:200]) and not re.search(r"Page\s+\d", flat[:80]):
@@ -218,6 +224,15 @@ def segment(pages: List[str]) -> List[Dict[str, Any]]:
     items: List[Dict[str, Any]] = []
     for i, text in enumerate(pages):
         start = classify(text, i == 0)
+        # A letter's later pages (and its list of appendices) mention "staff reports"
+        # in running text; without a report title that is not a new report. And a
+        # letter inside a Correspondence block is part of that block.
+        if start and items:
+            prev = items[-1]
+            if start["kind"] == "report" and not start.get("title") and prev.get("letter"):
+                start = None
+            elif start.get("letter") and prev["kind"] == "correspondence":
+                start = None
         if start:
             # A letterhead page with nothing else, then the report: one document.
             if items and items[-1].get("kind") == "other" and items[-1]["pages"] == [i, i] and start["kind"] == "report":
