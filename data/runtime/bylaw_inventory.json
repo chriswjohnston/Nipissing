@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-02",
-  "site_pdfs_scanned": 562,
+  "site_pdfs_scanned": 563,
   "bylaws": {
     "1088": {
       "in_archive": true,
@@ -3469,6 +3469,34 @@
     "2026-42": {
       "in_archive": true,
       "archive_title": "confirm the proceedings of Council at its meeting held on November 17, 2026",
+      "archive_pdf": null,
+      "archive_source": "minutes",
+      "site_files": []
+    },
+    "2026-43": {
+      "in_archive": true,
+      "archive_title": "amend Zoning By-Law 2020-20, as amended; To implement zoning amendments on 1036 Birchgrove Road, Part 1 on Plan 42R-22857, Special Zone No. 27",
+      "archive_pdf": null,
+      "archive_source": "minutes",
+      "site_files": []
+    },
+    "2026-44": {
+      "in_archive": true,
+      "archive_title": "establish the remuneration and payment of expenses to members of Council",
+      "archive_pdf": null,
+      "archive_source": "minutes",
+      "site_files": []
+    },
+    "2026-45": {
+      "in_archive": true,
+      "archive_title": "amend the Remuneration Schedule in the Township of Nipissing Pay Equity Plan",
+      "archive_pdf": null,
+      "archive_source": "minutes",
+      "site_files": []
+    },
+    "2026-46": {
+      "in_archive": true,
+      "archive_title": "confirm the proceedings of Council at its meetings held on November 26 and December 1, 2026",
       "archive_pdf": null,
       "archive_source": "minutes",
       "site_files": []

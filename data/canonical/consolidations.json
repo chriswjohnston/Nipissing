@@ -604,7 +604,8 @@
         "2026-15",
         "2026-16",
         "2026-25",
-        "2026-36"
+        "2026-36",
+        "2026-43"
       ],
       "missing_text": [],
       "auto": true,
@@ -612,98 +613,105 @@
       "consolidated_markdown": "",
       "contents": [
         {
-          "part": "Section 1 – Interpretation (1.1–1.16)",
-          "about": "Explains how the by-law applies, where it applies (the whole township), what happens to the earlier zoning by-laws it repeals, and how holding (H), temporary (T) and special (SZ) zone symbols work."
+          "part": "Preamble (THE TOWNSHIP OF NIPISSING ZONING BY-LAW NO. 2020-20)",
+          "about": "States the Planning Act authority and the reasons for the by-law, including repealing the older zoning by-laws."
         },
         {
-          "part": "Section 2 – Definitions",
-          "about": "Defines the terms used in the by-law, from abattoir to yurt, including lot, yard, setback, dwelling types and water's edge."
+          "part": "SECTION 1 – INTERPRETATION (1.1 to 1.16)",
+          "about": "Explains how to read the by-law, where it applies (all land in the township), what happens to closed roads, and that repealed by-laws, holding (H) and temporary (T) symbols, special zones (SZ) and the two schedules are covered."
         },
         {
-          "part": "Section 3 – General Provisions (3.1–3.22)",
-          "about": "Rules that apply in most zones, such as road access, accessory buildings, bed and breakfasts, boathouses and docks, secondary dwelling units, home occupations and industries, flood plain limits, landscaping and loading."
+          "part": "SECTION 2 – DEFINITIONS",
+          "about": "Defines the terms used in the by-law, from abattoir and accessory to yard and yurt."
         },
         {
-          "part": "Section 3 – Existing buildings and uses (3.23–3.24)",
-          "about": "Says when undersized lots, buildings that do not meet the rules, and uses no longer allowed in the zone can continue, be repaired or be rebuilt."
+          "part": "SECTION 3 – GENERAL PROVISIONS, 3.1 to 3.7",
+          "about": "Covers road access for building, accessory buildings, livestock on small lots, buffers between commercial or industrial and residential land, bed and breakfasts, and boathouses, docks and pumphouses (3.7)."
         },
         {
-          "part": "Section 3 – Parking and yards (3.25–3.31)",
-          "about": "Covers occupancy permits, outside storage, parking numbers and layout, driveway and entrance widths, and how far porches, decks and similar parts may project into yards."
+          "part": "SECTION 3 – GENERAL PROVISIONS, 3.8 to 3.12",
+          "about": "Covers moving buildings, dwelling units in non-residential buildings, one dwelling per lot, and secondary dwelling units inside a house or an accessory building."
         },
         {
-          "part": "Section 3 – Setbacks and other site rules (3.32–3.48)",
-          "about": "Covers pits and quarries, public uses, 30 m setbacks from water, setbacks from roads, hazard land, site plan control, storage containers, swimming pools, trailers and campers, vegetative buffers and corner visibility."
+          "part": "SECTION 3 – GENERAL PROVISIONS, 3.13 to 3.21",
+          "about": "Covers Environmental Protection zone limits, highway frontage, hazard and flood lands, height exemptions, home industry and home occupation rules, ice huts, the Lake Nipissing flood elevation, and landscaping."
         },
         {
-          "part": "Section 4 – Zones (4.1–4.3)",
-          "about": "Lists the zone types and their symbols, says that the zones are shown on Schedule A, and gives rules for reading unclear zone boundaries."
+          "part": "SECTION 3 – GENERAL PROVISIONS, 3.22 to 3.30",
+          "about": "Covers loading spaces, existing buildings and uses that do not meet the rules (3.23, 3.24), occupancy permits, outside storage in front yards, and parking requirements and standards."
         },
         {
-          "part": "Section 4 – Boathouse and Commercial zones (4.4–4.7)",
-          "about": "Gives permitted uses for the Boathouse (BH), General Commercial (C1), Highway and Tourist (C2) and Resort Commercial (C3) zones."
+          "part": "SECTION 3 – GENERAL PROVISIONS, 3.31 to 3.35",
+          "about": "Covers how far porches, decks and similar features may extend into yards, pits and quarries, recreational vehicles and mobile homes as dwellings, public uses, and the rule against changes that would break the by-law."
         },
         {
-          "part": "Section 4 – Environmental, Hazard, Industrial, Open Space and Waste Disposal zones (4.8–4.12, 4.18)",
-          "about": "Gives permitted uses and extra rules for the EP, HAZ, MX (extractive), M1 (general industrial), OS and WD zones, including pit setbacks and a 100 m no-dwelling distance around waste disposal zones."
+          "part": "SECTION 3 – GENERAL PROVISIONS, 3.36 to 3.39",
+          "about": "Sets setbacks for septic systems, from water (30 m), from roads (8 m residential, 15 m commercial and industrial), and in hazard land areas."
         },
         {
-          "part": "Section 4 – Residential zones (4.13–4.16)",
-          "about": "Gives permitted uses for the Estate (RE), Hamlet (RH), Shoreline (SR) and Limited Service (LSR) residential zones."
+          "part": "SECTION 3 – GENERAL PROVISIONS, 3.40 to 3.48",
+          "about": "Lists areas under site plan control and sets rules for storage containers, swimming pools, temporary construction uses, trailers and campers, a 30 m vegetative buffer along the water, and visibility triangles at intersections."
         },
         {
-          "part": "Section 4 – Rural (RU) Zone (4.17)",
-          "about": "Gives the many permitted farm, rural and residential uses, plus special rules for livestock separation distances, hunt camps, kennels and abattoirs."
+          "part": "SECTION 4 – ZONES, 4.1 to 4.3",
+          "about": "Lists the zones and their symbols, says the zones are shown on Schedule A, and gives rules for deciding where a zone boundary falls."
         },
         {
-          "part": "Section 5 – Special Zones (5.1–5.12)",
-          "about": "Sets out 12 site-specific zones that change the normal rules for particular properties, such as a marina, a seasonal trailer park, and a home industry at 4383 Highway 654."
+          "part": "SECTION 4 – ZONES, 4.4 to 4.12",
+          "about": "Gives permitted uses for the Boathouse, three Commercial, Environmental Protection, Hazard, two Industrial, and Open Space zones."
         },
         {
-          "part": "Section 6 – Holding Provisions and Temporary Use By-laws (6.1–6.2)",
-          "about": "Explains the (H) holding and (T) temporary symbols. It lists one holding provision (H1, water supply and waste disposal studies); the temporary use table is blank."
+          "part": "SECTION 4 – ZONES, 4.13 to 4.18",
+          "about": "Gives permitted uses for the Estate, Hamlet, Shoreline and Limited Service Residential zones, the Rural zone (with distance, hunt camp, kennel and abattoir rules), and the Waste Disposal zone."
         },
         {
-          "part": "Section 7 – Administration (7.1–7.5)",
-          "about": "Covers who enforces the by-law, what a building permit application must include, when the by-law took effect, court remedies, and penalties under the Planning Act."
+          "part": "SECTION 5 – SPECIAL ZONES (5.1 to 5.12)",
+          "about": "Sets out twelve site-specific zones (SZ 1 to SZ 12) that change the normal rules for particular properties."
         },
         {
-          "part": "Schedule A – Zoning Schedule",
-          "about": "Is the township-wide zoning map showing each zone, special, holding and beach areas, and environmental protection lands."
+          "part": "SECTION 6 – HOLDING PROVISIONS AND TEMPORARY USE BY-LAWS (6.1, 6.2)",
+          "about": "Explains the (H) holding and (T) temporary use symbols; lists holding provision H1 (waste disposal assessment area) and a temporary use table with no entries."
         },
         {
-          "part": "Schedule B – Performance Standards (Zone Requirements Table)",
-          "about": "Is a table of minimum lot frontage, lot area, maximum lot coverage, minimum yards and maximum height for each zone."
+          "part": "SECTION 7 – ADMINISTRATION (7.1 to 7.5)",
+          "about": "Covers who administers the by-law, what a building permit application must include, when it takes effect, legal remedies, and penalties under the Planning Act."
+        },
+        {
+          "part": "SCHEDULE “B” TO BY-LAW NO. 2020-20 (Zone Requirements Table)",
+          "about": "A table of minimum lot frontage and area, maximum lot coverage, minimum yards and maximum height for each zone."
+        },
+        {
+          "part": "Schedule A – Zoning (map)",
+          "about": "The township-wide zoning map showing zone boundaries, special zones, holding symbols, Environmental Protection zones and beach areas."
         }
       ],
       "pages": 78,
       "changes": [],
       "already_incorporated": [],
       "uncertainties": [
-        "Section 3.7.1(b) refers to 'Section 3.8 (b)' for the 25% / 23 m shoreline limit. That limit is in 3.7(b), and 3.8 is 'Buildings to be Moved'. This looks like an incorrect cross-reference.",
-        "Section 3.48 (visibility triangles) shows only item (a) on page 44, and the rest of the page is blank. Part (b) or a diagram may be missing from the PDF.",
-        "Section 4.1 prints the C1 and M1 zone symbols as 'CI' and 'MI'. It does not list a Flood Plain (FP) zone, but Schedule B has an FP row. The legend on Schedule A does not show FP either.",
-        "Schedule B (page 72) is listed in the table of contents as 'Schedule B to By-law No. 2020-20' and follows the unnumbered signature page. It has an unlabeled blank column, and its dash entries are ambiguous (for example, no value versus not applicable). The FP row has no matching zone section.",
-        "Section 5.2.4 refers to the 'Commercial, Resort (CR) Zone', which is probably C3. The closing paragraph of 5.2 calls SZ 2 'Shoreline Residential Special Zone No. 2', although the heading says Commercial, Resort. Section 5.2.4 also says 'tourist trails' where 'trailers' is probably meant.",
-        "Section 5.9.3 gives April 17, 2018 as the 'date of the passing of this By-law', which does not match the passing date of 2020-12-01. It was probably carried over from an earlier by-law.",
-        "The YURT definition has a visible strike-through of 'circular domed' (a tracked-change remnant). In the definitions, the end of DWELLING UNIT, SECONDARY runs straight into DWELLING UNIT, ACCESSORY with no break.",
-        "The definition of STRUCTURE reads 'one and 1.9 metres' for the fence height. The intended figure is unclear.",
-        "Section 3.5(a) requires a 6 m landscaped strip next to residential zones, but 3.21(b) and (c) require a 3 m buffer (reducible to 1.5 m). The two sections are not reconciled.",
-        "Section 4.17.2(a) has duplicate numbering (two items marked 'ii'), and a stray 'c' appears in the MDS I text. Section 4.4.1(b) 'Private Open Space Uses' appears cut off across a page break, and 4.4.3 runs items (a) and (b) together.",
-        "Section 3.13 is titled 'Buildings, Structures and Uses in EP Zones' but contains only a ban on in-water shoreline structures. Section 3.31 lists deck projections in a garbled table, so the values should be checked against the source.",
-        "Section 7.3 refers to the Local Planning Appeal Tribunal, which has since been replaced by the Ontario Land Tribunal. The legislative references are as of 2020.",
-        "Schedule A is a 1:40,000 map. Zone labels are very small and could not be fully verified from the text extraction. The temporary use table in 6.2.1 is empty.",
-        "Amending by-laws were not provided, so this description reflects only the original 2020 by-law. Parts of it, such as Schedule B, Section 5 and the definitions, may have been changed."
+        "Schedule A is an image-only map with very small labels. Zone labels, beach areas and SZ/H boundaries could not be checked reliably from the text layer.",
+        "Section 4.1 lists the zone symbols as 'CI' and 'MI' (text layer; likely C1 and M1). Schedule B also has an 'FP Flood Plain' row that is not listed in Section 4.1, and an unlabelled blank column in the yards header.",
+        "Section 3.48 (visibility triangles) shows only item a) on page 44, and the page is otherwise blank. Part b) and any diagram appear to be missing from this copy.",
+        "Section 3.7.1 b) refers to 'Section 3.8 (b)'; the 25% / 23 m shoreline limit is in Section 3.7 b). Section 3.9 a) refers to accessory dwelling units 'in accordance with Section 3.12', but accessory dwelling units are covered in 3.10 and secondary units in 3.12.",
+        "The boathouse height limit appears as 4.6 m in 4.4.2 (BH zone) and 6 m in 3.7.1 e). The two were not reconciled.",
+        "Section 5.2.4 refers to the 'Commercial, Resort (CR) Zone' (elsewhere C3), and the closing line of 5.2 calls SZ 2 'Shoreline Residential Special Zone No. 2'. Section 5.9.3 gives a passing date of April 17, 2018, which differs from the by-law date.",
+        "Section 4.17.2 a) has duplicated 'ii)' numbering and a stray 'c' within the MDS text. Section 4.12 and the 4.4.1 b) 'Private Open Space Uses' list is split across pages and looks incomplete.",
+        "The YURT definition (page 22) shows a struck-through 'circular domed', which looks like leftover tracked changes. Yurt is defined but no permitted-use list mentions it.",
+        "Section 3.15 text is garbled ('subject to flooding on land that is rocky...'). The parking table in 3.27 has duplicated or garbled words in the assembly-use row. The loading table in 3.22 is ambiguously worded.",
+        "Section 7.3 refers to the Local Planning Appeal Tribunal, which has since been replaced. The mayor and clerk signature lines on page 71 are blank in this copy.",
+        "Section 3.24 g) sets June 6, 2000 as the effective date for legal non-conformity, which differs from the by-law's own date. Section 6.2.1 (temporary use table) is empty.",
+        "The TOC lists 'Schedule B' at page 72 and Section 7 ends at page 70. Printed page numbers in 'contents' are not given because Schedule A has none; PDF page order was followed.",
+        "Amendments (2022-23 through 2026-43) were not reviewed, so the summary and contents describe only the 2020 text."
       ],
       "reader_notes": [
-        "This is the original 2020 text only. The by-law has been amended many times since, so check the amendments listed separately before relying on any rule.",
-        "To check a property, find its zone on Schedule A (the map). Then read that zone in Section 4, or Section 5 if it is a special zone. Then read the Schedule B table and the general rules in Section 3.",
-        "Waterfront owners should read the rules on setbacks from water (3.37 and 3.39), the vegetative buffer (3.47), boathouses and docks (3.7), and flood plain limits (3.20)."
+        "To find the rules for a property, check its zone on the Schedule A map (last page of the PDF). Then read that zone's section in Section 4, the numbers in Schedule B, and the General Provisions in Section 3.",
+        "This description covers the by-law as first passed in 2020. It has been amended many times since, so check the amending by-laws for the current rules.",
+        "Many shoreline rules apply together, such as 30 m setbacks from water, a 30 m natural vegetation buffer, and dock and boathouse limits. Read Sections 3.7, 3.36, 3.37, 3.39 and 3.47 in full."
       ],
-      "summary": "This is the Township of Nipissing's zoning by-law, passed December 1, 2020. It controls how land, buildings and structures can be used anywhere in the township. It divides the township into zones, lists what is allowed in each zone, and sets lot sizes, setbacks and heights. It also has general rules for things like docks and boathouses, parking, secondary dwelling units, and existing buildings that do not meet today's rules. It replaced the township's earlier zoning by-laws.",
-      "generated": "2026-11-08",
+      "summary": "This is the Township of Nipissing's zoning by-law, passed December 1, 2020. It divides the whole township into zones and says what land uses, buildings and structures are allowed in each. It also sets general rules that apply everywhere, such as shoreline setbacks, parking, docks and boathouses, secondary dwelling units, and existing uses that no longer fit the rules. It replaces the township's earlier zoning by-laws, and it is enforced under the Planning Act.",
+      "generated": "2026-12-02",
       "model": "claude-sonnet-5-5",
-      "input_hash": "2564088811c33e004afb3b4e55b5679ff5418efa4eb5b986b118adf4245fdb12"
+      "input_hash": "946284281ec2e2fee076d5b7da7aab55aec0df0863bc47334457c00b833bd195"
     },
     "law-2017-04": {
       "id": "law-2017-04",

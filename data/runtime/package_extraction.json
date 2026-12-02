@@ -2020,5 +2020,49 @@
       "2026-42"
     ],
     "version": 2
+  },
+  "2026-12-01": {
+    "bylaws": {
+      "2026-43": {
+        "method": "ocr",
+        "pages": [
+          120,
+          121
+        ],
+        "pdf": "files/bylaws/2026-43.pdf",
+        "text": "files/bylaws/text/2026-43.txt"
+      },
+      "2026-44": {
+        "method": "ocr",
+        "pages": [
+          122,
+          122
+        ],
+        "pdf": "files/bylaws/2026-44.pdf",
+        "text": "files/bylaws/text/2026-44.txt"
+      },
+      "2026-45": {
+        "method": "ocr",
+        "pages": [
+          125,
+          125
+        ],
+        "pdf": "files/bylaws/2026-45.pdf",
+        "text": "files/bylaws/text/2026-45.txt"
+      }
+    },
+    "checked": "2026-12-02",
+    "missing": [
+      "2026-46"
+    ],
+    "package": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/Agenda-Package-December-1-2026__dd11f0d4.pdf",
+    "status": "done",
+    "targets": [
+      "2026-43",
+      "2026-44",
+      "2026-45",
+      "2026-46"
+    ],
+    "version": 2
   }
 }
