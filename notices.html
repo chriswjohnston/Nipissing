@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="shared.css?v=54e9e7e327">
+<link rel="stylesheet" href="shared.css?v=a371a7d63e">
 </head>
 <body>
 
@@ -147,7 +147,7 @@ function itemHtml(n){
     versions && `${versions} earlier version${versions === 1 ? '' : 's'} kept`,
   ].filter(Boolean);
   const img = noticeImage(n);
-  return `<li class="notice-item${img ? ' has-thumb' : ''}">
+  return `<li class="notice-item notice-row">
     <time class="notice-date" datetime="${escHtml(n.date)}">${escHtml(fmtDate(n.date))}</time>
     ${img ? `<a class="notice-thumb-cell" href="notice-detail.html?id=${encodeURIComponent(n.slug)}" tabindex="-1" aria-hidden="true"><img class="notice-thumb" src="${escHtml(img.src)}" alt="" loading="lazy"></a>` : '<span class="notice-thumb-cell"></span>'}
     <div>
