@@ -25,8 +25,8 @@ Where it looks:
      give a consistent history back to 2009, for the charts.
 
 Nothing is ever deleted. Figures shown on the page come from
-data/canonical/financials.json "figures", entered by hand from the audited
-statements (each with its source page) and checked against the FIR.
+data/canonical/financials.json "budgets" and "bills_from_others" (read by
+budget_figures.py) and other entries made by hand, each naming its source.
 """
 from __future__ import annotations
 
@@ -259,7 +259,7 @@ def main() -> None:
         MEETINGS.write_text(json.dumps(meetings, indent=2, ensure_ascii=False), encoding="utf-8")
 
     # 4. The FIR: one small file per year with Nipissing's rows only.
-    fir_years(deadline)
+    fir_years(deadline, state)
 
     misses = set(load(ROOT / "data" / "runtime" / "archive_misses.json", []))
     for d in docs.values():
@@ -369,16 +369,26 @@ def link_bylaws(docs: Dict[str, Dict[str, Any]]) -> None:
         path.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
 
 
-def fir_years(deadline: float) -> None:
+def fir_due(year: int, this_year: int, have_file: bool, fetched: Optional[str], today: str) -> bool:
+    """A missing year is always due; the latest two again 30 days after the
+    last download. The date is recorded in the state file: a file's own
+    modification time is no use, since every Actions checkout resets it."""
+    if not have_file:
+        return True
+    if year < this_year - 2:
+        return False
+    return not fetched or (date.fromisoformat(today) - date.fromisoformat(fetched)).days >= 30
+
+
+def fir_years(deadline: float, state: Dict[str, Any]) -> None:
     """Nipissing's rows from each year's FIR file. A year is fetched once,
     and the latest two again each month (late filings and corrections)."""
     FIR_DIR.mkdir(parents=True, exist_ok=True)
     this_year = date.today().year
     for year in range(this_year - 1, FIR_FIRST_YEAR - 1, -1):
         out = FIR_DIR / f"{year}.csv"
-        fresh = out.exists() and (year < this_year - 2 or
-                                  time.time() - out.stat().st_mtime < 30 * 86400)
-        if fresh or time.monotonic() > deadline:
+        fetched = state.get(f"fir:{year}", {}).get("fetched")
+        if not fir_due(year, this_year, out.exists(), fetched, TODAY) or time.monotonic() > deadline:
             continue
         try:
             r = requests.get(FIR_ZIP.format(year=year), headers=ds.HEADERS, timeout=(30, 600))
@@ -407,6 +417,7 @@ def fir_years(deadline: float) -> None:
             w = csv.writer(f)
             w.writerow(header)
             w.writerows(rows)
+        state[f"fir:{year}"] = {"fetched": TODAY}
         print(f"  FIR {year}: {len(rows)} rows kept")
 
 
