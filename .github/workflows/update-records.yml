@@ -53,7 +53,7 @@ jobs:
           # after the board updaters so a board's new minutes (library, health
           # unit, ...) are summarized the same day, not on the next run. The
           # second pass does nothing when every meeting already has a summary.
-          for s in update_meetings import_documents financials financial_series recover_documents generate_summaries update_bylaws package_index staff_reports consolidate_bylaws \
+          for s in update_meetings import_documents financials budget_figures financial_series recover_documents generate_summaries update_bylaws package_index staff_reports consolidate_bylaws \
                    update_adjustment update_boards update_library update_healthunit \
                    update_psdssab generate_summaries attach_videos doc_tidy archive_plans check_freshness audit_site build_sitemap; do
             case "$s" in

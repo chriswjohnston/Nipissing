@@ -302,7 +302,7 @@ async function init(){
   if (S.source) document.getElementById('fir-link').href = S.source.url;
 
   // ── tiles
-  const home = budgets[0];
+  const home = budgets.find(b => b.rate_residential_municipal);
   const homeTax = home && home.rate_residential_municipal ? home.home_assessment * home.rate_residential_municipal : null;
   const y2020 = Y['2020'];
   document.getElementById('tiles').innerHTML = [
@@ -328,7 +328,7 @@ async function init(){
     budgets.map(b => `<tr><td>${b.year}</td><td>${money(b.levy, false)}</td><td>+${b.levy_change_pct}%</td>
       <td>${b.rate_residential_municipal ? `$${Math.round(b.home_assessment * b.rate_residential_municipal).toLocaleString('en-CA')} on $${b.home_assessment.toLocaleString('en-CA')}` : `$${b.home_assessment.toLocaleString('en-CA')} assessment`}</td>
       <td>+$${b.home_change.toFixed(2)}</td>
-      <td><a href="${esc(archivedUrl(b.source.doc))}#page=${b.source.page}" target="_blank" rel="noopener">Budget</a>${b.bylaw ? ` · <a href="bylaw-detail.html?id=${encodeURIComponent(b.bylaw)}">By-law ${esc(b.bylaw)}</a>` : ''}</td></tr>`).join('') +
+      <td><a href="${esc(archivedUrl(b.source.doc))}#page=${b.source.page}" target="_blank" rel="noopener">${b.auto && /draft/i.test(b.source.label) && !/final/i.test(b.source.label) ? 'Draft budget' : 'Budget'}</a>${b.bylaw ? ` · <a href="bylaw-detail.html?id=${encodeURIComponent(b.bylaw)}">By-law ${esc(b.bylaw)}</a>` : ''}</td></tr>`).join('') +
     `</tbody>`;
 
   // ── where the money goes
