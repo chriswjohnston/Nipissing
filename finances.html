@@ -75,7 +75,7 @@
           <p class="fin-sub">Percentage change from the year before. The levy is all the money raised; the rate is the township’s charge on each dollar of residential assessment.</p>
           <div class="fin-chart" id="chart-increase"></div>
           <p class="fin-legend"><span class="key key-actual"></span>Total raised <span class="key key-debt"></span>Residential tax rate <span class="key key-plan"></span>Budget (lighter bars)</p>
-          <p class="fin-sub">A falling rate doesn’t have to mean lower bills: if properties are reassessed at higher values, the rate can drop while a typical bill rises. Past years come from the township’s financial returns to the Province; the rate is residential municipal taxes divided by residential assessment.</p>
+          <p class="fin-sub">From 2009 to 2020, higher reassessed values were phased in over four years, so a property’s bill could change by more or less than the rate. Past years come from the township’s financial returns to the Province; the rate is residential municipal taxes divided by phased-in taxable assessment.</p>
           <details><summary>Show the figures</summary><div class="fin-table-wrap" tabindex="0" role="region" aria-label="Yearly levy and tax rate increases"><table class="fin-table compact" id="increase-table"></table></div></details>
           <h3 class="fin-h4" style="margin-top:28px">Each year’s budget, and a typical home</h3>
           <div class="fin-table-wrap" tabindex="0" role="region" aria-label="Budgets and a typical home’s township tax">
@@ -364,7 +364,7 @@ async function init(){
   document.getElementById('chart-increase').innerHTML = changeChart(inc, { width: wi, labelEvery: every(wi) });
   document.getElementById('increase-table').innerHTML = `<thead><tr><th scope="col">Year</th><th scope="col">Total raised</th><th scope="col">Residential rate</th></tr></thead><tbody>` +
     inc.slice().reverse().map(r => `<tr><th scope="row">${r.year}${r.plan ? ' (budget)' : ''}</th><td>${r.levy.toFixed(1)}%</td><td>${r.rate.toFixed(1)}%</td></tr>`).join('') + '</tbody>';
-  document.getElementById('budget-table').innerHTML = `<thead><tr><th scope="col">Year</th><th scope="col">Taxes to raise (budget)</th><th scope="col">Increase</th><th scope="col">Typical home</th><th scope="col">Its increase</th><th scope="col">Sources</th></tr></thead><tbody>` +
+  document.getElementById('budget-table').innerHTML = `<thead><tr><th scope="col">Year</th><th scope="col">Taxes to raise (budget)</th><th scope="col">Change</th><th scope="col">Typical home</th><th scope="col">Its increase</th><th scope="col">Sources</th></tr></thead><tbody>` +
     budgets.map(b => `<tr><td>${b.year}</td><td>${money(b.levy, false)}</td><td>+${b.levy_change_pct}%</td>
       <td>${b.rate_residential_municipal ? `$${Math.round(b.home_assessment * b.rate_residential_municipal).toLocaleString('en-CA')} on $${b.home_assessment.toLocaleString('en-CA')}` : `$${b.home_assessment.toLocaleString('en-CA')} assessment`}</td>
       <td>+$${b.home_change.toFixed(2)}</td>
