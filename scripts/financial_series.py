@@ -61,7 +61,7 @@ LINES = {
     "part_time": ("slc.80A.L0399.C01.02", "Part-time funded positions (Schedule 80)"),
     "seasonal": ("slc.80A.L0399.C01.03", "Seasonal employees (Schedule 80)"),
     "res_municipal_tax": ("slc.26A.L9110.C01.04", "Residential municipal taxes levied (Schedule 26)"),
-    "res_assessment": ("slc.26A.L9110.C01.16", "Residential taxable assessment, CVA (Schedule 26)"),
+    "res_assessment": ("slc.26A.L9110.C01.17", "Residential phased-in taxable assessment, which tax rates apply to (Schedule 26)"),
 }
 
 
