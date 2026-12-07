@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "source": "https://nipissingtownship.com/by-law/by-laws/",
   "bylaws": [
     {
@@ -544,6 +544,7 @@
       "summary": null,
       "common_name": "Beach Safety",
       "categories": [
+        "Provincial Offences By-Laws",
         "Provincial Offenses By-Laws"
       ],
       "pdf_url_archived": "files/archive/bylaws/2026/2026-19__16c66a18.pdf",
@@ -3135,6 +3136,7 @@
       "common_name": "Trailer Licensing",
       "categories": [
         "Home & Property By-Laws",
+        "Provincial Offences By-Laws",
         "Provincial Offenses By-Laws"
       ],
       "extra_docs": [
@@ -4028,6 +4030,7 @@
       ],
       "common_name": "Dog By-Law",
       "categories": [
+        "Provincial Offences By-Laws",
         "Provincial Offenses By-Laws"
       ],
       "extra_docs": [
@@ -4349,6 +4352,7 @@
       "minutes_url": null,
       "common_name": "Landfill and waste disposal",
       "categories": [
+        "Provincial Offences By-Laws",
         "Provincial Offenses By-Laws",
         "Roads & Landfill By-Laws"
       ],
@@ -4452,6 +4456,7 @@
       ],
       "common_name": "Parking By-Law",
       "categories": [
+        "Provincial Offences By-Laws",
         "Provincial Offenses By-Laws"
       ],
       "extra_docs": [
@@ -4616,6 +4621,7 @@
       "title": "Open Air Burning",
       "common_name": "Open Air Burning",
       "categories": [
+        "Provincial Offences By-Laws",
         "Provincial Offenses By-Laws"
       ],
       "date_passed": "2020-09-15",
@@ -4701,6 +4707,7 @@
       "minutes_url": null,
       "common_name": "Public Dock",
       "categories": [
+        "Provincial Offences By-Laws",
         "Provincial Offenses By-Laws"
       ],
       "pdf_source": "township_site",
@@ -4857,6 +4864,7 @@
       "title": "Fireworks",
       "common_name": "Fireworks",
       "categories": [
+        "Provincial Offences By-Laws",
         "Provincial Offenses By-Laws"
       ],
       "date_passed": "2017-01-03",

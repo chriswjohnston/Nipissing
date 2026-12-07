@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "bodies": {
     "adjustment": {
       "last_meeting": "2026-12-01",
@@ -11,7 +11,7 @@
     "cemetery": {
       "last_meeting": "2026-05-20",
       "next_meeting": null,
-      "days_quiet": 200,
+      "days_quiet": 201,
       "limit_days": 400,
       "stale": false
     },
@@ -32,14 +32,14 @@
     "healthunit-finance": {
       "last_meeting": "2026-10-07",
       "next_meeting": null,
-      "days_quiet": 60,
+      "days_quiet": 61,
       "limit_days": 365,
       "stale": false
     },
     "healthunit-personnel": {
       "last_meeting": "2026-06-24",
       "next_meeting": null,
-      "days_quiet": 165,
+      "days_quiet": 166,
       "limit_days": 365,
       "stale": false
     },
@@ -53,13 +53,13 @@
     "museum": {
       "last_meeting": "2026-11-25",
       "next_meeting": null,
-      "days_quiet": 11,
+      "days_quiet": 12,
       "limit_days": 120,
       "stale": false
     },
     "pnc": {
-      "last_meeting": "2026-09-14",
-      "next_meeting": "2026-12-07",
+      "last_meeting": "2026-12-07",
+      "next_meeting": null,
       "days_quiet": 0,
       "limit_days": 180,
       "stale": false
@@ -67,7 +67,7 @@
     "psdssab": {
       "last_meeting": "2026-10-08",
       "next_meeting": null,
-      "days_quiet": 59,
+      "days_quiet": 60,
       "limit_days": 90,
       "stale": false
     },

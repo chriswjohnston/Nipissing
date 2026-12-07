@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "bodies": {
     "council": {
       "meetings": 235,
@@ -257,10 +257,13 @@
     "pnc": {
       "meetings": 12,
       "totals": {
-        "no_minutes": 2,
-        "no_agenda": 1
+        "no_agenda": 2,
+        "no_minutes": 2
       },
       "issues": {
+        "2026-12-07 Board": {
+          "no_agenda": true
+        },
         "2026-09-14 Board": {
           "no_minutes": true,
           "no_agenda": true
