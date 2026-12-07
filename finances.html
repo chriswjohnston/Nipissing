@@ -71,6 +71,12 @@
               <ul id="tax-notes"></ul>
             </div>
           </div>
+          <h3 class="fin-h" style="margin-top:28px">Yearly increase: total levy and tax rate</h3>
+          <p class="fin-sub">Percentage change from the year before. The levy is all the money raised; the rate is the township’s charge on each dollar of residential assessment.</p>
+          <div class="fin-chart" id="chart-increase"></div>
+          <p class="fin-legend"><span class="key key-actual"></span>Total raised <span class="key key-debt"></span>Residential tax rate <span class="key key-plan"></span>Budget (lighter bars)</p>
+          <p class="fin-sub">From 2009 to 2020, higher reassessed values were phased in over four years, so a property’s bill could change by more or less than the rate. Past years come from the township’s financial returns to the Province; the rate is residential municipal taxes divided by phased-in taxable assessment.</p>
+          <details><summary>Show the figures</summary><div class="fin-table-wrap" tabindex="0" role="region" aria-label="Yearly levy and tax rate increases"><table class="fin-table compact" id="increase-table"></table></div></details>
           <h3 class="fin-h4" style="margin-top:28px">Each year’s budget, and a typical home</h3>
           <div class="fin-table-wrap" tabindex="0" role="region" aria-label="Budgets and a typical home’s township tax">
             <table class="fin-table" id="budget-table"></table>
@@ -267,6 +273,26 @@ function stackedChart(years, series, { height = 300, width = 1040, labelEvery = 
   return s + '</svg>';
 }
 
+// Two bars a year around a zero line (rates can fall). Plan years are faded.
+function changeChart(rows, { width = 760, labelEvery = 1 } = {}){
+  const W = width, H = 300, L = 48, R = 8, T = 18, B = 30, PW = W - L - R, PH = H - T - B;
+  const all = rows.flatMap(r => [r.levy, r.rate]);
+  const max = Math.ceil(Math.max(...all, 0) / 5) * 5, min = Math.floor(Math.min(...all, 0) / 5) * 5;
+  const y = v => T + PH * (max - v) / (max - min || 1);
+  const slot = PW / rows.length, bw = Math.min(16, slot * 0.38);
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Yearly percentage change in total property taxes and in the residential tax rate" class="fin-svg">`;
+  for (let v = min; v <= max; v += 5)
+    s += `<line x1="${L}" x2="${L + PW}" y1="${y(v)}" y2="${y(v)}" class="${v ? 'grid' : 'base'}"/><text x="${L - 8}" y="${y(v) + 4}" text-anchor="end" class="tick">${v}%</text>`;
+  rows.forEach((r, i) => {
+    [['levy', 'bar', 'Total raised'], ['rate', 'bar-debt', 'Residential rate']].forEach(([k, cls, name], j) => {
+      const x = L + slot * i + slot / 2 - bw + j * bw;
+      s += `<rect x="${x}" y="${Math.min(y(r[k]), y(0))}" width="${Math.max(1, bw - 1)}" height="${Math.abs(y(r[k]) - y(0))}" class="${cls}"${r.plan ? ' opacity="0.45"' : ''}><title>${r.year}${r.plan ? ' budget' : ''}, ${name}: ${r[k].toFixed(1)}%</title></rect>`;
+    });
+    if ((rows.length - 1 - i) % labelEvery === 0) s += `<text x="${L + slot * i + slot / 2}" y="${H - 8}" text-anchor="middle" class="tick">${r.year}</text>`;
+  });
+  return s + '</svg>';
+}
+
 function hbars(rows, total, cls = ''){
   const max = Math.max(...rows.map(r => r[1]));
   return `<ul class="fin-hbars ${cls}">${rows.map(([name, v]) => `
@@ -324,7 +350,21 @@ async function init(){
     Y[n10] ? `<li><strong>Over ten years</strong> (${n10} to ${last}) the total grew ${avg(Y[n10].property_tax, L.property_tax, 10)}% a year on average.</li>` : '',
     `<li><strong>The budget table below</strong> shows what each year’s increase meant for a typical home.</li>`,
   ].join('');
-  document.getElementById('budget-table').innerHTML = `<thead><tr><th scope="col">Year</th><th scope="col">Taxes to raise (budget)</th><th scope="col">Increase</th><th scope="col">Typical home</th><th scope="col">Its increase</th><th scope="col">Sources</th></tr></thead><tbody>` +
+  // yearly change: actual from the FIR, then any later budget years
+  const rateOf = y => Y[y] && Y[y].res_assessment ? Y[y].res_municipal_tax / Y[y].res_assessment : null;
+  const change = (a, b) => (b / a - 1) * 100;
+  const inc = years.slice(1).map((y, i) => ({ year: y, levy: change(Y[years[i]].property_tax, Y[y].property_tax), rate: change(rateOf(years[i]), rateOf(y)) }))
+    .filter(r => Number.isFinite(r.levy) && Number.isFinite(r.rate));
+  budgets.slice().reverse().filter(b => String(b.year) > last).forEach(b => {
+    const p = budgets.find(a => a.year === b.year - 1);
+    if (p && b.rate_residential_municipal && p.rate_residential_municipal)
+      inc.push({ year: String(b.year), plan: true, levy: change(p.levy, b.levy), rate: change(p.rate_residential_municipal, b.rate_residential_municipal) });
+  });
+  const wi = widthOf('chart-increase');
+  document.getElementById('chart-increase').innerHTML = changeChart(inc, { width: wi, labelEvery: every(wi) });
+  document.getElementById('increase-table').innerHTML = `<thead><tr><th scope="col">Year</th><th scope="col">Total raised</th><th scope="col">Residential rate</th></tr></thead><tbody>` +
+    inc.slice().reverse().map(r => `<tr><th scope="row">${r.year}${r.plan ? ' (budget)' : ''}</th><td>${r.levy.toFixed(1)}%</td><td>${r.rate.toFixed(1)}%</td></tr>`).join('') + '</tbody>';
+  document.getElementById('budget-table').innerHTML = `<thead><tr><th scope="col">Year</th><th scope="col">Taxes to raise (budget)</th><th scope="col">Change</th><th scope="col">Typical home</th><th scope="col">Its increase</th><th scope="col">Sources</th></tr></thead><tbody>` +
     budgets.map(b => `<tr><td>${b.year}</td><td>${money(b.levy, false)}</td><td>+${b.levy_change_pct}%</td>
       <td>${b.rate_residential_municipal ? `$${Math.round(b.home_assessment * b.rate_residential_municipal).toLocaleString('en-CA')} on $${b.home_assessment.toLocaleString('en-CA')}` : `$${b.home_assessment.toLocaleString('en-CA')} assessment`}</td>
       <td>+$${b.home_change.toFixed(2)}</td>
