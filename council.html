@@ -211,7 +211,9 @@ function renderUpcomingList(){
 }
 
 function renderYearPills(){
-  const years = [...new Set(ALL_MEETINGS.map(m => m.year).filter(Boolean))].sort((a,b) => b - a);
+  // Only years that have past meetings: the list below shows past meetings only,
+  // so a year with nothing but scheduled dates (they live in the calendar) would be an empty pill.
+  const years = [...new Set(ALL_MEETINGS.filter(isPastMeeting).map(m => m.year).filter(Boolean))].sort((a,b) => b - a);
   const wrap = document.getElementById('year-pills');
 
   wrap.innerHTML = `

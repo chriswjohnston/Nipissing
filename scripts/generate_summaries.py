@@ -278,6 +278,8 @@ Rules:
 - keep it concise but useful
 - if something was defeated, say so clearly
 - prefer specific numbers and dates when present
+- when a motion lists meeting dates (a yearly meeting schedule), count every listed date yourself and treat all of them as regular meetings; never split them into "regular" and "additional" or state a count unless the minutes say so explicitly
+- do not infer categories, totals or groupings from how a list is laid out (columns, blank cells)
 
 Source minutes text:
 {source_text[:120000]}
