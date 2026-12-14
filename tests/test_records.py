@@ -18,6 +18,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import package_extract  # noqa: E402
 import package_index  # noqa: E402
 import update_bylaws  # noqa: E402
+import update_meetings  # noqa: E402
 
 
 def package_pages(date):
@@ -82,6 +83,34 @@ Resolution R2024-208 and in By-Law No. 2025-12. Carried.
 R2025-103 B. Jones, A. Smith: That the sand be delivered to the community centre. Defeated.
 R2025-104 B. Jones, A. Smith: That the item be brought back to the next meeting. Deferred.
 """
+
+
+class SameNameDocuments(unittest.TestCase):
+    """Which extra documents are one file listed twice."""
+
+    UPLOADS = "https://nipissingtownship.com/wp-content/uploads/"
+
+    def run_on(self, *meetings):
+        records = [{"date": date, "extra_docs": [{"label": "Doc", "url": self.UPLOADS + p} for p in paths]}
+                   for date, paths in meetings]
+        update_meetings.sanitize_extra_docs(records)
+        return [[d["url"][len(self.UPLOADS):] for d in r["extra_docs"]] for r in records]
+
+    def test_generic_name_on_two_meetings_keeps_both(self):
+        self.assertEqual(
+            self.run_on(("2027-03-02", ["2027/03/comments.pdf"]), ("2026-12-01", ["2026/12/comments.pdf"])),
+            [["2027/03/comments.pdf"], ["2026/12/comments.pdf"]])
+
+    def test_one_url_on_two_meetings_stays_on_the_nearest(self):
+        self.assertEqual(
+            self.run_on(("2024-04-16", ["2024/04/Budget.pdf"]), ("2024-01-02", ["2024/04/Budget.pdf"])),
+            [["2024/04/Budget.pdf"], []])
+
+    def test_reupload_is_still_one_document(self):
+        self.assertEqual(
+            self.run_on(("2026-03-03", ["2026/03/Forecast.pdf", "2026/05/Forecast.pdf"]),
+                        ("2026-01-06", ["2026/03/Forecast.pdf"])),
+            [["2026/03/Forecast.pdf", "2026/05/Forecast.pdf"], []])
 
 
 class ResolutionParsing(unittest.TestCase):

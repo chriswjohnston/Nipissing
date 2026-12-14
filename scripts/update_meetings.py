@@ -143,21 +143,40 @@ def _one_meeting_per_document(meetings: List[Dict[str, Any]]) -> None:
     When a file's upload folder (/uploads/2024/04/) is known, it stays only
     on the meeting nearest that month; the copy kept by the archive moves
     with it. Documents listed under a single meeting are left alone.
+
+    A shared file name alone doesn't make two links the same document: the
+    township reuses generic names (comments.pdf) from meeting to meeting.
+    Links are one document when the URL is identical, or when the file name
+    matches and one meeting has carried both URLs (a re-upload).
     """
     from datetime import date as _date
-    # Grouped by file name: the township re-uploaded many files under a new
-    # folder in 2026 (/uploads/2026/03/X.pdf became /uploads/2026/05/X.pdf).
+    # The township re-uploaded many files under a new folder in 2026
+    # (/uploads/2026/03/X.pdf became /uploads/2026/05/X.pdf).
     def name_of(url: str) -> str:
         n = url.rsplit("/", 1)[-1].lower()
         return re.sub(r"-\d(?=\.pdf$)", "", n)
+    parent: Dict[str, str] = {}
+
+    def find(url: str) -> str:
+        parent.setdefault(url, url)
+        while parent[url] != url:
+            parent[url] = parent[parent[url]]
+            url = parent[url]
+        return url
+
+    for m in meetings:
+        first: Dict[str, str] = {}          # file name -> first URL on this meeting
+        for d in m.get("extra_docs") or []:
+            other = first.setdefault(name_of(d["url"]), d["url"])
+            parent[find(d["url"])] = find(other)
     where: Dict[str, List[Dict[str, Any]]] = {}
     for m in meetings:
         for d in m.get("extra_docs") or []:
-            group = where.setdefault(name_of(d["url"]), [])
+            group = where.setdefault(find(d["url"]), [])
             if not any(x is m for x in group):
                 group.append(m)
-    for name, ms in where.items():
-        urls = sorted({d["url"] for m in ms for d in m["extra_docs"] if name_of(d["url"]) == name})
+    for doc_id, ms in where.items():
+        urls = sorted({d["url"] for m in ms for d in m["extra_docs"] if find(d["url"]) == doc_id})
         months = sorted(f"{a}-{b}" for u in urls for a, b in re.findall(r"/uploads/(20\d\d)/(\d\d)/", u))
         if len(ms) < 2 or not months:
             continue
@@ -172,15 +191,15 @@ def _one_meeting_per_document(meetings: List[Dict[str, Any]]) -> None:
         learned = {}
         for m in ms:
             for d in m["extra_docs"]:
-                if name_of(d["url"]) == name:
+                if find(d["url"]) == doc_id:
                     learned.update({k: d[k] for k in ("archived", "provided") if d.get(k)})
         for m in ms:
             if m is best:
                 for d in m["extra_docs"]:
-                    if name_of(d["url"]) == name:
+                    if find(d["url"]) == doc_id:
                         d.update({k: v for k, v in learned.items() if not d.get(k)})
             else:
-                m["extra_docs"] = [d for d in m["extra_docs"] if name_of(d["url"]) != name]
+                m["extra_docs"] = [d for d in m["extra_docs"] if find(d["url"]) != doc_id]
 
 
 def flags_from_context(text: str) -> Tuple[str, bool]:
