@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://nipissing.news/</loc><lastmod>2026-12-13</lastmod><priority>1.0</priority></url>
-  <url><loc>https://nipissing.news/council.html</loc><lastmod>2026-12-13</lastmod><priority>0.9</priority></url>
-  <url><loc>https://nipissing.news/laws.html</loc><lastmod>2026-12-13</lastmod><priority>0.9</priority></url>
-  <url><loc>https://nipissing.news/decisions.html</loc><lastmod>2026-12-13</lastmod><priority>0.9</priority></url>
-  <url><loc>https://nipissing.news/notices.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
-  <url><loc>https://nipissing.news/finances.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
-  <url><loc>https://nipissing.news/terms.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://nipissing.news/plans.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://nipissing.news/</loc><lastmod>2026-12-14</lastmod><priority>1.0</priority></url>
+  <url><loc>https://nipissing.news/council.html</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
+  <url><loc>https://nipissing.news/laws.html</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
+  <url><loc>https://nipissing.news/decisions.html</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
+  <url><loc>https://nipissing.news/notices.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://nipissing.news/finances.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://nipissing.news/terms.html</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://nipissing.news/plans.html</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://nipissing.news/about.html</loc><priority>0.5</priority></url>
   <url><loc>https://nipissing.news/law.html?id=minimum-maintenance-standards</loc><lastmod>2026-10-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://nipissing.news/law.html?id=trailer-licensing</loc><lastmod>2026-10-22</lastmod><priority>0.8</priority></url>
@@ -1780,6 +1780,7 @@
   <url><loc>https://nipissing.news/meeting-detail.html?date=2023-03-09&amp;body=psdssab</loc><lastmod>2023-03-09</lastmod><priority>0.4</priority></url>
   <url><loc>https://nipissing.news/meeting-detail.html?date=2023-02-09&amp;body=psdssab</loc><lastmod>2023-02-09</lastmod><priority>0.4</priority></url>
   <url><loc>https://nipissing.news/meeting-detail.html?date=2023-01-12&amp;body=psdssab</loc><lastmod>2023-01-12</lastmod><priority>0.4</priority></url>
+  <url><loc>https://nipissing.news/meeting-detail.html?date=2026-12-14&amp;body=recreation</loc><lastmod>2026-12-14</lastmod><priority>0.4</priority></url>
   <url><loc>https://nipissing.news/meeting-detail.html?date=2026-10-05&amp;body=recreation</loc><lastmod>2026-10-05</lastmod><priority>0.4</priority></url>
   <url><loc>https://nipissing.news/meeting-detail.html?date=2026-09-14&amp;body=recreation</loc><lastmod>2026-09-14</lastmod><priority>0.4</priority></url>
   <url><loc>https://nipissing.news/meeting-detail.html?date=2026-05-04&amp;body=recreation</loc><lastmod>2026-05-04</lastmod><priority>0.4</priority></url>

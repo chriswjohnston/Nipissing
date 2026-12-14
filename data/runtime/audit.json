@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-13",
+  "checked": "2026-12-14",
   "bodies": {
     "council": {
       "meetings": 235,
@@ -287,10 +287,13 @@
     "recreation": {
       "meetings": 33,
       "totals": {
-        "no_summary": 1,
-        "no_video": 3
+        "no_video": 4,
+        "no_summary": 1
       },
       "issues": {
+        "2026-12-14 Board": {
+          "no_video": true
+        },
         "2024-08-12 Board": {
           "no_summary": true,
           "no_video": true
