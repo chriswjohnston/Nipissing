@@ -229,15 +229,45 @@ def package_source(meeting: Dict[str, Any]) -> Optional[str]:
     return meeting.get("package_url")
 
 
+MISSES_FILE = ROOT / "data" / "runtime" / "archive_misses.json"
+
+
+def _misses() -> List[str]:
+    try:
+        return json.loads(MISSES_FILE.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+
+
+def is_dead_url(src: Optional[str]) -> bool:
+    """True for a package address already confirmed 404 (archive_misses.json)."""
+    return bool(src) and src in set(_misses())
+
+
+def _tombstone(src: str) -> None:
+    misses = set(_misses())
+    misses.add(src)
+    MISSES_FILE.parent.mkdir(parents=True, exist_ok=True)
+    MISSES_FILE.write_text(json.dumps(sorted(misses), indent=2), encoding="utf-8")
+
+
 def fetch_package(src: str, dest: Path) -> bool:
     if not src.startswith("http"):
         if Path(src).exists():
             shutil.copyfile(src, dest)
             return True
         return False
+    if is_dead_url(src):
+        return False  # confirmed gone on an earlier run: don't ask again
     try:
         r = requests.get(src, headers=HEADERS, timeout=180)
         r.raise_for_status()
+    except requests.HTTPError as e:
+        print(f"    package download failed: {e}")
+        # A genuine 404 is permanent; timeouts and 5xx stay retryable.
+        if e.response is not None and e.response.status_code == 404:
+            _tombstone(src)
+        return False
     except Exception as e:
         print(f"    package download failed: {e}")
         return False

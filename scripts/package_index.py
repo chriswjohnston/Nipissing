@@ -332,6 +332,7 @@ def main() -> None:
     deadline = time.monotonic() + BUDGET_SECONDS
     todo = [m for m in sorted(meetings, key=lambda m: m["date"], reverse=True)
             if int(m["date"][:4]) >= MIN_YEAR and pe.package_source(m)
+            and not pe.is_dead_url(pe.package_source(m))
             and pk.get(m["date"], {}).get("version") != INDEX_VERSION]
     only = [a for a in sys.argv[1:] if re.match(r"\d{4}-\d\d-\d\d$", a)]
     if only:
