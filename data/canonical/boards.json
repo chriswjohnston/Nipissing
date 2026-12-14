@@ -342,12 +342,12 @@
               "archived": "files/archive/boards/adjustment/2026/A2026-01-Decision-Morin-1__47f0aa13.pdf"
             },
             {
-              "label": "CAO PUBLIC NOTICE A2026 01 (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version",
+              "label": "CAO PUBLIC NOTICE A2026 01 (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version",
               "url": "https://nipissingtownship.com/wp-content/uploads/2026/06/CAO-PUBLIC-NOTICE-A2026-01.pdf",
               "archived": "files/archive/boards/adjustment/2026/CAO-PUBLIC-NOTICE-A2026-01__45298a92.pdf"
             },
             {
-              "label": "CAO PUBLIC NOTICE A2026 01 (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version)",
+              "label": "CAO PUBLIC NOTICE A2026 01 (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version)",
               "url": "https://nipissingtownship.com/wp-content/uploads/2026/02/CAO-PUBLIC-NOTICE-A2026-01.pdf",
               "archived": "files/archive/boards/adjustment/2026/CAO-PUBLIC-NOTICE-A2026-01__4cd836b0.pdf"
             }
@@ -4854,14 +4854,28 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/esvidv3h/october-board-agenda.pdf",
+          "agenda_url": "https://www.psdssab.org/media/esvidv3h/october-board-agenda.pdf",
           "minutes_url": null,
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/uf3gyred/i-october-board-package.pdf",
+          "package_url": "https://www.psdssab.org/media/uf3gyred/i-october-board-package.pdf",
           "extra_docs": [
             {
               "label": "October CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/iqujcadi/october-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2026/october-cao-report__5c067e60.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/esvidv3h/october-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2026/october-board-agenda__290cb512.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/uf3gyred/i-october-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/i-october-board-package__e5bab55a.pdf"
+            },
+            {
+              "label": "October CAO Report",
+              "url": "https://www.psdssab.org/media/iqujcadi/october-cao-report.pdf"
             }
           ],
           "summary": null,
@@ -4870,9 +4884,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2026/october-board-agenda__290cb512.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/i-october-board-package__e5bab55a.pdf"
+          "video_url": null
         },
         {
           "date": "2026-09-10",
@@ -4888,14 +4900,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/xhudywst/september-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/bw5nrs2m/september-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/vwsngwo1/h-september-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/xhudywst/september-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/bw5nrs2m/september-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/vwsngwo1/h-september-board-package.pdf",
           "extra_docs": [
             {
               "label": "September CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/5pfbn5lp/september-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2026/september-cao-report__7e9403bb.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/xhudywst/september-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2026/september-board-agenda__93af1269.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/bw5nrs2m/september-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2026/september-board-minutes__1a84af16.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/vwsngwo1/h-september-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/h-september-board-package__27cf9a46.pdf"
+            },
+            {
+              "label": "September CAO Report",
+              "url": "https://www.psdssab.org/media/5pfbn5lp/september-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Sep 10, 2026**\n\n## Key Decisions\n- Approved the meeting agenda (Resolution 26 09 01)\n- Approved minutes from the August 13, 2026 meeting (Resolution 26 09 02)\n- Moved into a closed session to discuss contract negotiations with a third party (Resolution 26 09 03)\n- Concluded the closed session without releasing details to the public (Resolution 26 09 04)\n\n## Main Topics\n- The Board received written reports from the Chief Administrative Officer and Director of Finance, with both staff members available to answer questions from board members\n- The Board reviewed correspondence including an overdose report from the North Bay Parry Sound District Health Unit and two labour market reports from June and July 2026\n\n## Notable Items\n- Contract negotiations with an unspecified third party were discussed in a closed session\n- No new business items were brought forward at this meeting\n\n---\n*Next regular meeting: Thursday, October 8, 2026 at 6:30 PM via Zoom Video Conference*",
@@ -4904,10 +4935,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2026/september-board-agenda__93af1269.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2026/september-board-minutes__1a84af16.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/h-september-board-package__27cf9a46.pdf"
+          "video_url": null
         },
         {
           "date": "2026-08-13",
@@ -4923,14 +4951,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/rdshzwyn/august-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/wjvjajsp/august-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/cxagd5mt/g-august-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/rdshzwyn/august-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/wjvjajsp/august-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/cxagd5mt/g-august-board-package.pdf",
           "extra_docs": [
             {
               "label": "August CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/gjfdeqiy/august-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2026/august-cao-report__48eb2e1a.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/rdshzwyn/august-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2026/august-board-agenda__e4109453.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/wjvjajsp/august-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2026/august-board-minutes__d7e6dd82.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/cxagd5mt/g-august-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/g-august-board-package__5703b02c.pdf"
+            },
+            {
+              "label": "August CAO Report",
+              "url": "https://www.psdssab.org/media/gjfdeqiy/august-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Aug 13, 2026**\n\n## Key Decisions\n\n- Approved the District of Parry Sound Social Services Administration Board's 10-Year Housing and Homelessness Plan for 2026–2036\n- Delegated authority to the Chief Administrative Officer to handle restricted acts during the \"lame duck period\" (after nomination day), including matters related to board appointments, hiring/dismissal, property disposition over $50,000, and expenditures over $50,000\n- Approved up to $950,000 plus applicable taxes in pre-development costs for Phase 2 of an affordable housing project at 66 Waubeek Street in Parry Sound, to be drawn from Reserves\n- Authorized the CAO to execute all necessary agreements and functions to advance the Waubeek Street housing project\n\n## Main Topics\n\n- **Housing and Homelessness Plan**: The board reviewed and approved a comprehensive 10-year plan for addressing housing and homelessness in the district. A consultant from VINK Consulting presented the plan alongside the Director of Housing Operations and Service Management.\n\n- **Affordable Housing Development**: The board discussed a regional affordable housing initiative through the Northern Ontario Service Deliverers Association (NOSDA) and approved moving forward with pre-development work on a specific property in Parry Sound.\n\n- **Governance During Election Period**: The board addressed procedural rules that restrict certain board actions after nomination day in an election year, delegating temporary authority to the CAO to manage day-to-day operations and necessary decisions.\n\n## Notable Items\n\n- Pre-development investment of $950,000 (plus taxes) for the 66 Waubeek Street housing project in Parry Sound\n- The $50,000 threshold applies to property dispositions and expenditures requiring board approval during the restricted period\n- Ontario Works program performance was noted as exceeding provincial levels\n\n---\n\n*Next regular meeting: Thursday, September 10, 2026 at 6:30 PM via Zoom Video Conference*",
@@ -4939,10 +4986,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2026/august-board-agenda__e4109453.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2026/august-board-minutes__d7e6dd82.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/g-august-board-package__5703b02c.pdf"
+          "video_url": null
         },
         {
           "date": "2026-07-09",
@@ -4958,14 +5002,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/pd1nlufr/july-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/nmzkdlw4/july-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/s23pbsce/f-july-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/pd1nlufr/july-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/nmzkdlw4/july-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/s23pbsce/f-july-board-package.pdf",
           "extra_docs": [
             {
               "label": "July CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/lnwdzcld/july-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2026/july-cao-report__abd0815d.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/pd1nlufr/july-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2026/july-board-agenda__470d61b0.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/nmzkdlw4/july-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2026/july-board-minutes__56aa2af7.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/s23pbsce/f-july-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/f-july-board-package__2ce5613d.pdf"
+            },
+            {
+              "label": "July CAO Report",
+              "url": "https://www.psdssab.org/media/lnwdzcld/july-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Jul 9, 2026**\n\n## Key Decisions\n- Approved the 2026-27 Homelessness Prevention Program (HPP) Investment Plan for submission to the Ministry of Municipal Affairs and Housing\n- Approved the 2026-2027 Investment Plan for Canada-Ontario Community Housing Initiative (COCHI) and Ontario Priorities Housing Initiative (OPHI), including the Rent-Assisted Forecast Report\n- Appointed JJ Blower as Returning Officer for the 2026 Territories Without Municipal Organization (TWOMO) election\n- Authorized vote-by-mail as the voting method for the 2026 TWOMO election, with no advance voting or proxy voting permitted\n- Endorsed the 2026 NOSDA (Northern Ontario Social Development Association) AGM resolutions\n- Approved June 15, 2026 meeting minutes\n\n## Main Topics\n- **Housing and homelessness programs**: The board reviewed and approved investment plans for two major housing initiatives covering the 2026-27 fiscal year, including homelessness prevention funding and community housing programs.\n- **TWOMO election administration**: The board established procedures for conducting the 2026 election in Territories Without Municipal Organization, selecting vote-by-mail as the sole voting method and setting election rules and timelines.\n- **Regional coordination**: The board received reports from the CAO and Director of Finance, and endorsed regional association resolutions.\n\n## Notable Items\n- Vote-by-mail will be the only voting method for the 2026 TWOMO election; advance voting and proxy voting are not permitted\n- JJ Blower will oversee all election procedures, forms, and timelines for the TWOMO election in accordance with provincial legislation and ministry guidance\n- The board received correspondence including a summer tenant newsletter, employment network impact report, and overdose prevention report for information\n\n---\n*Next regular meeting: Thursday, August 13, 2026 at 6:30 PM via Zoom Video Conference*",
@@ -4974,10 +5037,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2026/july-board-agenda__470d61b0.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2026/july-board-minutes__56aa2af7.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/f-july-board-package__2ce5613d.pdf"
+          "video_url": null
         },
         {
           "date": "2026-06-11",
@@ -4993,14 +5053,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/ihwafb5x/june-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/vlpodac0/june-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/sswpsriy/e-june-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/ihwafb5x/june-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/vlpodac0/june-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/sswpsriy/e-june-board-package.pdf",
           "extra_docs": [
             {
               "label": "June CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/yo5h0yyb/june-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2026/june-cao-report__6c6cd3dc.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/ihwafb5x/june-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2026/june-board-agenda__1b1ef1bd.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/vlpodac0/june-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2026/june-board-minutes__afeac372.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/sswpsriy/e-june-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/e-june-board-package__66fff2ae.pdf"
+            },
+            {
+              "label": "June CAO Report",
+              "url": "https://www.psdssab.org/media/yo5h0yyb/june-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Jun 15, 2026**\n\n## Key Decisions\n- Approved the 2025 Audited Financial Statements for both the DSSAB and NOAH (its housing entity)\n- Received and accepted the 2025-2026 Housing & Homelessness Annual Report for information\n- Directed staff to continue administering food security funding according to the approach outlined in the June 15 report\n- Approved the meeting agenda with a reordering of two new business items\n\n## Main Topics\n- **Audited Financial Statements**: KPMG auditor Oscar Poloni presented the annual financial audit results for the year ended December 31, 2025, which the board approved\n- **Housing and Homelessness**: The board reviewed the annual report on housing and homelessness activities for 2025-2026\n- **Food Security**: The board discussed and approved the continuation of food security funding programs\n- **Leadership Updates**: The Acting Chair reported on attendance at the NOSDA Conference and AGM in North Bay, and the CAO highlighted recent meetings with provincial ministers regarding housing loss prevention\n\n## Notable Items\n- The CAO met with the Minister and Associate Minister of Municipal Affairs and Housing to discuss housing issues\n- A Housing Loss Prevention presentation was delivered at the District of Parry Sound Municipal Association meeting\n- The board received correspondence on overdose prevention and labour market reports\n\n---\n*Next regular meeting: Thursday, July 9, 2026 at 6:30 PM via Zoom Video Conference*",
@@ -5009,10 +5088,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2026/june-board-agenda__1b1ef1bd.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2026/june-board-minutes__afeac372.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/e-june-board-package__66fff2ae.pdf"
+          "video_url": null
         },
         {
           "date": "2026-05-14",
@@ -5028,9 +5104,9 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/yudp1ir1/may-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/yxdcvgk5/may-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/arnjau23/d-may-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/yudp1ir1/may-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/yxdcvgk5/may-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/arnjau23/d-may-board-package.pdf",
           "extra_docs": [
             {
               "label": "April CAO Report",
@@ -5041,6 +5117,29 @@
               "label": "May CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/4nbiwsdc/may-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2026/may-cao-report__0378209e.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/yudp1ir1/may-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2026/may-board-agenda__a61c0d08.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/yxdcvgk5/may-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2026/may-board-minutes__3defa848.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/arnjau23/d-may-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/d-may-board-package__fbcbdca8.pdf"
+            },
+            {
+              "label": "April CAO Report",
+              "url": "https://www.psdssab.org/media/y1xhxbmb/april-cao-report.pdf"
+            },
+            {
+              "label": "May CAO Report",
+              "url": "https://www.psdssab.org/media/4nbiwsdc/may-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**May 14, 2026**\n\n## Key Decisions\n- Approved March 12, 2026 meeting minutes\n- Approved amendment to the Parry Sound District Housing Corporation (LHC) Board: removed Irene Smit and Tom Lundy as Directors; added Jon Kidd, Earl Manners, and Linda Alkins as Directors\n- Approved amendment to the Non-Profit Organization for Almaguin Housing Inc. (NOAH) Board: removed Irene Smit and Tom Lundy as Directors; added Jon Kidd, Earl Manners, and Linda Alkins as Directors\n- Held an in-camera session to discuss legal matters and contract negotiations; no report issued\n\n## Main Topics\n- **Board membership changes**: The board welcomed three new members (Jon Kidd, Earl Manners, and Linda Alkins) and acknowledged the recent passing of board member Tom Lundy from the Township of the Archipelago\n- **Recent activities and approvals**: The CAO reported on \"The Path Forward\" event in Magnetawan, participation in the OSUM Conference on homelessness, and approval of the DSSAB for the Built for Zero initiative\n- **Housing board updates**: Updated director positions on both the Housing Corporation and NOAH boards to reflect new board membership\n\n## Notable Items\n- Three new board members appointed to fill vacancies\n- DSSAB approved for Built for Zero program\n- CAO participated in provincial conference panel on homelessness\n\n---\n*Next regular meeting: Monday, June 15, 2026 at 6:30 PM via Zoom Video Conference*",
@@ -5049,10 +5148,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2026/may-board-agenda__a61c0d08.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2026/may-board-minutes__3defa848.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/d-may-board-package__fbcbdca8.pdf"
+          "video_url": null
         },
         {
           "date": "2026-03-12",
@@ -5068,14 +5164,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/ogsipqbm/march-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/qp1ozeo3/march-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/kcqlwg5y/c-march-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/ogsipqbm/march-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/qp1ozeo3/march-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/kcqlwg5y/c-march-board-package.pdf",
           "extra_docs": [
             {
               "label": "March CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/uhvfvewx/march-cao-report-compressed.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2026/march-cao-report-compressed__02f2eb3d.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/ogsipqbm/march-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2026/march-board-agenda__e0428687.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/qp1ozeo3/march-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2026/march-board-minutes__cb1af0b9.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/kcqlwg5y/c-march-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/c-march-board-package__2b348f06.pdf"
+            },
+            {
+              "label": "March CAO Report",
+              "url": "https://www.psdssab.org/media/uhvfvewx/march-cao-report-compressed.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Mar 12, 2026**\n\n## Key Decisions\n- Approved the meeting agenda (Resolution 26 03 01)\n- Approved February 12, 2026 meeting minutes (Resolution 26 03 02)\n- Awarded window replacement tender to Enerfrees Building Group Ltd. for $147,783.47 plus HST at two Parry Sound properties (66A and 66B Waubeek Street) (Resolution 26 03 03)\n- Received Built for Zero report for information\n\n## Main Topics\n- **Window Replacements:** The board approved a tender for window replacements at two residential buildings on Waubeek Street in Parry Sound, following a competitive bidding process.\n- **Upcoming Audit:** The external auditor will conduct an on-site audit on March 30th, with results to be presented at the June board meeting.\n- **Community Events:** The CAO highlighted International Women's Day activities held in South River on March 12th with support from Esprit Place, and noted that recent tax clinics across the District (with Service Canada support) were well-received by residents.\n\n## Notable Items\n- Window replacement project cost: $147,783.47 plus HST\n- External audit scheduled for March 30, 2026\n- Audit results presentation scheduled for June 2026 meeting\n- Tax clinics held across the District with positive community response\n\n---\n*Next regular meeting: Thursday, April 9, 2026 at 6:30 PM via Zoom Video Conference*",
@@ -5084,10 +5199,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2026/march-board-agenda__e0428687.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2026/march-board-minutes__cb1af0b9.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/c-march-board-package__2b348f06.pdf"
+          "video_url": null
         },
         {
           "date": "2026-02-12",
@@ -5103,14 +5215,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/pdmfet2w/february-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/tqoni4pk/february-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/i2pf4nc3/b-february-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/pdmfet2w/february-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/tqoni4pk/february-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/i2pf4nc3/b-february-board-package.pdf",
           "extra_docs": [
             {
               "label": "February CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/girllkwk/february-cao-report-compressed.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2026/february-cao-report-compressed__d3724835.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/pdmfet2w/february-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2026/february-board-agenda__594bf306.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/tqoni4pk/february-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2026/february-board-minutes__44e7e25b.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/i2pf4nc3/b-february-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/b-february-board-package__86930e5f.pdf"
+            },
+            {
+              "label": "February CAO Report",
+              "url": "https://www.psdssab.org/media/girllkwk/february-cao-report-compressed.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Feb 12, 2026**\n\n## Key Decisions\n\n- **Approved** joining the NOSDA Pooling Association through an Association Agreement, authorizing the CAO to execute the agreement and serve as the board's Committee Representative\n- **Approved** participation in two housing programs—the Affordable Housing Innovation Fund and Build Canada Homes—through the pooling system, with the CAO authorized to execute pooling agreements\n- **Approved** January 8, 2026 meeting minutes as presented\n- **Approved** the meeting agenda as presented\n- Board held an in-camera session to discuss legal advice and contract negotiations, then rose without public report\n\n## Main Topics\n\n- **Housing Development**: The CAO presented a written report on a potential housing development project. Details were discussed in the in-camera session.\n\n- **NOSDA Pooling System**: The board joined a new collaborative funding system that allows multiple DSSABs and the City of Greater Sudbury to pool resources and jointly pursue funding for specific programs. This gives the board access to new Infrastructure Ontario funding opportunities that DSSABs were recently authorized to apply for.\n\n- **Financial Reporting**: The Director of Finance reported that all program budgets are now in the software system. Monthly budget variance reports will begin in March, with the first comprehensive report due March 12th. Year-end accounting closes February 13th, with the full audit expected in April for June financial statements.\n\n- **ROMA Conference**: The CAO attended the January ROMA conference and advocated with NOSDA colleagues for expanded funding access for DSSABs.\n\n## Notable Items\n\n- Year-end account payable cut-off is **February 13, 2026** (the day after this meeting)\n- Monthly financial variance analysis reports will begin at the **March 12, 2026** meeting\n- Year-end audit work typically occurs in **April** with statements finalized by **June**\n- The board is now positioned to access Infrastructure Ontario funding and participate in two major housing initiatives through the pooling system\n- Homelessness in Northern Ontario is accelerating faster than support systems can sustain, according to recent media releases received by the board\n\n---\n*Next regular meeting: Thursday, March 12, 2026 at 6:30 PM via Zoom Video Conference*",
@@ -5119,10 +5250,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2026/february-board-agenda__594bf306.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2026/february-board-minutes__44e7e25b.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/b-february-board-package__86930e5f.pdf"
+          "video_url": null
         },
         {
           "date": "2026-01-08",
@@ -5138,14 +5266,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/fkdcpl2u/january-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/hgobveci/january-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/25biafwi/a-january-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/fkdcpl2u/january-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/hgobveci/january-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/25biafwi/a-january-board-package.pdf",
           "extra_docs": [
             {
               "label": "January CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/cp1phv4i/january-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2026/january-cao-report__295bbda2.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/fkdcpl2u/january-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2026/january-board-agenda__ac90f7d5.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/hgobveci/january-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2026/january-board-minutes__4c02360d.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/25biafwi/a-january-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/a-january-board-package__f27f89c9.pdf"
+            },
+            {
+              "label": "January CAO Report",
+              "url": "https://www.psdssab.org/media/cp1phv4i/january-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Jan 8, 2026**\n\n## Key Decisions\n- Rick Zanussi elected Chair for 2026\n- Jerry Brandt elected Vice-Chair for 2026\n- Approved appointments of 13 directors and officers to Parry Sound District Housing Corporation (LHC) for 2026\n- Approved appointments of 13 directors and officers to Non-Profit Organization for Almaguin Housing (N.O.A.H.) Inc. for 2026\n- Authorized borrowing up to $1,000,000 via promissory notes and $250,000 via corporate credit cards through February 11, 2027\n- Rejected Expression of Interest (EOI) submission for housing development; instead approved prioritizing the NOSDA Build Canada Homes portfolio approach for affordable housing projects\n- Approved December 11, 2025 meeting minutes\n\n## Main Topics\n- **2026 Budget**: The 2026 budget with a 6.5% levy increase was previously approved in December. All 22 municipalities have received their levy apportionment schedules. Finance staff are now uploading budgets into software systems to prepare monthly reports and variance analysis.\n- **Staff and Operations**: The organization employs 172 staff with an average tenure of over 9 years. The board noted strong performance on Ontario Works numbers compared to provincial averages. Staff worked reduced holiday schedules to allow more employees time with families while maintaining community services and child care.\n- **Housing Development Strategy**: The board decided to focus on the NOSDA Build Canada Homes portfolio approach rather than submit a separate Expression of Interest, citing better cost certainty, lower delivery risk, improved government funding access, and stronger alignment with affordability goals.\n- **Board Changes**: Irene Smit resigned from Council and the DSSAB Board; the board thanked her for her service.\n\n## Notable Items\n- 2026 budget levy increase: 6.5%\n- Organization staffing: 172 employees\n- Borrowing authorization: $1,000,000 (promissory notes) + $250,000 (corporate credit cards) through February 11, 2027\n- Housing development decision prioritizes NOSDA portfolio approach over individual EOI submission\n- All 22 municipalities have approved and received 2026 budget packages\n\n---\n*Next regular meeting: Thursday, February 12, 2026 at 6:30 PM via Zoom*",
@@ -5154,10 +5301,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2026/january-board-agenda__ac90f7d5.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2026/january-board-minutes__4c02360d.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/a-january-board-package__f27f89c9.pdf"
+          "video_url": null
         },
         {
           "date": "2025-12-11",
@@ -5173,14 +5317,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/celpieh5/december-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/omrnlk3c/december-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/i23bj2lj/k-december-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/celpieh5/december-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/omrnlk3c/december-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/i23bj2lj/k-december-board-package.pdf",
           "extra_docs": [
             {
               "label": "December CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/ae2duvh5/december-cao-report-compressed.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2025/december-cao-report-compressed__81efa7e0.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/celpieh5/december-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/december-board-agenda__ac13b0f6.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/omrnlk3c/december-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/december-board-minutes__3ebb7234.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/i23bj2lj/k-december-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/k-december-board-package__1bc206e1.pdf"
+            },
+            {
+              "label": "December CAO Report",
+              "url": "https://www.psdssab.org/media/ae2duvh5/december-cao-report-compressed.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Dec 11, 2025**\n\n## Key Decisions\n\n- Approved a 6.5% levy increase for the 2026 fiscal year to maintain current operations and service levels\n- Authorized the CAO to enter into a service contract with EllisDon Community Builders for affordable housing feasibility and due-diligence work (Phase 1A and 1B) at a cost not to exceed $150,000, funded through surplus and reserves\n- Approved the November 13, 2025 meeting minutes\n- Approved the meeting agenda as presented\n\n## Main Topics\n\n- **Housing and Homelessness Planning**: The board discussed an upcoming community consultation for the Housing & Homelessness Plan update, which must be submitted to the Ministry of Municipal Affairs and Housing (MMAH) by May 2026. Staff also presented a verbal update on the Housing Loss Prevention and Encampment Response Strategy.\n\n- **Affordable Housing Development**: The board advanced a partnership with EllisDon Community Builders (through NOSDA) to explore affordable housing development opportunities across the District, moving into the feasibility and planning phase.\n\n- **2026 Budget**: The board reviewed three levy increase options (5.00%, 7.77%, and 10.53%) and selected a 6.5% increase, balancing operational needs with building condition assessments and financial reserves.\n\n- **Community Initiatives**: Staff highlighted the success of the Sponsor A Family holiday campaign, which runs through December 12th.\n\n## Notable Items\n\n- The 6.5% levy increase for 2026 falls between the minimum (5.00%) and mid-range (7.77%) options presented\n- EllisDon Community Builders contract capped at $150,000 for Phase 1 housing development work\n- Housing & Homelessness Plan submission deadline: May 2026\n- Board held an in-camera session to discuss contract negotiations and personnel matters\n\n---\n\n*Next regular meeting: Thursday, January 8, 2026 at 6:30 PM via Zoom Video Conference*",
@@ -5189,10 +5352,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2025/december-board-agenda__ac13b0f6.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2025/december-board-minutes__3ebb7234.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/k-december-board-package__1bc206e1.pdf"
+          "video_url": null
         },
         {
           "date": "2025-11-13",
@@ -5208,14 +5368,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/l0dhrwbg/november-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/pynls4rx/november-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/o1wpa4af/j-november-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/l0dhrwbg/november-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/pynls4rx/november-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/o1wpa4af/j-november-board-package.pdf",
           "extra_docs": [
             {
               "label": "November CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/kelo5rw5/november-cao-report-final.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2025/november-cao-report-final__9ec38634.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/l0dhrwbg/november-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/november-board-agenda__d781d7f4.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/pynls4rx/november-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/november-board-minutes__b3cb1318.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/o1wpa4af/j-november-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/j-november-board-package__8c1ae60f.pdf"
+            },
+            {
+              "label": "November CAO Report",
+              "url": "https://www.psdssab.org/media/kelo5rw5/november-cao-report-final.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Nov 13, 2025**\n\n## Key Decisions\n- Approved the November 13, 2025 meeting agenda\n- Approved the October 9, 2025 meeting minutes\n- Moved into and out of in-camera session to discuss personnel and financial matters\n- Received 2026 meeting dates for the board calendar\n\n## Main Topics\n- **Funding changes ahead**: The board learned of upcoming provincial funding adjustments for 2026, including a $114,000 reduction in Ontario Works funding. Esprit Place and the Homelessness Prevention Program will maintain 2025 funding levels, while Child Care funding will decrease by $21,000 for EarlyON and $71,000 for Child Care Service Management.\n- **Housing initiatives**: The Sponsor a Family campaign launched for its third year, supporting families through Esprit Place and community housing. An Expression of Interest for Affordable Housing Opportunities was issued. National Housing Day events are scheduled for November 26th and 27th at two locations.\n- **Performance and staffing**: The board noted the organization continues to exceed provincial averages in several key areas. A board member vacancy remains open with no applications received to date.\n- **Financial reporting**: The Director of Finance presented a year-to-date financial report for the period ending October 31, 2025, and indicated this type of regular reporting will continue throughout 2026.\n\n## Notable Items\n- Ontario Works funding will decrease by $114,000 in 2026\n- Child Care funding reductions total $92,000 ($21,000 EarlyON + $71,000 Service Management)\n- National Housing Day events: November 26th (Parry Sound office) and November 27th (South River Community Centre), both 1:00–3:00 p.m.\n- Meadow View property in Powassan has one available unit with increased interest\n- Expression of Interest for Affordable Housing Opportunities closes next week\n\n---\n*Next regular meeting: Thursday, December 11, 2025 at 6:30 PM via Zoom*",
@@ -5224,10 +5403,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2025/november-board-agenda__d781d7f4.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2025/november-board-minutes__b3cb1318.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/j-november-board-package__8c1ae60f.pdf"
+          "video_url": null
         },
         {
           "date": "2025-10-09",
@@ -5243,14 +5419,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/m2tpexw4/october-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/ihuls3gc/october-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/wrze5yip/october-board-package-compressed-for-website-post.pdf",
+          "agenda_url": "https://www.psdssab.org/media/m2tpexw4/october-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/ihuls3gc/october-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/wrze5yip/october-board-package-compressed-for-website-post.pdf",
           "extra_docs": [
             {
               "label": "October CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/12hbltuw/october-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2025/october-cao-report__adde721f.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/m2tpexw4/october-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/october-board-agenda__12b4b8c5.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/ihuls3gc/october-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/october-board-minutes__e55aec36.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/wrze5yip/october-board-package-compressed-for-website-post.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/october-board-package-compressed-for-website-post__bb1e62cd.pdf"
+            },
+            {
+              "label": "October CAO Report",
+              "url": "https://www.psdssab.org/media/12hbltuw/october-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Oct 9, 2025**\n\n## Key Decisions\n- Approved September 11, 2025 meeting minutes\n- Removed Ted Knight from the Parry Sound District Housing Corporation (LHC) Board\n- Added Sean Cotton as a Director to the LHC Board\n- Removed Ted Knight from the Non-Profit Organization for Almaguin Housing Inc. (NOAH) Board\n- Added Sean Cotton as a Director to the NOAH Board\n- Approved process to fill DSSAB Board vacancy for TWOMO Area representative, with applications due by October 31, 2025\n- Launched new DSSAB website (went live October 9, 2025)\n\n## Main Topics\n- **Housing Development**: EllisDon Community Builders presented as the organization's Owner's Representatives. They will help identify housing development opportunities across the district and evaluate strategic options for future housing initiatives. They will return with findings in January 2026.\n- **2026 Budget Preparation**: Finance staff are preparing draft operating and capital budgets. Departmental budgets are due October 17th, with the consolidated draft budget coming to the Board on November 27th for presentation at the December 11th meeting.\n- **Homelessness Prevention Program**: The CAO highlighted the success of the homelessness prevention program and encouraged Board members to inform their municipalities about its positive outcomes.\n- **Community Events**: The Board recognized the Take Back the Night event held October 3rd in Parry Sound, which raised awareness of gender-based violence.\n- **New Board Member**: Sean Cotton was welcomed as the new Area 4 representative.\n\n## Notable Items\n- Board vacancy for TWOMO Area representative: applications due October 31, 2025\n- Draft 2026 budget will be presented to Board on November 27, 2025\n- EllisDon Community Builders will present housing development findings at January 2026 Board meeting\n- Finance staff attending Yardi Conference in Toronto next month to enhance use of LHC financial software\n\n---\n*Next regular meeting: Thursday, November 13, 2025 at 6:30 PM via Zoom Video Conference*",
@@ -5259,10 +5454,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2025/october-board-agenda__12b4b8c5.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2025/october-board-minutes__e55aec36.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/october-board-package-compressed-for-website-post__bb1e62cd.pdf"
+          "video_url": null
         },
         {
           "date": "2025-09-11",
@@ -5278,14 +5470,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/4agbohxt/september-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/1zvlbx0q/september-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/bg0e0hdu/h-september-agenda-package-compressed.pdf",
+          "agenda_url": "https://www.psdssab.org/media/4agbohxt/september-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/1zvlbx0q/september-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/bg0e0hdu/h-september-agenda-package-compressed.pdf",
           "extra_docs": [
             {
               "label": "September CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/xijnir05/september-cao-report-full-compressed.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2025/september-cao-report-full-compressed__b83186f3.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/4agbohxt/september-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/september-board-agenda__d8da0ac7.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/1zvlbx0q/september-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/september-board-minutes__20039350.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/bg0e0hdu/h-september-agenda-package-compressed.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/h-september-agenda-package-compressed__dc3344e4.pdf"
+            },
+            {
+              "label": "September CAO Report",
+              "url": "https://www.psdssab.org/media/xijnir05/september-cao-report-full-compressed.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Sep 11, 2025**\n\n## Key Decisions\n- Approved the Early Years and Child Care Service System Plan 2025-2030\n- Approved the 2025-2026 Investment Plan for Canada-Ontario Community Housing Initiative (COCHI) and Ontario Priorities Housing Initiative (OPHI), including the Rent-Assisted Forecast Report\n- Approved funding to community food security programs in 2026 at 2025 levels and recipients, pending 2026 budget approval\n- Approved August 14, 2025 meeting minutes\n- Approved the meeting agenda as presented\n\n## Main Topics\n- **Board membership changes**: Ted Knight resigned after years of service; Sean Cotton has been appointed as a new board member and will attend the next meeting. Staff will bring a report in October on finding a replacement for the TWOMO area.\n- **Housing initiatives**: The CAO reported progress on housing projects with an owner's representative now engaged. Work will not impact the levy as it is included in the 2025 budget. Updates will be provided in smaller segments for continued alignment.\n- **2025 budget process**: Finance is well underway with the consolidated capital and operating budget to be delivered November 27th for the December budget meeting. Directors and supervisors are being met with to capture budget requirements and identify cost-saving opportunities.\n- **Rent collection**: In response to questions about arrears, staff confirmed the DSSAB takes a proactive approach with no current concerns about rent collection.\n- **Child Care Service Plan**: The board received and approved the plan, which addresses unconventional initiatives as a priority.\n\n## Notable Items\n- Budget package will be distributed to board members on **November 27, 2025** for review before the December meeting\n- **December 11, 2025** is the target date for budget approval; if approved, levy information will be sent to municipalities for January 2026\n- Housing work is included in the 2025 budget with no impact to the levy\n- Food security program funding for 2026 will match 2025 levels pending budget approval\n\n---\n*Next regular meeting: Thursday, October 9, 2025 at 6:30 PM via Zoom Video Conference*",
@@ -5294,10 +5505,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2025/september-board-agenda__d8da0ac7.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2025/september-board-minutes__20039350.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/h-september-agenda-package-compressed__dc3344e4.pdf"
+          "video_url": null
         },
         {
           "date": "2025-08-14",
@@ -5313,14 +5521,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/vp4gbmko/august-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/zd0dvmeu/august-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/xo4hfmko/g-august-agenda-package-compressed.pdf",
+          "agenda_url": "https://www.psdssab.org/media/vp4gbmko/august-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/zd0dvmeu/august-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/xo4hfmko/g-august-agenda-package-compressed.pdf",
           "extra_docs": [
             {
               "label": "July/August CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/zqqpmal1/julyaugust-cao-report-final-compressed.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2025/julyaugust-cao-report-final-compressed__7e0f15c2.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/vp4gbmko/august-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/august-board-agenda__c9e07021.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/zd0dvmeu/august-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/august-board-minutes__ebf2b394.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/xo4hfmko/g-august-agenda-package-compressed.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/g-august-agenda-package-compressed__e79f3f4f.pdf"
+            },
+            {
+              "label": "July/August CAO Report",
+              "url": "https://www.psdssab.org/media/zqqpmal1/julyaugust-cao-report-final-compressed.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Aug 14, 2025**\n\n## Key Decisions\n\n- **Approved retaining wall replacement** at 22A Belvedere Avenue for $296,512.00 (including HST) with Kenalex Construction Company Limited\n- **Approved $1.5 million in child care funding** to YMCA of Northeastern Ontario to create 30 new child care spaces for ages 0–4 in Callander\n- **Approved annual MEPCO membership contribution** of $824.62 to support OMERS pension plan advocacy for municipal employers\n- **Approved 2025–26 Homelessness Prevention Program Investment Plan** for submission to the Ministry of Municipal Affairs and Housing\n- **Removed Ryan Baptiste** as Director from both the Parry Sound District Housing Corporation and Non-Profit Organization for Almaguin Housing Inc. (NOAH) boards\n- **Approved June 2025 meeting minutes** (both regular and special meetings)\n\n## Main Topics\n\n- **Financial benchmarking presentation**: KPMG presented a comparison of this DSSAB's financial standing against other similar boards. Discussion focused on the need to strengthen reserves, particularly for housing, and the challenges of aging infrastructure (asbestos, old piping). Board members noted that while there may be room to increase the levy, any increases must account for reserve needs. The presentation will be updated to include income data.\n\n- **Housing infrastructure challenges**: Staff highlighted the need for a 10–20 year capital plan due to inherited aging housing stock and infrastructure issues. Without adequate reserves, borrowing would be required for necessary repairs and maintenance.\n\n- **Child care expansion**: The board approved significant funding to expand early learning and child care capacity in the region through a partnership with the YMCA.\n\n- **Encampment response**: Staff presented an update on the board's proactive approach to homelessness, including collaboration with OPP, Police Services Board, and community partners. A new shelter opening on Wausaksing First Nation was discussed.\n\n## Notable Items\n\n- **2026 budget presentation scheduled** for December 11, 2025\n- **Retaining wall project cost**: $262,400.00 plus $34,112.00 HST\n- **Child care funding**: Up to $1.5 million for 30 new spaces in Callander\n- **MEPCO membership**: Annual cost of $824.62 for pension plan advocacy\n- **Infrastructure concerns**: Board emphasized need for long-term capital planning due to aging housing stock and deferred maintenance issues\n\n---\n*Next regular meeting: Thursday, September 11, 2025 at 6:30 PM via Zoom Video Conference*",
@@ -5329,10 +5556,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2025/august-board-agenda__c9e07021.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2025/august-board-minutes__ebf2b394.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/g-august-agenda-package-compressed__e79f3f4f.pdf"
+          "video_url": null
         },
         {
           "date": "2025-06-17",
@@ -5348,20 +5572,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/1xfdr55x/june-17-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/3xsfpode/june-17-board-minutes-approved.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/dhup05ac/june-17-board-package.pdf",
-          "extra_docs": [],
+          "agenda_url": "https://www.psdssab.org/media/1xfdr55x/june-17-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/3xsfpode/june-17-board-minutes-approved.pdf",
+          "package_url": "https://www.psdssab.org/media/dhup05ac/june-17-board-package.pdf",
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/1xfdr55x/june-17-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/june-17-board-agenda__215c2b2a.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/3xsfpode/june-17-board-minutes-approved.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/june-17-board-minutes-approved__1736bf26.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/dhup05ac/june-17-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/june-17-board-package__4cdc9da7.pdf"
+            }
+          ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Jun 17, 2025**\n\n## Key Decisions\n- Approved the agenda for the June 17, 2025 meeting (Resolution 25 0617 01)\n- Approved the draft Audited Financial Statements for DSSAB for the year ended December 31, 2024 (Resolution 25 0617 02)\n- Approved the draft Audited Financial Statements for NOAH for the year ended December 31, 2024 (Resolution 25 0617 03)\n\n## Main Topics\n- **Financial Audit Review**: Oscar Poloni from KPMG presented the audited financial statements for both the District of Parry Sound Social Services Administration Board (DSSAB) and NOAH for 2024, including audit highlights.\n\n## Notable Items\n- The meeting was held via Zoom Video Conference with 9 of 14 board members present\n- Five board members were absent from the meeting\n\n---\n*Next regular meeting: Thursday, July 10, 2025 at 6:30 PM via Zoom Video Conference*",
           "events": [],
           "cancelled": false,
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2025/june-17-board-agenda__215c2b2a.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2025/june-17-board-minutes-approved__1736bf26.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/june-17-board-package__4cdc9da7.pdf"
+          "video_url": null
         },
         {
           "date": "2025-06-12",
@@ -5377,14 +5614,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/gsabelaa/june-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/dc1fmaeo/june-12-board-minutes-approved.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/5janhttt/june-board-package-compressed.pdf",
+          "agenda_url": "https://www.psdssab.org/media/gsabelaa/june-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/dc1fmaeo/june-12-board-minutes-approved.pdf",
+          "package_url": "https://www.psdssab.org/media/5janhttt/june-board-package-compressed.pdf",
           "extra_docs": [
             {
               "label": "June 12 CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/0esjwzhl/june-cao-report-final.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2025/june-cao-report-final__a3e395ad.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/gsabelaa/june-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/june-board-agenda__02cd1cc8.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/dc1fmaeo/june-12-board-minutes-approved.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/june-12-board-minutes-approved__41d5262a.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/5janhttt/june-board-package-compressed.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/june-board-package-compressed__46dc3af4.pdf"
+            },
+            {
+              "label": "June 12 CAO Report",
+              "url": "https://www.psdssab.org/media/0esjwzhl/june-cao-report-final.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Jun 12, 2025**\n\n## Key Decisions\n\n- **Roof replacement tender approved**: Board authorized staff to award the tender for roof replacement at 1 Beechwood Drive and canopy entrance roof at 22A Belvedere Ave. for a total of $178,900 plus HST.\n- **Board procedures updated**: Approved updated Procedural Rules and received updated Board Manual for information.\n- **NOSDA resolutions endorsed**: Board endorsed the 2025 Northern Ontario Service Deliverers Association (NOSDA) AGM resolutions.\n- **Board member removed**: Ryan Baptiste (Area 4 representative) was deemed to have forfeited his Board membership after four consecutive unauthorized absences. Staff directed to contact Area 4 municipalities to appoint a replacement.\n- **MEPCO membership investigation ordered**: Staff directed to investigate Municipal Employer Pension Centre of Ontario (MEPCO) membership and report back at a future meeting.\n\n## Main Topics\n\n- **Conference attendance**: Chair and CAO reported on attendance at the NOSDA AGM & Conference in Sault Ste. Marie (June 2–5), where they met with provincial Assistant Deputy Ministers and advocated on behalf of social services boards across Northern Ontario.\n- **Finance and reporting**: Finance team completed multiple year-end reports including Social Housing Service Manager Annual Information Return, EFIS Report, and homelessness prevention program reporting. Awaiting approval of final audited financial statements before ministry submission.\n- **System upgrades**: Yardi financial system successfully upgraded to version 7.12. New electronic inventory tracking system with QR codes implemented for housing assets.\n- **Housing and homelessness report**: Annual report for 2024–2025 presented for information.\n\n## Notable Items\n\n- Total roof replacement project cost: $178,900 plus HST\n- Yardi system now operating on version 7.12\n- New real-time inventory tracking system using QR codes and handheld devices now in use\n- Board members reminded to notify administration in advance of anticipated absences to maintain quorum\n- Violence Against Women (VAW) program reporting to begin in coming weeks\n\n---\n*Next regular meeting: Special meeting Tuesday, June 17, 2025 at 11:00 AM via Zoom Video Conference*",
@@ -5393,10 +5649,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2025/june-board-agenda__02cd1cc8.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2025/june-12-board-minutes-approved__41d5262a.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/june-board-package-compressed__46dc3af4.pdf"
+          "video_url": null
         },
         {
           "date": "2025-05-08",
@@ -5412,14 +5665,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/dibi2nfp/may-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/mdihbgkr/may-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/prefsvfi/5-may-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/dibi2nfp/may-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/mdihbgkr/may-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/prefsvfi/5-may-board-package.pdf",
           "extra_docs": [
             {
               "label": "May CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/bxzjpwun/may-cao-report-final.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2025/may-cao-report-final__a2ce82ba.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/dibi2nfp/may-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/may-board-agenda__8c9a468a.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/mdihbgkr/may-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/may-board-minutes__8dd32d19.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/prefsvfi/5-may-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/5-may-board-package__63d5d7f2.pdf"
+            },
+            {
+              "label": "May CAO Report",
+              "url": "https://www.psdssab.org/media/bxzjpwun/may-cao-report-final.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**May 8, 2025**\n\n## Key Decisions\n- Approved the meeting agenda (Resolution 25 05 01)\n- Approved April 10, 2025 meeting minutes (Resolution 25 05 02)\n- Adjourned meeting and confirmed next regular meeting date (Resolution 25 05 03)\n\n## Main Topics\n- **Finance and Audit**: The finance team is working on renewing the 2025–2026 insurance policy and the Local Housing Corporation renewal. An audit by KPMG is underway with financial statements expected to be presented in June. KPMG will provide not only financial statements but also performance benchmarks and efficiency recommendations. The team is also developing quarterly budget reports and upgrading the Yardi system for better integration.\n\n- **Ministry Reporting**: Finance staff are actively preparing required reports for the province covering Ontario Works, homelessness prevention, and other programs.\n\n- **Operational Updates**: Reports were presented on Esprit Place Family Resource Centre operations and Early Development Instrument results for information purposes.\n\n- **Staff Development**: The CAO is attending several conferences in May and June, including OMSSA exchange, District Municipal Meeting, NOSDA AGM, and OMSSA AGM.\n\n## Notable Items\n- Financial statements are targeted for presentation in June 2025\n- Insurance policy renewal is currently underway for 2025–2026\n- Local Housing Corporation renewal scheduled for later in 2025\n- Finance team is creating procedural manuals to ensure continuity and maintain organizational knowledge\n\n---\n*Next regular meeting: Thursday, June 12, 2025 at 6:30 PM via Zoom Video Conference*",
@@ -5428,10 +5700,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2025/may-board-agenda__8c9a468a.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2025/may-board-minutes__8dd32d19.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/5-may-board-package__63d5d7f2.pdf"
+          "video_url": null
         },
         {
           "date": "2025-04-10",
@@ -5447,14 +5716,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/d2ybf4tg/april-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/xshajq43/april-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/qa4fllqn/4-april-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/d2ybf4tg/april-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/xshajq43/april-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/qa4fllqn/4-april-board-package.pdf",
           "extra_docs": [
             {
               "label": "March/April CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/3nfjs51a/marchapril-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2025/marchapril-cao-report__22e1f1c2.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/d2ybf4tg/april-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/april-board-agenda__98c13217.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/xshajq43/april-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/april-board-minutes__d342a770.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/qa4fllqn/4-april-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/4-april-board-package__58eeb1d3.pdf"
+            },
+            {
+              "label": "March/April CAO Report",
+              "url": "https://www.psdssab.org/media/3nfjs51a/marchapril-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Apr 10, 2025**\n\n## Key Decisions\n- Approved the agenda for the April 10, 2025 meeting\n- Approved the February 13, 2025 meeting minutes\n- Selected Rick Zanussi and Jerry Brandt to serve as members of NOSDA (Northern Ontario Social Development Association)\n- Approved implementation of the Non-Union Salary Grid\n- Approved implementation of the non-union pay equity plan\n\n## Main Topics\n- **2024 Year-End Audit**: Auditors are currently testing samples for expenses, payroll, and agreements. The team will complete balance sheet and income statement reviews next week to finalize the Audited Financial Statements.\n- **2025 Budget and Levy**: Ontario Works budget submitted; all municipalities have received their 2025 levy apportionment and approved budgets. Q1 municipal levy invoices have been sent.\n- **Upcoming Reporting Deadlines**: Ontario Works year-end reporting due April 30, 2025, and Childcare EFIS reporting due May 31, 2025.\n- **2026 Elections Preparation**: Staff are preparing the Preliminary List of Electors and setting up election platforms for Townships without Municipal Organization (TWOMO) elections next year.\n- **Housing and Service Updates**: Highlights included a Transitional Housing success story and the recent Esprit Place renovation. Written reports were also presented on NOAH loan renewal, Esprit Capital update, Belvedere Windows, Encampment Response Plan, and Strategic Plan updates.\n\n## Notable Items\n- CAO Tammy MacKenzie was appointed Chair of Housing Services Corporation's Audit and Finance Committee\n- Ontario Works year-end reporting deadline: April 30, 2025\n- Childcare EFIS reporting deadline: May 31, 2025\n- Q1 Financial Report will be presented to the Board in May, with all financial policies to be reviewed in summer\n\n---\n*Next regular meeting: Thursday, May 8, 2025 at 6:30 PM via Zoom Video Conference*",
@@ -5463,10 +5751,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2025/april-board-agenda__98c13217.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2025/april-board-minutes__d342a770.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/4-april-board-package__58eeb1d3.pdf"
+          "video_url": null
         },
         {
           "date": "2025-02-13",
@@ -5482,14 +5767,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/bgnpfuqn/february-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/yo5k1ifk/february-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/agxkbuh1/2-february-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/bgnpfuqn/february-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/yo5k1ifk/february-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/agxkbuh1/2-february-board-package.pdf",
           "extra_docs": [
             {
               "label": "February CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/lcodc5de/february-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2025/february-cao-report__2d19e444.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/bgnpfuqn/february-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/february-board-agenda__55866dae.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/yo5k1ifk/february-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/february-board-minutes__c155d0de.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/agxkbuh1/2-february-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/2-february-board-package__5d1ae2a2.pdf"
+            },
+            {
+              "label": "February CAO Report",
+              "url": "https://www.psdssab.org/media/lcodc5de/february-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Feb 13, 2025**\n\n## Key Decisions\n- Approved the agenda for the February 13, 2025 meeting (Resolution 25 02 01)\n- Approved the January 9, 2025 meeting minutes (Resolution 25 02 02)\n- Held an in-camera session to discuss personal, intimate, or financial information regarding board members or staff (Resolution 25 02 03)\n- Exited in-camera session without public report (Resolution 25 02 04)\n- Adopted the 2025 Draft Operating and Capital Budgets (Resolution 25 02 05)\n\n## Main Topics\n- **2024 Audit Progress**: The finance team met with auditors on February 11th to prepare for the 2024 audit. Auditors will work on-site April 7–11 and virtually April 14–18. The board expects to receive the completed Financial Statements at the June 12th meeting. Staff are completing reconciliations and working papers through the end of March.\n- **Retirement Benefits Valuation**: The draft December 2024 Retirement Benefits Actuarial Valuation Report is complete, with a walkthrough scheduled for the following week.\n- **Budget Adoption**: The board approved the 2025 operating and capital budgets.\n- **Correspondence**: The board received a report on overdoses from the North Bay Parry Sound District Health Unit.\n\n## Notable Items\n- Auditors expect to complete the 2024 audit by end of May, with Financial Statements presented to the board on June 12, 2025\n- Payables close February 14, 2025, allowing completion of audit files for LHC, DSSAB, and NOAH\n- Audit team and auditors will hold bi-weekly calls to maintain communication and stay on schedule\n\n---\n*Next regular meeting: Thursday, March 13, 2025 at 6:30 PM via Zoom Video Conference*",
@@ -5498,10 +5802,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2025/february-board-agenda__55866dae.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2025/february-board-minutes__c155d0de.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/2-february-board-package__5d1ae2a2.pdf"
+          "video_url": null
         },
         {
           "date": "2025-01-09",
@@ -5517,14 +5818,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/cpiausc5/january-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/0xodlhqk/january-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/zkdiocjc/1-january-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/cpiausc5/january-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/0xodlhqk/january-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/zkdiocjc/1-january-board-package.pdf",
           "extra_docs": [
             {
               "label": "January CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/cypf0v14/january-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2025/january-cao-report__a7bc2699.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/cpiausc5/january-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/january-board-agenda__5a459a03.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/0xodlhqk/january-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2025/january-board-minutes__81701448.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/zkdiocjc/1-january-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/1-january-board-package__c793b355.pdf"
+            },
+            {
+              "label": "January CAO Report",
+              "url": "https://www.psdssab.org/media/cypf0v14/january-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Jan 9, 2025**\n\n## Key Decisions\n- Rick Zanussi elected as Chair for 2025\n- Jerry Brandt elected as Vice-Chair for 2025\n- Approved board appointments for Parry Sound District Housing Corporation (15 directors and 5 officers)\n- Approved board appointments for Non-Profit Organization for Almaguin Housing (N.O.A.H.) Inc. (15 directors and 5 officers)\n- Authorized borrowing up to $1,000,000 via promissory notes and $250,000 via corporate credit cards through February 13, 2026\n- Appointed KPMG LLP as auditors for the year ended December 31, 2025\n\n## Main Topics\n- **Homelessness crisis**: The CAO reported on a joint press conference held by NOSDA, AMO, and OMSSA regarding Ontario's homelessness crisis. The board will issue its own press release and board members will receive a link to the full report.\n- **2025 budget preparation**: Finance staff are finalizing the budget with focus on ensuring childcare operations are adequately funded. The complete budget will be presented to the board on February 13 for approval, with advance copies sent for review.\n- **Year-end financial work**: Staff are managing year-end funding and preparing for the 2024 audit reconciliation. Monthly financial statements comparing budget to actual will be presented throughout 2025.\n\n## Notable Items\n- 2025 Budget presentation scheduled for February 13, 2025 board meeting\n- Board members should submit budget questions to sroy@psdssab.org in advance to expedite approval and avoid delays to municipal budgets\n- Borrowing authorization remains in effect until February 13, 2026\n- NBPSDHU Overdose Report received as correspondence\n\n---\n*Next regular meeting: Thursday, February 13, 2025 at 6:30 PM via Zoom Video Conference*",
@@ -5533,10 +5853,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2025/january-board-agenda__5a459a03.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2025/january-board-minutes__81701448.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/1-january-board-package__c793b355.pdf"
+          "video_url": null
         },
         {
           "date": "2024-12-12",
@@ -5552,14 +5869,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/tplahlrd/december-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/hayl0fn3/december-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/pjrmawhv/k-december-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/tplahlrd/december-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/hayl0fn3/december-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/pjrmawhv/k-december-board-package.pdf",
           "extra_docs": [
             {
               "label": "December CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/knwdva1y/december-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2024/december-cao-report__af635e23.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/tplahlrd/december-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2024/december-board-agenda__eb841e7f.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/hayl0fn3/december-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2024/december-board-minutes__98a4130d.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/pjrmawhv/k-december-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/k-december-board-package__00141bba.pdf"
+            },
+            {
+              "label": "December CAO Report",
+              "url": "https://www.psdssab.org/media/knwdva1y/december-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Dec 20, 2024**\n\n## Key Decisions\n- Approved removal of minimum age requirement for all market units at The Meadow View housing facility\n- Approved the Value for Money Audit of directly operated child care services, as mandated by the Ministry of Education (completed by December 31, 2024 deadline)\n- Appointed KPMG LLP as auditors for the DSSAB for the year ended December 31, 2024\n- Approved November 14, 2024 meeting minutes\n- Approved meeting agenda as presented\n\n## Main Topics\n- **Finance and Budget**: Director of Finance reported that program budgets were submitted on time and work is underway on the 2025 Draft Operating and Capital Budget. Childcare budgets required significant revision due to new cost-based funding model. All financial systems setup is complete.\n- **Audit Planning**: The 2024 audit is scheduled for April 7-18, 2025, with completion targeted by June 30, 2025. An actuary has been hired to ensure compliance with Public Sector Accounting Standards, starting January 2025.\n- **Housing and Affordable Housing**: Staff reviewed a letter from the Ministry of Municipal Affairs and Housing regarding funding opportunities. The board determined the DSSAB does not qualify for available funding but noted the importance of municipalities supporting affordable housing through their Official Plans.\n- **Community Support**: The Sponsor a Family Program raised $6,660 in 2024, more than double the previous year's fundraising.\n\n## Notable Items\n- 2024 Audit scheduled for April 7-18, 2025, with completion by June 30, 2025\n- Actuary engagement begins January 2025 for employee benefits compliance\n- Meadow View housing facility will now allow families and children in market units\n- Value for Money Audit for child care services completed to meet Ministry of Education's December 31, 2024 deadline\n- Board meeting dates for 2025 have been established\n\n---\n*Next regular meeting: Thursday, January 9, 2025 at 6:30 PM via Zoom Video Conference*",
@@ -5568,10 +5904,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2024/december-board-agenda__eb841e7f.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2024/december-board-minutes__98a4130d.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/k-december-board-package__00141bba.pdf"
+          "video_url": null
         },
         {
           "date": "2024-11-14",
@@ -5587,14 +5920,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/gcfdgadq/november-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/swvfwzia/november-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/jisntf2f/j-november-board-agenda-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/gcfdgadq/november-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/swvfwzia/november-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/jisntf2f/j-november-board-agenda-package.pdf",
           "extra_docs": [
             {
               "label": "November CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/bqchspyu/november-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2024/november-cao-report__92290ff2.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/gcfdgadq/november-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2024/november-board-agenda__f21c2c0f.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/swvfwzia/november-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2024/november-board-minutes__a3eccccf.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/jisntf2f/j-november-board-agenda-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/j-november-board-agenda-package__b40ecd84.pdf"
+            },
+            {
+              "label": "November CAO Report",
+              "url": "https://www.psdssab.org/media/bqchspyu/november-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Nov 14, 2024**\n\n## Key Decisions\n- Approved the agenda for the November 14, 2024 meeting\n- Approved the October 10, 2024 meeting minutes\n- Approved a revised Traditional Land Acknowledgement\n- Received reports on the 2024-2025 Canada Ontario Housing Benefits allocation\n- Received updates on the Esprit renovation project and Social Services Relief Fund allocations\n- Reviewed a new Technology Asset Disposal Policy\n\n## Main Topics\n- **New Finance Director**: The board welcomed Sylvia Roy as the new Director of Finance\n- **Childcare Expansion**: New childcare spaces are being created at Adventure Academy and Waubeek Early Learning & Child Care Centre\n- **Fundraising Campaign**: The Esprit giving campaign is launching the week of the meeting\n- **Housing Programs**: The board received allocation letters for Canada Ontario Housing Benefits and related housing initiatives (COCHI and OPHI)\n- **Land Acknowledgement**: The board approved an updated version of the Traditional Land Acknowledgement\n\n## Notable Items\n- Sylvia Roy joined the organization as Director of Finance\n- New childcare spaces are being added to two facilities\n- The Esprit giving campaign launches following this meeting\n- Multiple housing benefit programs are active and receiving allocations\n\n---\n*Next regular meeting: Monday, December 9, 2024 at 6:30 PM via Zoom Video Conference*",
@@ -5603,10 +5955,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2024/november-board-agenda__f21c2c0f.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2024/november-board-minutes__a3eccccf.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/j-november-board-agenda-package__b40ecd84.pdf"
+          "video_url": null
         },
         {
           "date": "2024-10-10",
@@ -5622,14 +5971,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/my2djcpk/october-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/bxzmfioq/october-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/azllgobk/10-october-board-agenda-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/my2djcpk/october-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/bxzmfioq/october-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/azllgobk/10-october-board-agenda-package.pdf",
           "extra_docs": [
             {
               "label": "October CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/t3upvamd/october-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2024/october-cao-report__88daf3d8.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/my2djcpk/october-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2024/october-board-agenda__1a3a0534.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/bxzmfioq/october-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2024/october-board-minutes__56582c90.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/azllgobk/10-october-board-agenda-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/10-october-board-agenda-package__d6235aba.pdf"
+            },
+            {
+              "label": "October CAO Report",
+              "url": "https://www.psdssab.org/media/t3upvamd/october-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Oct 10, 2024**\n\n## Key Decisions\n- Approved September 12, 2024 meeting minutes\n- Endorsed the Canadian Mental Health Association – Muskoka/Parry Sound (CMHA-MPS) application for Homeless and Addictions Recovery Treatment Hubs (H.A.R.T. Hub) funding from the Ministry of Health\n- Moved to in-camera session to discuss property acquisition or disposal matters, then rose from in-camera without report\n\n## Main Topics\n- **Staffing changes**: Chief Financial Officer position has been vacated; a Director of Finance position is now posted with interviews scheduled in coming weeks\n- **Compensation review**: A review of non-union staff compensation is underway (first since 2009) and will be presented to the board for discussion\n- **Child care expansion**: 26 new spaces opened at Clara's Place in Parry Sound, meeting Ministry expansion targets; centralized Child Care Application Portal is now live on the website\n- **Financial performance**: As of September 30, the DSSAB is tracking at a 20% surplus with $18.4 million in year-to-date spending through 9 months of the 2024 budget year\n\n## Notable Items\n- Chief Financial Officer Ms. Johnson completed her final day; Director of Finance interviews scheduled for coming weeks\n- Compensation review findings will be brought back to the board for review and discussion\n- Board reminded to contact IT early in the week for SharePoint issues\n- Chair noted that a speaker on Land Acknowledgements did not attend the September 27 District meeting; staff will prepare a suggested revision for board review\n\n---\n*Next regular meeting: Thursday, November 14, 2024 at 6:30 PM via Zoom Video Conference*",
@@ -5638,10 +6006,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2024/october-board-agenda__1a3a0534.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2024/october-board-minutes__56582c90.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/10-october-board-agenda-package__d6235aba.pdf"
+          "video_url": null
         },
         {
           "date": "2024-09-12",
@@ -5657,9 +6022,9 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/3x4og3bt/september-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/52jhdp4q/september-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/mdup1slb/9-september-board-agenda-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/3x4og3bt/september-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/52jhdp4q/september-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/mdup1slb/9-september-board-agenda-package.pdf",
           "extra_docs": [
             {
               "label": "September CAO Report",
@@ -5670,6 +6035,29 @@
               "label": "July/August CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/5pgejkdn/julyaugust-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2024/julyaugust-cao-report__acae4ca4.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/3x4og3bt/september-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2024/september-board-agenda__1d5ca2a5.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/52jhdp4q/september-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2024/september-board-minutes__6bda3134.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/mdup1slb/9-september-board-agenda-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/9-september-board-agenda-package__ddec611b.pdf"
+            },
+            {
+              "label": "September CAO Report",
+              "url": "https://www.psdssab.org/media/nytj2gyr/sept-cao-report.pdf"
+            },
+            {
+              "label": "July/August CAO Report",
+              "url": "https://www.psdssab.org/media/5pgejkdn/julyaugust-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Sep 12, 2024**\n\n## Key Decisions\n- Approved June 13, 2024 meeting minutes\n- Endorsed and approved all 2024 NOSDA AGM resolutions\n- Approved draft Audited Financial Statements for DSSAB for year ended December 31, 2023\n- Approved draft Audited Financial Statements for NOAH for year ended December 31, 2023\n- Directed staff to revise the current land acknowledgement based on board feedback\n\n## Main Topics\n- **New Board Member**: Councillor Irene Smit from the Municipality of Callander was welcomed as the new representative for Area Six (covering Powassan, Nipissing Township, and Callander)\n- **Housing and Finance Modernization**: Finance and Housing Program staff completed a yearlong project to digitize Housing Operations. Improvements include a paperless system, online rent payment for tenants, digital vendor payments, and better tracking of expenses for capital planning\n- **Service Improvements**: The community can now apply for social housing through the District of Parry Sound Housing waitlist, and tenants can view all transactions on their online tenant ledger\n\n## Notable Items\n- Housing Operations is now compliant with the DSSAB's amended procurement policy and internal financial controls\n- Monthly tracking of labor and operating expenses on DSSAB and NOAH buildings supports better capital budget planning\n- The modernization efforts align with the DSSAB's Strategic Plan directive to modernize services\n\n---\n*Next regular meeting: Thursday, October 10, 2024 at 6:30 PM via Zoom Video Conference*",
@@ -5678,10 +6066,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2024/september-board-agenda__1d5ca2a5.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2024/september-board-minutes__6bda3134.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/9-september-board-agenda-package__ddec611b.pdf"
+          "video_url": null
         },
         {
           "date": "2024-06-13",
@@ -5697,14 +6082,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/2eljribn/june-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/w5geezqj/june-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/htqno1l5/6-june-board-package-compressed.pdf",
+          "agenda_url": "https://www.psdssab.org/media/2eljribn/june-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/w5geezqj/june-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/htqno1l5/6-june-board-package-compressed.pdf",
           "extra_docs": [
             {
               "label": "June CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/4idmmpkk/june-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2024/june-cao-report__3efcf6c4.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/2eljribn/june-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2024/june-board-agenda__23ccb3a1.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/w5geezqj/june-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2024/june-board-minutes__7d1d82f4.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/htqno1l5/6-june-board-package-compressed.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/6-june-board-package-compressed__1d778b0e.pdf"
+            },
+            {
+              "label": "June CAO Report",
+              "url": "https://www.psdssab.org/media/4idmmpkk/june-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Jun 13, 2024**\n\n## Key Decisions\n- **Approved emergency elevator repairs** at 66 Church Street for $94,780.00 plus HST, including replacement of elevator cab flooring (Resolution 24 06 02)\n- **Approved May 9, 2024 meeting minutes** as presented (Resolution 24 06 01)\n- **Held in-camera session** to discuss property acquisition/disposal, employee negotiations, and third-party contract negotiations (Resolution 24 06 03)\n\n## Main Topics\n- **Financial update**: The board reviewed April 2024 year-to-date financial statements showing the organization is tracking at a 12.3% surplus on its operating budget, with approximately $7.4 million in spending through the first four months of the year\n- **Housing and homelessness initiatives**: Staff presented updates on the Annual Housing & Homelessness Plan for 2023-2024 and the 2024-25 Homelessness Prevention Plan Program Investment Plan\n- **Child care expansion**: Staff provided an update on directed growth initiatives for child care service management\n\n## Notable Items\n- Meeting was moved up in the agenda due to severe thunderstorm and tornado watch to ensure critical decisions could be made before potential power loss\n- Elevator repair at 66 Church Street is an emergency maintenance project requiring immediate board approval\n- Next regular meeting scheduled for July 11, 2024\n\n---\n*Next regular meeting: Thursday, July 11, 2024 at 6:30 PM via Zoom Video Conference*",
@@ -5713,10 +6117,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2024/june-board-agenda__23ccb3a1.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2024/june-board-minutes__7d1d82f4.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/6-june-board-package-compressed__1d778b0e.pdf"
+          "video_url": null
         },
         {
           "date": "2024-05-09",
@@ -5732,14 +6133,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/r5yh2ux3/may-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/givlrn14/may-board-minutes-approved.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/2pcfquet/5-may-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/r5yh2ux3/may-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/givlrn14/may-board-minutes-approved.pdf",
+          "package_url": "https://www.psdssab.org/media/2pcfquet/5-may-board-package.pdf",
           "extra_docs": [
             {
               "label": "May CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/5eija3yn/may-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2024/may-cao-report__31ef4b3a.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/r5yh2ux3/may-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2024/may-board-agenda__79112c4b.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/givlrn14/may-board-minutes-approved.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2024/may-board-minutes-approved__ec2cadd7.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/2pcfquet/5-may-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/5-may-board-package__5c8b0290.pdf"
+            },
+            {
+              "label": "May CAO Report",
+              "url": "https://www.psdssab.org/media/5eija3yn/may-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**May 9, 2024**\n\n## Key Decisions\n- Approved April 11, 2024 meeting minutes\n- Approved tender award to Design Roofing/Northern Glass & Metal for window, screen, and door replacement at Sunset Court (22A Belvedere Ave, Parry Sound) for $1,212,000.00 plus HST\n- Moved to in-camera session to discuss employee negotiations\n- Adjourned meeting at 7:03 PM\n\n## Main Topics\n- **Finance and Audit**: Staff are working with new auditors (KPMG LLP) on the 2023 audit while enhancing internal controls and financial reporting to meet public sector accounting standards\n- **System Implementation**: Finance and Housing Operations teams are collaborating on new digital systems including a social housing work order system, digital vendor payments, tenant services online portal, waiting list management, and asset management tools to improve efficiency and community services\n- **Budget Communication**: The 2024 final budget has been posted to the DSSAB website, with municipal staff notified and directed to contact the CFO with questions\n- **Staff Attendance**: The CAO attended the OMSSA Exchange Conference in Toronto and will attend the NOSDA AGM in Sudbury at the end of June\n\n## Notable Items\n- Sunset Court capital project totals $1,212,000.00 plus HST for window and door replacements\n- Employee negotiations were discussed in closed session\n- Multiple new digital systems are being implemented to modernize service delivery\n\n---\n*Next regular meeting: Thursday, June 13, 2024 at 6:30 PM via Zoom Video Conference*",
@@ -5748,10 +6168,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2024/may-board-agenda__79112c4b.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2024/may-board-minutes-approved__ec2cadd7.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/5-may-board-package__5c8b0290.pdf"
+          "video_url": null
         },
         {
           "date": "2024-04-11",
@@ -5767,14 +6184,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/2yzdil5u/april-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/cbciwgol/april-board-minutes-approved.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/fyqbaney/4-april-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/2yzdil5u/april-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/cbciwgol/april-board-minutes-approved.pdf",
+          "package_url": "https://www.psdssab.org/media/fyqbaney/4-april-board-package.pdf",
           "extra_docs": [
             {
               "label": "April CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/gfcfvwh0/april-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2024/april-cao-report__1e6f2d45.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/2yzdil5u/april-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2024/april-board-agenda__a60595e0.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/cbciwgol/april-board-minutes-approved.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2024/april-board-minutes-approved__4f0a59c1.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/fyqbaney/4-april-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/4-april-board-package__397d12ba.pdf"
+            },
+            {
+              "label": "April CAO Report",
+              "url": "https://www.psdssab.org/media/gfcfvwh0/april-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Apr 11, 2024**\n\n## Key Decisions\n- Approved March 14, 2024 meeting minutes\n- Passed resolution calling on Ontario Premier and Minister of Children, Community and Social Services to set Ontario Works rates based on local market costs for essentials, adjusted annually by Consumer Price Index\n- Awarded renovation tender to WS Morgan Construction for $1,159,380 plus $115,938 contingency (total $1,275,318)\n- Approved revised Procurement Policy\n- Approved Approval & Signing Authorization Policy\n- Directed staff to proceed with amalgamation of child care spaces at Waubeek Early Learning & Child Care Centre\n\n## Main Topics\n- **Ontario Works advocacy**: The board passed a resolution requesting the provincial government adjust Ontario Works benefit rates based on actual local costs for food, housing, transportation, and other essentials, with annual adjustments tied to inflation\n- **Building renovations**: Approved a major renovation project, awarding the contract to WS Morgan Construction\n- **Financial and administrative policies**: Updated procurement and signing authorization policies to reflect current practices\n- **Child care consolidation**: Approved plans to combine child care spaces at the Waubeek facility\n- **Finance updates**: Staff reported progress on the 2023 audit with new auditors KPMG, and ongoing work on digital payment systems and work order management\n\n## Notable Items\n- Renovation project total cost: $1,275,318 (including 10% contingency)\n- Resolution on Ontario Works rates will be sent to the Premier, provincial ministers, local MPPs, member municipalities, and several municipal associations\n- Finance team implementing digital vendor payments and digital tenant revenue systems\n- District Municipal Association meeting scheduled for May 17, 2024 in Emsdale with provincial and federal political representatives\n\n---\n*Next regular meeting: Thursday, May 9, 2024 at 6:30 PM via Zoom Video Conference*",
@@ -5783,10 +6219,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2024/april-board-agenda__a60595e0.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2024/april-board-minutes-approved__4f0a59c1.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/4-april-board-package__397d12ba.pdf"
+          "video_url": null
         },
         {
           "date": "2024-03-14",
@@ -5802,14 +6235,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/dkgdk1oe/march-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/0k5nsp2s/march-board-minutes-approved.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/cj2jatm1/march-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/dkgdk1oe/march-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/0k5nsp2s/march-board-minutes-approved.pdf",
+          "package_url": "https://www.psdssab.org/media/cj2jatm1/march-board-package.pdf",
           "extra_docs": [
             {
               "label": "March CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/1nrhq231/march-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2024/march-cao-report__c32b551b.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/dkgdk1oe/march-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2024/march-board-agenda__cb1c4df1.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/0k5nsp2s/march-board-minutes-approved.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2024/march-board-minutes-approved__323f6057.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/cj2jatm1/march-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/march-board-package__433d880b.pdf"
+            },
+            {
+              "label": "March CAO Report",
+              "url": "https://www.psdssab.org/media/1nrhq231/march-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Mar 14, 2024**\n\n## Key Decisions\n- Approved February 8, 2024 meeting minutes\n- Passed resolution supporting the Reaching Home Funding Resolution from NOSDA, with copies to be sent to MPs Scott Aitchison (Parry Sound-Muskoka) and Anthony Rota (Nipissing-Timiskaming) and local municipalities\n- Adopted the 2024 Draft Operating and Capital Budgets\n- Held an in-camera session to discuss property matters, contract negotiations, employee negotiations, and personnel information\n\n## Main Topics\n- **Staffing changes**: Starting April 1st, Jennifer Harris will move to a temporary role in Human Resources. JJ Blower will take over her duties as the main Board contact.\n- **Reaching Home Funding**: The Board reviewed and endorsed a funding resolution, committing to forward it to federal and local representatives for their support.\n- **Budget approval**: The Board reviewed and adopted the draft operating and capital budgets for 2024.\n\n## Notable Items\n- Jennifer Harris transitions to HR on April 1, 2024; JJ Blower becomes primary Board contact\n- Reaching Home Funding Resolution forwarded to two MPs and District municipalities for support\n- 2024 budgets now approved and adopted\n\n---\n*Next regular meeting: Thursday, April 11, 2024 at 6:30 PM via Zoom Video Conference*",
@@ -5818,10 +6270,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2024/march-board-agenda__cb1c4df1.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2024/march-board-minutes-approved__323f6057.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/march-board-package__433d880b.pdf"
+          "video_url": null
         },
         {
           "date": "2024-02-08",
@@ -5837,14 +6286,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/5ouofvct/february-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/o1mb315w/february-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/1zfekjga/february-board-package-updated.pdf",
+          "agenda_url": "https://www.psdssab.org/media/5ouofvct/february-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/o1mb315w/february-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/1zfekjga/february-board-package-updated.pdf",
           "extra_docs": [
             {
               "label": "February CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/0o1pz14d/february-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2024/february-cao-report__1901f490.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/5ouofvct/february-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2024/february-board-agenda__72181bd1.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/o1mb315w/february-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2024/february-board-minutes__e1ffc15e.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/1zfekjga/february-board-package-updated.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/february-board-package-updated__850112e9.pdf"
+            },
+            {
+              "label": "February CAO Report",
+              "url": "https://www.psdssab.org/media/0o1pz14d/february-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Feb 8, 2024**\n\n## Key Decisions\n- Approved January 11, 2024 meeting minutes\n- Approved partnership with Kenora District Services Board and District of Rainy River Services Board to conduct a ministry-mandated audit of Directly Operated Licensed Child Care\n- Deferred decision on Reaching Home Funding Resolution to a future meeting\n- Held an in-camera session regarding property acquisition or disposal (no report issued)\n\n## Main Topics\n- **Strategic Plan Update**: Board reviewed a written report on the strategic plan\n- **Child Care Audit**: Board agreed to partner with two other regional services boards to complete a required government audit of the board's directly operated child care services\n- **Board Attendance**: Annual attendance report for board members was presented and will be provided to municipalities upon request\n\n## Notable Items\n- Rick Zanussi was recognized for 25 years of service on the PSDSSAB Board\n- Board member attendance reports will now be prepared annually\n- One funding resolution was postponed and requires further discussion at a future meeting\n\n---\n*Next regular meeting: Thursday, March 14, 2024 at 6:30 PM via Zoom Video Conference*",
@@ -5853,10 +6321,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2024/february-board-agenda__72181bd1.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2024/february-board-minutes__e1ffc15e.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/february-board-package-updated__850112e9.pdf"
+          "video_url": null
         },
         {
           "date": "2024-01-11",
@@ -5872,14 +6337,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/b2fkq5bd/january-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/pq5fbfvh/january-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/lyonlsfs/january-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/b2fkq5bd/january-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/pq5fbfvh/january-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/lyonlsfs/january-board-package.pdf",
           "extra_docs": [
             {
               "label": "January CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/qd4afsy2/january-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2024/january-cao-report__ea7833ee.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/b2fkq5bd/january-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2024/january-board-agenda__f453abdf.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/pq5fbfvh/january-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2024/january-board-minutes__73c1eb46.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/lyonlsfs/january-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/january-board-package__e9572932.pdf"
+            },
+            {
+              "label": "January CAO Report",
+              "url": "https://www.psdssab.org/media/qd4afsy2/january-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Jan 11, 2024**\n\n## Key Decisions\n- Rick Zanussi elected as Chair for 2024\n- Jerry Brandt elected as Vice-Chair for 2024\n- Approved board appointments for Parry Sound District Housing Corporation (LHC) with Rick Zanussi as Chair and Jerry Brandt as Vice-Chair\n- Approved board appointments for Non-Profit Organization for Almaguin Housing (N.O.A.H.) Inc. with same officer structure\n- Authorized borrowing up to $1,000,000 via promissory notes and $200,000 via corporate credit cards through February 13, 2025\n- Approved December 14, 2023 meeting minutes\n\n## Main Topics\n- **Leadership transitions**: The board held annual elections for Chair and Vice-Chair positions, with Rick Zanussi and Jerry Brandt taking these roles respectively.\n- **Board appointments**: The board confirmed the same slate of 15 directors and officers for both the Housing Corporation and N.O.A.H. housing organization.\n- **Financial preparation**: The CFO reported that finance staff are reconciling 2023 accounts ahead of the annual audit beginning in March, with further adjustments expected to the financial statements.\n- **IT updates**: The CAO highlighted the Information Technology department (3 staff) and announced monthly IT updates will be provided going forward.\n- **Staff recognition**: The board recognized Jamie McGarvey's 20 years of service on the DSSAB Board.\n\n## Notable Items\n- 2023 audit begins in March\n- Borrowing authorization valid through February 13, 2025\n- Monthly IT updates will be provided to the board\n- Board held an in-camera session regarding employee negotiations (no report issued)\n\n---\n*Next regular meeting: Thursday, February 8, 2024 at 6:30 PM via Zoom Video Conference*",
@@ -5888,10 +6372,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2024/january-board-agenda__f453abdf.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2024/january-board-minutes__73c1eb46.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/january-board-package__e9572932.pdf"
+          "video_url": null
         },
         {
           "date": "2023-12-08",
@@ -5907,14 +6388,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/yz0berrr/december-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/m1lla0xi/december-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/xwwe5suw/december-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/yz0berrr/december-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/m1lla0xi/december-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/xwwe5suw/december-board-package.pdf",
           "extra_docs": [
             {
               "label": "December CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/b5jmh4fi/december-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2023/december-cao-report__9e504289.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/yz0berrr/december-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/december-board-agenda__1d29ec24.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/m1lla0xi/december-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/december-board-minutes__7b8b37dd.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/xwwe5suw/december-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/december-board-package__05ff3407.pdf"
+            },
+            {
+              "label": "December CAO Report",
+              "url": "https://www.psdssab.org/media/b5jmh4fi/december-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Dec 7, 2023**\n\n## Key Decisions\n- Approved November 9, 2023 meeting minutes (Resolution 23 12 01)\n- Moved into closed session to discuss contract negotiations with a third party (Resolution 23 12 02)\n- Exited closed session without reporting back to the full board (Resolution 23 12 03)\n- Adjourned to next regular meeting (Resolution 23 12 04)\n\n## Main Topics\n- **Service modernization progress**: Staff reported significant work on implementing the Strategic Plan's first goal to modernize services and systems. This includes a new childcare billing system for streamlined invoicing and online payments, digital signatures for documents, and digital payment capabilities in the financial system.\n- **Housing and finance collaboration**: Housing and Finance departments are working together to implement a new housing waitlist system, work order and maintenance modules, plus online rent payment and digital vendor payment options.\n- **Child Care & Early Years Plan**: A written update on the 2023 Child Care & Early Years Plan was presented for information.\n- **Staff recognition**: The CAO acknowledged the organization's busy year and thanked all staff for their commitment and daily work.\n\n## Notable Items\n- New childcare billing system is now operational to improve collections and enable online payments\n- Digital payment infrastructure has been implemented across financial operations\n- Housing waitlist system implementation is underway with Finance collaboration\n\n---\n*Next regular meeting: Thursday, January 11, 2024 at 6:30 PM via Zoom Video Conference*",
@@ -5923,10 +6423,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2023/december-board-agenda__1d29ec24.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2023/december-board-minutes__7b8b37dd.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/december-board-package__05ff3407.pdf"
+          "video_url": null
         },
         {
           "date": "2023-11-09",
@@ -5942,14 +6439,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/prmpufm4/november-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/ymrfk2w3/november-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/cynmrkch/november-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/prmpufm4/november-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/ymrfk2w3/november-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/cynmrkch/november-board-package.pdf",
           "extra_docs": [
             {
               "label": "November CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/pbsj0ad1/november-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2023/november-cao-report__7223e1e7.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/prmpufm4/november-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/november-board-agenda__f7d7595f.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/ymrfk2w3/november-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/november-board-minutes__8114a5a5.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/cynmrkch/november-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/november-board-package__70a1cbcd.pdf"
+            },
+            {
+              "label": "November CAO Report",
+              "url": "https://www.psdssab.org/media/pbsj0ad1/november-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Nov 9, 2023**\n\n## Key Decisions\n- Approved October 12, 2023 meeting minutes\n- Appointed KPMG LLP as auditors for the District of Parry Sound Social Services Administration Board for the year ended December 31, 2023\n- Passed resolution supporting the National Housing Accord and its 10 recommendations to address Canada's rental housing crisis\n- Agreed to forward the housing resolution to Members of Parliament, Federal Minister of Finance, Federal Minister of Housing, and local municipalities for their support\n- Held an in-camera session to discuss contract negotiations with a third party (no report issued)\n\n## Main Topics\n- **Auditor Appointment**: The board reviewed and discussed the cost and location of the new auditing firm before selecting KPMG LLP\n- **National Housing Accord**: The board considered a written report on the National Housing Accord's multi-sector approach to addressing the rental housing crisis and voted to endorse it\n- **Administrative Updates**: The Chief Administrative Officer and Chief Financial Officer presented reports to the board\n\n## Notable Items\n- December 2023 meeting will be held one week earlier than usual on Thursday, December 7, 2023 (instead of the second Thursday)\n- The board will communicate its housing accord support to federal and local government representatives\n- Meeting conducted via Zoom video conference\n\n---\n*Next regular meeting: Thursday, December 7, 2023 at 6:30 PM via Zoom Video Conference*",
@@ -5958,10 +6474,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2023/november-board-agenda__f7d7595f.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2023/november-board-minutes__8114a5a5.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/november-board-package__70a1cbcd.pdf"
+          "video_url": null
         },
         {
           "date": "2023-10-12",
@@ -5977,14 +6490,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/syejmh1v/october-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/ub4djylv/october-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/khuhc0bc/october-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/syejmh1v/october-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/ub4djylv/october-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/khuhc0bc/october-board-package.pdf",
           "extra_docs": [
             {
               "label": "October CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/bdzdevil/october-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2023/october-cao-report__dd764354.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/syejmh1v/october-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/october-board-agenda__bae28f38.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/ub4djylv/october-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/october-board-minutes__3ca37576.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/khuhc0bc/october-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/october-board-package__38e627ec.pdf"
+            },
+            {
+              "label": "October CAO Report",
+              "url": "https://www.psdssab.org/media/bdzdevil/october-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Oct 12, 2023**\n\n## Key Decisions\n- Approved September 14, 2023 meeting minutes (Resolution 23-10-01)\n- Moved to in-camera session to discuss employee negotiations and third-party contract negotiations (Resolution 23-10-02)\n- Rose from in-camera session without public report (Resolution 23-10-03)\n- Adjourned meeting (Resolution 23-10-04)\n\n## Main Topics\n- The Board Chair acknowledged three longtime staff members who are retiring\n- Staff commendations were given to the Ontario Works team for strong employment outcomes performance\n- Municipal presentations were delivered by Ms. MacKenzie and Ms. Blower\n- The Chief Administrative Officer and Chief Financial Officer were available to answer questions from board members\n\n## Notable Items\n- Three staff retirements were recognized\n- Employee contract negotiations and third-party contract discussions took place in private session\n- Meeting was held at the DSSAB Office in Parry Sound\n\n---\n*Next regular meeting: Thursday, November 9, 2023 at 6:30 PM via Zoom Video Conference*",
@@ -5993,10 +6525,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2023/october-board-agenda__bae28f38.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2023/october-board-minutes__3ca37576.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/october-board-package__38e627ec.pdf"
+          "video_url": null
         },
         {
           "date": "2023-09-14",
@@ -6012,14 +6541,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/2nsbbpzk/september-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/wuylmynk/september-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/aaboeysw/september-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/2nsbbpzk/september-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/wuylmynk/september-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/aaboeysw/september-board-package.pdf",
           "extra_docs": [
             {
               "label": "September CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/xhynihqw/september-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2023/september-cao-report__e5c24b8f.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/2nsbbpzk/september-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/september-board-agenda__2bea3693.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/wuylmynk/september-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/september-board-minutes__8d28f66f.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/aaboeysw/september-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/september-board-package__42c1974e.pdf"
+            },
+            {
+              "label": "September CAO Report",
+              "url": "https://www.psdssab.org/media/xhynihqw/september-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Sep 14, 2023**\n\n## Key Decisions\n- Approved meeting minutes from July 13, 2023\n- Approved meeting minutes from July 25, 2023\n- Approved the 2023-2025 Investment Plan for Canada-Ontario Community Housing Initiative (COCHI), Ontario Priorities Housing Initiative (OPHI), and Canada-Ontario Housing Benefit (COHB)\n- Held an in-camera session to discuss contract negotiations with a third party (no report issued)\n\n## Main Topics\n- Financial report review presented by Chief Financial Officer Shannon Johnson\n- 2022 Final Audit Management Letter reviewed for information\n- Housing investment planning for the 2023-2025 period across three provincial/federal housing programs\n- Welcome of new board member Ryan Baptiste\n\n## Notable Items\n- The 2023-2025 housing investment plan covers three major funding programs: COCHI, OPHI, and COHB\n- Board conducted confidential discussions regarding contract negotiations but released no details to the public record\n\n---\n*Next regular meeting: Thursday, October 12, 2023 at 6:30 PM via Zoom Video Conference*",
@@ -6028,10 +6576,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2023/september-board-agenda__2bea3693.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2023/september-board-minutes__8d28f66f.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/september-board-package__42c1974e.pdf"
+          "video_url": null
         },
         {
           "date": "2023-07-25",
@@ -6047,20 +6592,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/dohokr30/july-special-meeting-of-the-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/bwypsyft/july-board-minutes-special-meeting.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/zxgdgr24/july-special-meeting-of-the-board-package.pdf",
-          "extra_docs": [],
+          "agenda_url": "https://www.psdssab.org/media/dohokr30/july-special-meeting-of-the-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/bwypsyft/july-board-minutes-special-meeting.pdf",
+          "package_url": "https://www.psdssab.org/media/zxgdgr24/july-special-meeting-of-the-board-package.pdf",
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/dohokr30/july-special-meeting-of-the-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/july-special-meeting-of-the-board-agenda__18188d36.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/bwypsyft/july-board-minutes-special-meeting.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/july-board-minutes-special-meeting__5c39c6c7.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/zxgdgr24/july-special-meeting-of-the-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/july-special-meeting-of-the-board-package__1048fe40.pdf"
+            }
+          ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Jul 25, 2023**\n\n## Key Decisions\n- Approved awarding the roof replacement tender for 66 Waubeek Street to LaFleche Roofing Limited for $215,491 (including HST)\n\n## Main Topics\n- Roof replacement project at 66 Waubeek Street was reviewed and discussed, with a tender recommendation presented by the CFO\n\n## Notable Items\n- Roof replacement contract value: $215,491 inclusive of HST\n- Project contractor: LaFleche Roofing Limited\n\n---\n*Next regular meeting: Thursday, September 14, 2023 at 6:30 PM via Zoom Video Conference*",
           "events": [],
           "cancelled": false,
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2023/july-special-meeting-of-the-board-agenda__18188d36.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2023/july-board-minutes-special-meeting__5c39c6c7.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/july-special-meeting-of-the-board-package__1048fe40.pdf"
+          "video_url": null
         },
         {
           "date": "2023-07-13",
@@ -6076,14 +6634,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/n2vapyli/july-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/ndwntag3/july-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/q00hdkpy/july-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/n2vapyli/july-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/ndwntag3/july-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/q00hdkpy/july-board-package.pdf",
           "extra_docs": [
             {
               "label": "July 13 CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/oshjdhkx/july-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2023/july-cao-report__f57443ce.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/n2vapyli/july-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/july-board-agenda__4d6640e9.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/ndwntag3/july-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/july-board-minutes__c1ab6d0e.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/q00hdkpy/july-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/july-board-package__4befc694.pdf"
+            },
+            {
+              "label": "July 13 CAO Report",
+              "url": "https://www.psdssab.org/media/oshjdhkx/july-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Jul 13, 2023**\n\n## Key Decisions\n- Approved June 8, 2023 meeting minutes\n- Approved insurance renewal with Canada BrokerLink (Ontario) Inc. through Intact Public Entities Inc. for $101,084 plus taxes, effective July 8, 2023 through July 8, 2024\n- Approved amendment to replace Director Sean Cotton with Director Ryan Baptiste on the Parry Sound District Housing Corporation board\n- Endorsed and approved 2023 NOSDA AGM resolutions\n- Approved draft Audited Financial Statements for the year ended December 31, 2022\n- Awarded consulting services contract to Mitchell Jensen Architects Inc. for window replacement at 22A Belvedere Ave. in the amount of $27,688.39 inclusive of HST\n- Approved cancellation of August 2023 meeting\n\n## Main Topics\n- The Board welcomed Ryan Baptiste from the Village of Burk's Falls as Area 4's second representative\n- Financial reports were reviewed, including mention of DSSAB funds loaned to NOAH\n- Insurance coverage renewal was discussed and approved for the coming year\n- Audited financial statements for 2022 were presented and approved\n- A consulting contract for building maintenance (window replacement) was awarded following an in-camera session\n\n## Notable Items\n- Insurance renewal cost: $101,084 plus applicable taxes\n- Window replacement consulting contract: $27,688.39 inclusive of HST\n- No regular meeting will be held in August 2023\n- Board congratulated Human Resources department on recent successful hiring\n\n---\n*Next regular meeting: Thursday, September 14, 2023 at 6:30 PM via Zoom Video Conference*",
@@ -6092,10 +6669,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2023/july-board-agenda__4d6640e9.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2023/july-board-minutes__c1ab6d0e.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/july-board-package__4befc694.pdf"
+          "video_url": null
         },
         {
           "date": "2023-06-08",
@@ -6111,14 +6685,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/d1sb4ama/june-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/gr2bqrmz/june-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/n1mp0pbr/june-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/d1sb4ama/june-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/gr2bqrmz/june-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/n1mp0pbr/june-board-package.pdf",
           "extra_docs": [
             {
               "label": "June CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/gu2lxbnl/june-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2023/june-cao-report__96576dd7.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/d1sb4ama/june-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/june-board-agenda__cd83f6f7.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/gr2bqrmz/june-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/june-board-minutes__183e727c.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/n1mp0pbr/june-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/june-board-package__9090d00a.pdf"
+            },
+            {
+              "label": "June CAO Report",
+              "url": "https://www.psdssab.org/media/gu2lxbnl/june-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Jun 8, 2023**\n\n## Key Decisions\n- Approved May 11, 2023 meeting minutes (Resolution 23 06 01)\n- Moved to in-camera session to discuss property security and personnel matters (Resolution 23 06 02)\n- Rose from in-camera session without report (Resolution 23 06 03)\n- Adjourned to next regular meeting (Resolution 23 06 04)\n\n## Main Topics\n- **Area 4 Representative**: The Board Chair reported that an Area 4 representative appointment is expected to be approved soon, pending final approval from one municipality.\n- **Housing & Homelessness Annual Report**: The Board reviewed the District of Parry Sound Housing & Homelessness Annual Report for 2022-2023. Staff thanked internal and external partners who collaborated on the report.\n- **Financial Report**: The Chief Financial Officer presented and reviewed the financial report with the Board.\n\n## Notable Items\n- The Board acknowledged contributions from Ms. Robinson and community partners in developing the Housing & Homelessness action plan\n- In-camera session addressed confidential matters related to property security and personnel information\n\n---\n*Next regular meeting: Thursday, July 13, 2023 at 6:30 PM via Zoom Video Conference*",
@@ -6127,10 +6720,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2023/june-board-agenda__cd83f6f7.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2023/june-board-minutes__183e727c.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/june-board-package__9090d00a.pdf"
+          "video_url": null
         },
         {
           "date": "2023-05-11",
@@ -6146,14 +6736,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/iogbtm0r/may-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/nadfuqde/may-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/2yhdv2kj/may-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/iogbtm0r/may-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/nadfuqde/may-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/2yhdv2kj/may-board-package.pdf",
           "extra_docs": [
             {
               "label": "May CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/rshhikp0/may-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2023/may-cao-report__ac895789.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/iogbtm0r/may-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/may-board-agenda__dedc928d.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/nadfuqde/may-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/may-board-minutes__f066e4a3.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/2yhdv2kj/may-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/may-board-package__9650c877.pdf"
+            },
+            {
+              "label": "May CAO Report",
+              "url": "https://www.psdssab.org/media/rshhikp0/may-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**May 11, 2023**\n\n## Key Decisions\n- Approved April 13, 2023 meeting minutes (Resolution 23-05-01)\n- Moved into closed session to discuss contract negotiations with a third party (Resolution 23-05-02)\n- Exited closed session without public report (Resolution 23-05-03)\n- Adjourned meeting (Resolution 23-05-04)\n\n## Main Topics\n- **Board vacancy**: Area 4 Board Member Sean Cotton has resigned. Municipalities in that area are currently searching for a replacement.\n- **Homelessness Prevention Program**: The Board reviewed a written investment plan for the Homelessness Prevention Program (HPP), presented by the Chief Administrative Officer.\n- **Financial reporting**: The Chief Financial Officer will present the financial report at the June meeting rather than this meeting.\n\n## Notable Items\n- One board member vacancy in Area 4 requiring replacement\n- Contract negotiations discussion held in closed session (details not public)\n- Financial report delayed to June 8, 2023 meeting\n\n---\n*Next regular meeting: Thursday, June 8, 2023 at 6:30 PM via Zoom Video Conference*",
@@ -6162,10 +6771,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2023/may-board-agenda__dedc928d.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2023/may-board-minutes__f066e4a3.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/may-board-package__9650c877.pdf"
+          "video_url": null
         },
         {
           "date": "2023-04-13",
@@ -6181,14 +6787,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/r14hjn2t/april-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/4xco13zt/april-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/yatpq3cu/april-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/r14hjn2t/april-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/4xco13zt/april-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/yatpq3cu/april-board-package.pdf",
           "extra_docs": [
             {
               "label": "April CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/idehjfef/april-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2023/april-cao-report__6c9c2061.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/r14hjn2t/april-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/april-board-agenda__a4d2ba1f.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/4xco13zt/april-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/april-board-minutes__19436801.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/yatpq3cu/april-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/april-board-package__77c52e3d.pdf"
+            },
+            {
+              "label": "April CAO Report",
+              "url": "https://www.psdssab.org/media/idehjfef/april-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Apr 13, 2023**\n\n## Key Decisions\n- Approved March 9, 2023 meeting minutes\n- Awarded tender for duplex conversion project to Kenalex Construction Company Ltd. for $990,735 (including HST) to retrofit 4 semi-detached buildings in the housing portfolio\n- Cancelled the Esprit Expansion plan\n- Approved request to redirect SSRF 4 and SSRF 5 funding allocations from the cancelled Esprit project to the Retrofit Project instead\n\n## Main Topics\n- Board Chair Rick Zanussi and Jerry Brandt will attend the NOSDA Annual General Meeting in Thunder Bay in June\n- Strategic Plan update was presented and reviewed\n- Federal Budget update was presented and reviewed\n- Board packages are now being posted to the external website for public access\n- Financial report was reviewed by the Chief Financial Officer\n\n## Notable Items\n- Duplex conversion project valued at $990,735 will proceed with Kenalex Construction Company Ltd.\n- Esprit Expansion plan has been cancelled\n- Funding previously allocated for Esprit Expansion (SSRF 4 and SSRF 5) will be redirected to the Retrofit Project\n- Board members reminded to notify staff if unable to attend meetings\n\n---\n*Next regular meeting: Thursday, May 11, 2023 at 6:30 PM via Zoom Video Conference*",
@@ -6197,10 +6822,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2023/april-board-agenda__a4d2ba1f.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2023/april-board-minutes__19436801.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/april-board-package__77c52e3d.pdf"
+          "video_url": null
         },
         {
           "date": "2023-03-09",
@@ -6216,14 +6838,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/lyhnmg4x/march-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/isvhsle1/march-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/lnpblt5t/march-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/lyhnmg4x/march-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/isvhsle1/march-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/lnpblt5t/march-board-package.pdf",
           "extra_docs": [
             {
               "label": "March CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/p25lkzgw/march-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2023/march-cao-report__1470419f.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/lyhnmg4x/march-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/march-board-agenda__16b5c257.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/isvhsle1/march-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/march-board-minutes__228afbb7.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/lnpblt5t/march-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/march-board-package__8439d3a2.pdf"
+            },
+            {
+              "label": "March CAO Report",
+              "url": "https://www.psdssab.org/media/p25lkzgw/march-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Mar 9, 2023**\n\n## Key Decisions\n- Jerry Brandt elected as Vice-Chair for 2023\n- February 9, 2023 meeting minutes approved\n- Board passed resolution calling on Ontario provincial government to urgently address homelessness as a social, economic, and health crisis\n- Board passed resolution advocating for immediate increases to minimum wage and benefits for Early Childhood Educators in licensed child care centres, and for an accelerated ECE training program\n- Board passed resolution supporting the Canadian Alliance to End Homelessness proposal for a federal Housing Benefit\n- Jerry Brandt and six other members appointed to the Parry Sound District Housing Corporation Board\n\n## Main Topics\n- **New board members**: The Chair welcomed Janice Bray and Mike Dell as new board members and acknowledged International Women's Day.\n- **Municipal outreach**: The organization has reached out to all 22 municipalities offering to present information about DSSAB services to their councils.\n- **Property development**: Zoning and Official Plan Amendment approvals were obtained for the Waubeek Street property; next steps will be discussed.\n- **2023 budgets**: Operating and Capital budgets for 2023 were confirmed as approved and distributed to all municipalities and posted online.\n- **Mental health partnership**: A partnership with West Parry Sound Health Centre regarding a Mental Health & Addictions Worker was presented.\n- **Child care crisis**: Discussion of the shortage of qualified Early Childhood Educators and wage gaps compared to school board positions.\n\n## Notable Items\n- Board training videos are available on SharePoint for members to learn about DSSAB operations\n- Homelessness resolution calls for provincial action on emergency basis\n- Child care workforce resolution requests immediate wage increases to $25/hour and an accelerated 14-16 month ECE training program similar to PSW programs\n- Housing Benefit resolution to be sent to federal government, Prime Minister, and opposition party leaders\n\n---\n*Next regular meeting: Thursday, April 13, 2023 at 6:30 PM via Zoom Video Conference*",
@@ -6232,10 +6873,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2023/march-board-agenda__16b5c257.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2023/march-board-minutes__228afbb7.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/march-board-package__8439d3a2.pdf"
+          "video_url": null
         },
         {
           "date": "2023-02-09",
@@ -6251,14 +6889,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/laci3k25/february-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/uq3df3rq/february-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/jicporrj/february-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/laci3k25/february-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/uq3df3rq/february-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/jicporrj/february-board-package.pdf",
           "extra_docs": [
             {
               "label": "February CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/nq1ngp31/february-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2023/february-cao-report__bd26c896.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/laci3k25/february-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/february-board-agenda__fe1d756c.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/uq3df3rq/february-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/february-board-minutes__1206e590.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/jicporrj/february-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/february-board-package__e3693717.pdf"
+            },
+            {
+              "label": "February CAO Report",
+              "url": "https://www.psdssab.org/media/nq1ngp31/february-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Feb 9, 2023**\n\n## Key Decisions\n- Approved January 12, 2023 meeting minutes\n- Approved Board Honoraria and Expenses policy, maintaining mileage reimbursement at staff rate\n- Authorized borrowing up to $1,000,000 via promissory notes and up to $200,000 in corporate credit cards through February 8, 2024\n- Adopted the 2023 Draft Operating and Capital Budgets\n- Approved transfer of an easement at 66 Waubeek Street property to Prospect Street property owners at no cost to the Board\n- Deferred election of Vice-Chair to a future meeting\n\n## Main Topics\n- The Chair reported on DSSAB Act matters and noted that other boards in the Northern Ontario Service Delivery Administration (NOSDA) region are not pursuing further action on member appointment issues.\n- The Chief Administrative Officer announced that new board members will be contacted in coming weeks and that board orientation will be conducted virtually this year with materials posted to SharePoint. Staff encouraged board members to report local community issues.\n- The Chief Financial Officer indicated that detailed financial reports will be presented at the March meeting.\n\n## Notable Items\n- Board orientation will be delivered virtually in 2023, a change from previous years\n- Borrowing authorization expires February 8, 2024\n- Easement transfer at 66 Waubeek Street involves no financial cost to the Board\n\n---\n*Next regular meeting: Thursday, March 9, 2023 at 6:30 PM via Zoom Video Conference*",
@@ -6267,10 +6924,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2023/february-board-agenda__fe1d756c.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2023/february-board-minutes__1206e590.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/february-board-package__e3693717.pdf"
+          "video_url": null
         },
         {
           "date": "2023-01-12",
@@ -6286,14 +6940,33 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/aanptaf4/january-board-agenda.pdf",
-          "minutes_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/4adbqgam/january-board-minutes.pdf",
-          "package_url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/yhkbxnhy/a-january-board-package.pdf",
+          "agenda_url": "https://www.psdssab.org/media/aanptaf4/january-board-agenda.pdf",
+          "minutes_url": "https://www.psdssab.org/media/4adbqgam/january-board-minutes.pdf",
+          "package_url": "https://www.psdssab.org/media/yhkbxnhy/a-january-board-package.pdf",
           "extra_docs": [
             {
               "label": "January CAO Report",
               "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/zsiebtuu/january-cao-report.pdf",
               "archived": "files/archive/boards/psdssab/psdssab/2023/january-cao-report__87ae4bbc.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/aanptaf4/january-board-agenda.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/january-board-agenda__d3b24420.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/4adbqgam/january-board-minutes.pdf",
+              "archived": "files/archive/boards/psdssab/psdssab/2023/january-board-minutes__eb27b233.pdf"
+            },
+            {
+              "label": "Earlier package version",
+              "url": "https://media-002-ca.cdn.govstack.com/psdssab-013-ca/media/yhkbxnhy/a-january-board-package.pdf",
+              "archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/a-january-board-package__dce0ea64.pdf"
+            },
+            {
+              "label": "January CAO Report",
+              "url": "https://www.psdssab.org/media/zsiebtuu/january-cao-report.pdf"
             }
           ],
           "summary": "# PSDSSAB Meeting Summary\n\n**Jan 12, 2023**\n\n## Key Decisions\n- Rick Zanussi elected as Chair for 2023 (Resolution 23-01-01)\n- Vice-Chair election postponed until more board members are appointed\n- November 10, 2022 meeting minutes approved (Resolution 23-01-02)\n- Nine directors and four officers appointed to Parry Sound District Housing Corporation board for 2023 (Resolution 23-01-03)\n- Board moved to in-camera session to discuss property security and legal matters (Resolution 23-01-04)\n\n## Main Topics\n- **Board membership gaps**: The Chair reported that area municipalities have not yet agreed on their representatives to the board, causing attendance issues. The board lacks a formal arbitration process under the DSSAB Act to resolve these disputes.\n- **DSSAB Act concerns**: The Chair raised questions about whether the board should push for legislative changes to the DSSAB Act through NOSDA (Northern Ontario Social Development Association) and asked members to consider this for next month's agenda.\n- **Affordable housing**: Discussion of successful housing models that mix low-income, affordable, and market-rate units. The board emphasized the need to have housing projects ready for funding.\n- **Staff reports**: The Chief Administrative Officer and Chief Financial Officer presented routine reports. Board members commended staff for work completed in November and December.\n\n## Notable Items\n- Board currently operating with vacant positions due to municipal disagreement on appointments\n- Vice-Chair position remains unfilled pending additional board member appointments\n- Affordable housing initiative identified as priority for future funding and development\n- In-camera session held regarding property security and solicitor's legal opinion\n\n---\n*Next regular meeting: Thursday, February 9, 2023 at 6:30 PM via Zoom Video Conference*",
@@ -6302,10 +6975,7 @@
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
-          "video_url": null,
-          "agenda_archived": "files/archive/boards/psdssab/psdssab/2023/january-board-agenda__d3b24420.pdf",
-          "minutes_archived": "files/archive/boards/psdssab/psdssab/2023/january-board-minutes__eb27b233.pdf",
-          "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/a-january-board-package__dce0ea64.pdf"
+          "video_url": null
         }
       ],
       "name": "PSDSSAB Board",
