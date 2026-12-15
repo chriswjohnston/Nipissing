@@ -1,15 +1,18 @@
 {
-  "checked": "2026-12-14",
+  "checked": "2026-12-15",
   "bodies": {
     "council": {
       "meetings": 235,
       "totals": {
-        "no_video": 6,
+        "no_video": 7,
         "no_minutes": 9,
         "no_agenda": 17,
         "no_summary": 14
       },
       "issues": {
+        "2026-12-15 Regular": {
+          "no_video": true
+        },
         "2026-11-26 Special": {
           "no_video": true
         },
@@ -133,12 +136,16 @@
     "adjustment": {
       "meetings": 38,
       "totals": {
+        "no_agenda": 6,
+        "no_video": 3,
         "duplicate_docs": 1,
-        "no_minutes": 4,
-        "no_video": 2,
-        "no_agenda": 5
+        "no_minutes": 4
       },
       "issues": {
+        "2026-12-15 Board": {
+          "no_agenda": true,
+          "no_video": true
+        },
         "2026-02-17 Board": {
           "duplicate_docs": {
             "count": 1,
@@ -287,13 +294,10 @@
     "recreation": {
       "meetings": 33,
       "totals": {
-        "no_video": 4,
-        "no_summary": 1
+        "no_summary": 1,
+        "no_video": 3
       },
       "issues": {
-        "2026-12-14 Board": {
-          "no_video": true
-        },
         "2024-08-12 Board": {
           "no_summary": true,
           "no_video": true
