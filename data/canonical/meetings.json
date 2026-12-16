@@ -296,7 +296,17 @@
       "summary": null,
       "cancelled": false,
       "agenda_archived": "files/archive/meetings/2026/Agenda-December-15-2026__81d24881.pdf",
-      "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/Agenda-Package-December-15-2026__da5982f3.pdf"
+      "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/Agenda-Package-December-15-2026__da5982f3.pdf",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=YJjyAT7SH9o",
+          "title": "Township of Nipissing Council Meeting Dec 15.2026"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=2WxySXHoddY",
+          "title": "Township of Nipissing Council Meeting Dec 15.2026"
+        }
+      ]
     },
     {
       "date": "2026-12-01",
