@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-16",
-  "site_pdfs_scanned": 571,
+  "site_pdfs_scanned": 574,
   "bylaws": {
     "1088": {
       "in_archive": true,
@@ -3497,6 +3497,13 @@
     "2026-46": {
       "in_archive": true,
       "archive_title": "confirm the proceedings of Council at its meetings held on November 26 and December 1, 2026",
+      "archive_pdf": null,
+      "archive_source": "minutes",
+      "site_files": []
+    },
+    "2026-50": {
+      "in_archive": true,
+      "archive_title": "confirm the proceedings of Council at its meeting held on December 15, 2026",
       "archive_pdf": null,
       "archive_source": "minutes",
       "site_files": []

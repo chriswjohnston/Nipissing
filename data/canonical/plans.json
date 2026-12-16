@@ -8,8 +8,29 @@
       "kind": "Accessibility",
       "from": 2025,
       "to": 2029,
+      "listed": false,
+      "archived": "files/archive/plans/2025/2025-Accessibility-Plan-Review-Final__ded110d8.pdf",
+      "removed_seen": "2026-12-16"
+    },
+    {
+      "url": "https://nipissingtownship.com/wp-content/uploads/2026/12/2026-Accessibility-Plan-Review-Final-1.pdf",
+      "first_seen": "2026-12-16",
+      "title": "2025-2029 Accessibility Policies & Multi-Year Accessibility Plan – 2026 Review",
+      "kind": "Accessibility",
+      "from": 2025,
+      "to": 2029,
       "listed": true,
-      "archived": "files/archive/plans/2025/2025-Accessibility-Plan-Review-Final__ded110d8.pdf"
+      "archived": "files/archive/plans/2025/2026-Accessibility-Plan-Review-Final-1__79e6f1eb.pdf"
+    },
+    {
+      "url": "https://nipissingtownship.com/wp-content/uploads/2026/12/2025-Accessibility-Compliance-Report.pdf",
+      "first_seen": "2026-12-16",
+      "title": "Accessibility Plan 2025 Compliance Report",
+      "kind": "Accessibility",
+      "from": 2025,
+      "to": 2026,
+      "listed": true,
+      "archived": "files/archive/plans/2025/2025-Accessibility-Compliance-Report__b56b0932.pdf"
     },
     {
       "url": "https://nipissingtownship.com/wp-content/uploads/2026/05/Twp-of-Nipissing-2025-Asset-Management-Plan-Final.pdf",

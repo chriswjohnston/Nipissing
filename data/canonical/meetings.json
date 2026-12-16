@@ -288,12 +288,12 @@
       "year": 2026,
       "meeting_type": "Regular",
       "agenda_url": "https://nipissingtownship.com/wp-content/uploads/2026/12/Agenda-December-15-2026.pdf",
-      "minutes_url": null,
+      "minutes_url": "https://nipissingtownship.com/wp-content/uploads/2026/12/Minutes-December-15-2026.pdf",
       "package_url": "https://nipissingtownship.com/wp-content/uploads/2026/12/Agenda-Package-December-15-2026.pdf",
       "extra_docs": [],
       "title": "",
       "video_url": "https://www.youtube.com/watch?v=YJjyAT7SH9o",
-      "summary": null,
+      "summary": "# Council Meeting Summary\n\n**Dec 15, 2026**\n\n## Key Decisions\n- Approved the 2026 update to the Township's Accessibility Plan, as required by provincial legislation\n- Adopted the Mobile Device Use Policy governing council and staff use of cell phones and laptops\n- Switched cell phone service provider from Bell Mobility to Rogers, effective immediately, to realize cost savings\n- Replaced the emergency alerting system from CodeRed to Voyent Alert (a Canadian company), effective January 1, 2027\n- Appointed MNP and auditor Oscar Poloni as the Township's auditor, replacing KPMG\n- Appointed Probity Municipal Consulting as the new Integrity Commissioner, replacing retiring Anthony Fleming\n- Authorized temporary borrowing for fiscal year 2027 to cover current expenditures until tax revenue is collected\n- Approved accounts totalling $259,859.70\n- Approved a $100 donation to the Powassan Lions Club Christmas Basket program\n- **Defeated:** Councillor Barton's request to attend the New Councillor Day at the Rural Ontario Municipalities Association conference on January 23, 2027\n- **Deferred:** Request for Proposal for replacement of Fire Department Pump #2 (a 2011 pumper/tanker apparatus)\n\n## Main Topics\n- **Fire Department staffing:** Council acknowledged and appointed 29 firefighters to the Township Fire Department roster\n- **Fleet and equipment management:** Discussion of the aging Fire Department Pump #2, which has reached the end of its service life. A Request for Proposal was deferred; the apparatus is expected to be replaced by 2028 based on lead times and budgeting needs\n- **Machinery reserves:** Council authorized placing year-end reserve figures into the Machinery Reserve fund based on usage rates for Roads, Fire Department, and Landfill equipment\n- **Procurement policy:** Council received a draft updated Procurement Policy for discussion, reflecting recent changes to provincial legislation\n- **Closed session:** Council met in closed session to discuss a concern regarding financial details of a municipal program and a staff performance matter\n\n## Notable Items\n- Cell phone provider change to Rogers is effective immediately\n- Emergency alerting system switches to Voyent Alert on January 1, 2027\n- Fire Department Pump #2 replacement is forecast for 2028\n- Auditor transition from KPMG to MNP with Oscar Poloni\n- Integrity Commissioner transition from Anthony Fleming to Probity Municipal Consulting\n- Accounts approved totalling $259,859.70\n\n---\n*Next regular meeting: January 5, 2027*",
       "cancelled": false,
       "agenda_archived": "files/archive/meetings/2026/Agenda-December-15-2026__81d24881.pdf",
       "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/Agenda-Package-December-15-2026__da5982f3.pdf",
@@ -306,7 +306,8 @@
           "url": "https://www.youtube.com/watch?v=2WxySXHoddY",
           "title": "Township of Nipissing Council Meeting Dec 15.2026"
         }
-      ]
+      ],
+      "minutes_archived": "files/archive/meetings/2026/Minutes-December-15-2026__dea70cae.pdf"
     },
     {
       "date": "2026-12-01",

@@ -2064,5 +2064,18 @@
       "2026-46"
     ],
     "version": 2
+  },
+  "2026-12-15": {
+    "bylaws": {},
+    "checked": "2026-12-16",
+    "missing": [
+      "2026-50"
+    ],
+    "package": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/Agenda-Package-December-15-2026__da5982f3.pdf",
+    "status": "done",
+    "targets": [
+      "2026-50"
+    ],
+    "version": 2
   }
 }
