@@ -1,18 +1,15 @@
 {
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "bodies": {
     "council": {
       "meetings": 235,
       "totals": {
-        "no_video": 7,
+        "no_video": 6,
         "no_minutes": 9,
         "no_agenda": 17,
         "no_summary": 14
       },
       "issues": {
-        "2026-12-15 Regular": {
-          "no_video": true
-        },
         "2026-11-26 Special": {
           "no_video": true
         },
@@ -137,14 +134,13 @@
       "meetings": 38,
       "totals": {
         "no_agenda": 6,
-        "no_video": 3,
         "duplicate_docs": 1,
-        "no_minutes": 4
+        "no_minutes": 4,
+        "no_video": 2
       },
       "issues": {
         "2026-12-15 Board": {
-          "no_agenda": true,
-          "no_video": true
+          "no_agenda": true
         },
         "2026-02-17 Board": {
           "duplicate_docs": {

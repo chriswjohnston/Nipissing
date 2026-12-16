@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "source": "board pages",
   "boards": [
     {
@@ -33,7 +33,7 @@
           "postponed": false,
           "is_future": false,
           "all_agendas": true,
-          "video_url": null
+          "video_url": "https://www.youtube.com/watch?v=qPqLDVGIOfs"
         },
         {
           "date": "2026-12-01",
@@ -342,12 +342,12 @@
               "archived": "files/archive/boards/adjustment/2026/A2026-01-Decision-Morin-1__47f0aa13.pdf"
             },
             {
-              "label": "CAO PUBLIC NOTICE A2026 01 (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version",
+              "label": "CAO PUBLIC NOTICE A2026 01 (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version",
               "url": "https://nipissingtownship.com/wp-content/uploads/2026/06/CAO-PUBLIC-NOTICE-A2026-01.pdf",
               "archived": "files/archive/boards/adjustment/2026/CAO-PUBLIC-NOTICE-A2026-01__45298a92.pdf"
             },
             {
-              "label": "CAO PUBLIC NOTICE A2026 01 (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version)",
+              "label": "CAO PUBLIC NOTICE A2026 01 (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version)",
               "url": "https://nipissingtownship.com/wp-content/uploads/2026/02/CAO-PUBLIC-NOTICE-A2026-01.pdf",
               "archived": "files/archive/boards/adjustment/2026/CAO-PUBLIC-NOTICE-A2026-01__4cd836b0.pdf"
             }
@@ -1746,7 +1746,7 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/i5djt5fg/boh-2026-10-07-agenda.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/i5djt5fg/boh-2026-10-07-agenda.pdf",
           "minutes_url": null,
           "package_url": null,
           "extra_docs": [
@@ -1754,6 +1754,16 @@
               "label": "Resolution 2026/10/03: Approval of the 2027 Board of Health Public Health Budget",
               "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/fqkmb55t/resoultion-boh-2026-10-03.pdf",
               "archived": "files/archive/boards/healthunit/healthunit/2026/resoultion-boh-2026-10-03__ac032896.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/i5djt5fg/boh-2026-10-07-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-10-07-agenda__e3f351b2.pdf"
+            },
+            {
+              "label": "Resolution 2026/10/03: Approval of the 2027 Board of Health Public Health Budget",
+              "url": "https://www.myhealthunit.ca/media/fqkmb55t/resoultion-boh-2026-10-03.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/resoultion-boh-2026-10-03__a0f5d64c.pdf"
             }
           ],
           "summary": null,
@@ -1763,7 +1773,7 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-10-07-agenda__e3f351b2.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-10-07-agenda__597f3580.pdf"
         },
         {
           "date": "2026-09-23",
@@ -1779,14 +1789,29 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/4jmmonbu/boh-2026-09-23-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/bqlnc05r/boh-minutes-2026-08-23.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/4jmmonbu/boh-2026-09-23-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/bqlnc05r/boh-minutes-2026-08-23.pdf",
           "package_url": null,
           "extra_docs": [
             {
               "label": "Medical Officer of Health report: September Report",
               "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/haejtnbz/boh-2026-09-23-medical-officer-of-health-report-to-board-of-health.pdf",
               "archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-09-23-medical-officer-of-health-report-to-board-of-health__d682ef45.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/4jmmonbu/boh-2026-09-23-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-09-23-agenda__64fff4f4.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/bqlnc05r/boh-minutes-2026-08-23.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/boh-minutes-2026-08-23__754c1fa2.pdf"
+            },
+            {
+              "label": "Medical Officer of Health report: September Report",
+              "url": "https://www.myhealthunit.ca/media/haejtnbz/boh-2026-09-23-medical-officer-of-health-report-to-board-of-health.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-09-23-medical-officer-of-health-report-to-board-of-health__712f494c.pdf"
             }
           ],
           "summary": "# Health Unit Meeting Summary\n\n**Sep 23, 2026**\n\n## Key Decisions\n- Approved the September 23, 2026 meeting agenda\n- Approved the minutes from the June 24, 2026 Board of Health meeting\n- Received and reviewed the second quarter financial statements for information\n- Received and reviewed second quarter expenses for the Medical Officer of Health/Executive Officer\n- Received and reviewed second quarter Board of Health expenses\n\n## Main Topics\n- **Strategic Plan Update**: Staff presented progress on the 2024–2027 Strategic Plan, focusing on three priority areas: Organizational Well-Being, fostering Mino-Bimaadiziwin (the good life) with Indigenous partners and communities, and developing relationships with community partners to advance shared goals\n- **Medical Officer of Health Report**: The Board received the regular report from the Medical Officer of Health for information and discussion\n- **Financial Review**: The Board reviewed second quarter financial statements and expense reports for both the Medical Officer of Health and the Board itself\n\n## Notable Items\n- The meeting was held in a hybrid format with members attending both in person at the Nipissing Room in North Bay and virtually via Teams\n- No conflicts of interest were declared by Board members\n- No items were brought forward under Business Arising or Board Committee Reports\n\n---\n*Next regular meeting: October 7, 2026 (time and location to be confirmed)*",
@@ -1796,8 +1821,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-09-23-agenda__64fff4f4.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit/2026/boh-minutes-2026-08-23__754c1fa2.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-09-23-agenda__490bee95.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit/2026/boh-minutes-2026-08-23__78e8d106.pdf"
         },
         {
           "date": "2026-06-24",
@@ -1813,8 +1838,8 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/502ptoza/boh-2026-06-24-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/0njhjsaf/boh-minutes-2026-06-24.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/502ptoza/boh-2026-06-24-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/0njhjsaf/boh-minutes-2026-06-24.pdf",
           "package_url": null,
           "extra_docs": [
             {
@@ -1836,6 +1861,36 @@
               "label": "Resolution 2026/06/04: Endorsement of Public Health Sudbury and Districts Health Smiles Ontario Fee Schedule and Access to Dental Care",
               "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/10ulijks/resoultion-boh-2026-06-04.pdf",
               "archived": "files/archive/boards/healthunit/healthunit/2026/resoultion-boh-2026-06-04__5d18c835.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/502ptoza/boh-2026-06-24-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-06-24-agenda__65830cbf.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/0njhjsaf/boh-minutes-2026-06-24.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/boh-minutes-2026-06-24__cc0236ee.pdf"
+            },
+            {
+              "label": "Medical Officer of Health report: June Report",
+              "url": "https://www.myhealthunit.ca/media/cfmpxitg/boh-2026-06-24-item-70-medical-officer-of-health-report-to-board-of-health.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-06-24-item-70-medical-officer-of-health-report-to-board-of-health__60328329.pdf"
+            },
+            {
+              "label": "Resolution 2026/06/06: Blastomycosis Inquest Recommendations",
+              "url": "https://www.myhealthunit.ca/media/0e3endvg/resolution-boh-2026-06-06.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/resolution-boh-2026-06-06__1925e09c.pdf"
+            },
+            {
+              "label": "Resolution 2026/06/05: Health Impacts of \"Bring-Your-Own\" Alcohol at Outdoor Public Events in the Nipissing-Parry Sound Districts",
+              "url": "https://www.myhealthunit.ca/media/uptlr0sa/resoultion-boh-2026-06-05.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/resoultion-boh-2026-06-05__0e767a1c.pdf"
+            },
+            {
+              "label": "Resolution 2026/06/04: Endorsement of Public Health Sudbury and Districts Health Smiles Ontario Fee Schedule and Access to Dental Care",
+              "url": "https://www.myhealthunit.ca/media/10ulijks/resoultion-boh-2026-06-04.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/resoultion-boh-2026-06-04__75401e8b.pdf"
             }
           ],
           "summary": "# Health Unit Meeting Summary\n\n**Jun 24, 2026**\n\n## Key Decisions\n- Approved the June 24, 2026 meeting agenda\n- Approved April 22, 2026 meeting minutes\n- Approved revisions to the Board of Health Bylaws\n- Endorsed a resolution calling on the Ministry of Health to increase reimbursement rates under the Healthy Smiles Ontario dental program to improve access for children and youth\n- Recommended that municipalities not permit bring-your-own alcohol at outdoor public events, with specific safeguards if municipalities choose to allow them\n- Endorsed recommendations from the Blastomycosis Inquest and approved the Health Unit's response to submit to the Office of the Chief Coroner\n\n## Main Topics\n- **Whistleblower Directive**: The Board reviewed the Health Unit's whistleblower directive for information purposes.\n- **Formal Complaints Process**: Staff presented information about the Health Unit's formal complaints process.\n- **Board Self-Evaluation**: The Board reviewed its own performance and governance.\n- **Healthy Smiles Ontario Dental Program**: The Board discussed barriers to dental care for children in the district, including limited provider participation due to low reimbursement rates, and endorsed efforts to advocate for higher fees.\n- **Alcohol at Public Events**: The Board discussed health impacts of bring-your-own alcohol policies at outdoor events, noting that alcohol-related harms in the district exceed provincial averages.\n- **Blastomycosis Inquest Response**: The Board reviewed and approved the Health Unit's response to recommendations from an inquest into five deaths caused by blastomycosis.\n\n## Notable Items\n- The Board endorsed a resolution to be sent to the Ontario Minister of Health, Chief Medical Officer of Health, and all Ontario Boards of Health regarding Healthy Smiles Ontario reimbursement rates\n- The alcohol policy recommendation specifically excludes family and youth-focused events and restricts permits near playgrounds, sports fields, schools, and bodies of water\n- The Health Unit will submit its response to seven blastomycosis inquest recommendations to the Office of the Chief Coroner\n- One inquest recommendation was referred to the Chief Medical Officer of Health and Ministry of Health as outside the Health Unit's scope\n\n---\n*Next regular meeting: September 23, 2026*",
@@ -1845,8 +1900,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-06-24-agenda__65830cbf.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit/2026/boh-minutes-2026-06-24__cc0236ee.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-06-24-agenda__9dc94e38.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit/2026/boh-minutes-2026-06-24__6a6f64f2.pdf"
         },
         {
           "date": "2026-04-22",
@@ -1862,8 +1917,8 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/xluiodz0/boh-2026-04-22-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/f5qjre3i/boh-minutes-2026-04-22-signiture-ready.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/xluiodz0/boh-2026-04-22-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/f5qjre3i/boh-minutes-2026-04-22-signiture-ready.pdf",
           "package_url": null,
           "extra_docs": [
             {
@@ -1875,6 +1930,26 @@
               "label": "Resolution 2026/04/04: Audited Statements for the Year-Ended December 31, 2025",
               "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/aylfkzd1/resolution-boh-2026-04-04.pdf",
               "archived": "files/archive/boards/healthunit/healthunit/2026/resolution-boh-2026-04-04__08a3d12b.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/xluiodz0/boh-2026-04-22-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-04-22-agenda__ef741b15.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/f5qjre3i/boh-minutes-2026-04-22-signiture-ready.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/boh-minutes-2026-04-22-signiture-ready__69e91db6.pdf"
+            },
+            {
+              "label": "Medical Officer of Health report: April Report",
+              "url": "https://www.myhealthunit.ca/media/uwhmbz3p/boh-2026-04-22-medical-officer-of-health-report-to-board-of-health.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-04-22-medical-officer-of-health-report-to-board-of-health__59bf9364.pdf"
+            },
+            {
+              "label": "Resolution 2026/04/04: Audited Statements for the Year-Ended December 31, 2025",
+              "url": "https://www.myhealthunit.ca/media/aylfkzd1/resolution-boh-2026-04-04.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/resolution-boh-2026-04-04__c3958d12.pdf"
             }
           ],
           "summary": "# Health Unit Meeting Summary\n\n**Apr 22, 2026**\n\n## Key Decisions\n- Approved the April 22, 2026 meeting agenda\n- Approved the February 25, 2026 public meeting minutes\n- Approved the February 25, 2026 in-camera (closed session) meeting minutes\n- Approved the 2025 audited financial statements for the Health Unit\n- Approved transfer of $265,474 from the general account to the municipal reserve fund\n- Approved sending the audited financial statements to member municipalities\n\n## Main Topics\n- **Strategic Plan Update**: Staff presented progress on the 2024–2027 Strategic Plan, focusing on three priority areas: creating career growth pathways for employees, addressing discrimination and racism as public health issues, and grounding organizational actions in the Health Unit's vision, mission, and values.\n- **Financial Review**: The Finance and Property Committee reviewed the Health Unit's draft audited financial statements for the year ended December 31, 2025, and recommended approval to the full Board.\n\n## Notable Items\n- $265,474 transferred to municipal reserve fund for 2025\n- Audited financial statements for 2025 will be distributed to all member municipalities\n- No conflicts of interest were declared at this meeting\n\n---\n*Next regular meeting: June 24, 2026*",
@@ -1884,8 +1959,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-04-22-agenda__ef741b15.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit/2026/boh-minutes-2026-04-22-signiture-ready__69e91db6.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-04-22-agenda__103b0d0c.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit/2026/boh-minutes-2026-04-22-signiture-ready__f8b27902.pdf"
         },
         {
           "date": "2026-02-25",
@@ -1901,8 +1976,8 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/0qnfxdia/boh-2026-02-25-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/wk5h3wuh/boh-minutes-2026-02-25-signiture-ready.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/0qnfxdia/boh-2026-02-25-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/wk5h3wuh/boh-minutes-2026-02-25-signiture-ready.pdf",
           "package_url": null,
           "extra_docs": [
             {
@@ -1919,6 +1994,31 @@
               "label": "Resolution 2026/02/03: Strengthening Coordination of Provincial and Federal Dental Programs",
               "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/jazdubzk/resoultion-boh-2026-02-03.pdf",
               "archived": "files/archive/boards/healthunit/healthunit/2026/resoultion-boh-2026-02-03__8e16d767.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/0qnfxdia/boh-2026-02-25-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-02-25-agenda__c10974c4.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/wk5h3wuh/boh-minutes-2026-02-25-signiture-ready.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/boh-minutes-2026-02-25-signiture-ready__99b744e2.pdf"
+            },
+            {
+              "label": "Medical Officer of Health report: February Report",
+              "url": "https://www.myhealthunit.ca/media/tyanw2mq/boh-2026-02-25-item-70-medical-officer-of-health-report-to-board-of-health.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-02-25-item-70-medical-officer-of-health-report-to-board-of-health__4cc79637.pdf"
+            },
+            {
+              "label": "Resolution 2026/02/04: Formation of an Ad Hoc Committee to Support the Board of Health Self-Evaluation Process",
+              "url": "https://www.myhealthunit.ca/media/m24isi4p/resoultion-boh-2026-02-04.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/resoultion-boh-2026-02-04__9cf5bd85.pdf"
+            },
+            {
+              "label": "Resolution 2026/02/03: Strengthening Coordination of Provincial and Federal Dental Programs",
+              "url": "https://www.myhealthunit.ca/media/jazdubzk/resoultion-boh-2026-02-03.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/resoultion-boh-2026-02-03__20eaec43.pdf"
             }
           ],
           "summary": "# Health Unit Meeting Summary\n\n**Feb 25, 2026**\n\n## Key Decisions\n\n- **Approved** the February 25, 2026 meeting agenda\n- **Approved** the January 28, 2026 meeting minutes as presented\n- **Passed** a resolution endorsing improved coordination between the Canadian Dental Care Plan and Ontario's provincial dental programs to reduce barriers for low-income and vulnerable populations\n- **Passed** a resolution requesting the Ontario Ministry of Health and federal Minister of Health to streamline administrative processes and complete a dental workforce analysis\n- **Established** an ad hoc committee to oversee the Board of Health Self-Evaluation process, required by provincial standards by April 2026, with results due by June 24, 2026\n- **Held** an in-camera session to discuss property security matters (6:30 p.m. to 7:18 p.m.)\n\n## Main Topics\n\n- **Dental Care Access**: The Board endorsed a resolution calling for better coordination between federal and provincial dental programs. Current rules requiring the Canadian Dental Care Plan as the primary payer are creating delays for people eligible for Ontario programs who haven't yet enrolled federally. The Board urged both governments to clarify guidance and streamline processes.\n\n- **Environmental Health Beach Program**: Staff presented on the summer beach sampling program. A briefing note on discontinuing beach sampling was provided for information.\n\n- **Board Self-Evaluation**: The Board must complete a governance self-evaluation by April 2026 as required by Ontario Public Health Organizational Standards. An ad hoc committee was formed to oversee this process, with the Chairperson and one additional Board member participating.\n\n## Notable Items\n\n- Dental workforce analysis requested to inform future policy decisions on publicly funded dental benefits\n- Board Self-Evaluation results and recommendations due by June 24, 2026\n- Resolution forwarded to Ontario Ministry of Health, Ministry of Children, Public Health Ontario, federal Minister of Health, and other health agencies for consideration\n- Meeting was held in hybrid format with in-person attendance in North Bay and virtual participation via Teams\n\n---\n\n*Next regular meeting: April 22, 2026*",
@@ -1928,8 +2028,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-02-25-agenda__c10974c4.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit/2026/boh-minutes-2026-02-25-signiture-ready__99b744e2.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-02-25-agenda__e51ed2c7.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit/2026/boh-minutes-2026-02-25-signiture-ready__00db9248.pdf"
         },
         {
           "date": "2026-01-28",
@@ -1945,8 +2045,8 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/toxoo1tu/boh-2026-01-28-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/zecpq2ge/boh-minutes-2026-01-28-signiture-ready.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/toxoo1tu/boh-2026-01-28-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/zecpq2ge/boh-minutes-2026-01-28-signiture-ready.pdf",
           "package_url": null,
           "extra_docs": [
             {
@@ -1968,6 +2068,36 @@
               "label": "Resolution 2026/01/10: Approval of the 2026 Board of Health Public Health Budget",
               "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/doelpk20/resolution-boh-2026-01-10.pdf",
               "archived": "files/archive/boards/healthunit/healthunit/2026/resolution-boh-2026-01-10__4c9a004c.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/toxoo1tu/boh-2026-01-28-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-01-28-agenda__5c41ac76.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/zecpq2ge/boh-minutes-2026-01-28-signiture-ready.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/boh-minutes-2026-01-28-signiture-ready__f0f6e125.pdf"
+            },
+            {
+              "label": "Medical Officer of Health report: January Report",
+              "url": "https://www.myhealthunit.ca/media/y3ujtvdv/medical-officer-of-health-report-to-board-of-health-2026-01-28.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/medical-officer-of-health-report-to-board-of-health-2026-01-28__98009def.pdf"
+            },
+            {
+              "label": "Resolution 2026/01/12: Letter of Support - Food Insecurity and Housing Insecurity",
+              "url": "https://www.myhealthunit.ca/media/o50hczhw/resolution-boh-2026-01-12.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/resolution-boh-2026-01-12__e0815bc7.pdf"
+            },
+            {
+              "label": "Resolution 2026/01/11: Association of Local Public Health Agencies 2026 Winter Symposium Participation",
+              "url": "https://www.myhealthunit.ca/media/szvjsywv/resolution-boh-2026-01-11.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/resolution-boh-2026-01-11__fd41fa3a.pdf"
+            },
+            {
+              "label": "Resolution 2026/01/10: Approval of the 2026 Board of Health Public Health Budget",
+              "url": "https://www.myhealthunit.ca/media/doelpk20/resolution-boh-2026-01-10.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2026/resolution-boh-2026-01-10__dee4b68f.pdf"
             }
           ],
           "summary": "# Health Unit Meeting Summary\n\n**Jan 28, 2026**\n\n## Key Decisions\n- Rick Champagne elected Chairperson for 2026\n- Sara Inch elected Vice-Chairperson for 2026\n- 2026 meeting schedule approved, with regular meetings scheduled for February 25, April 22, June 24, September 23, October 7, and January 27, 2027\n- Two standing committees established: Finance and Property Committee and Personnel Policy, Labour/Employee Relations Committee\n- 2026 Board of Health Public Health Budget approved\n- Two Board members authorized to attend the alPHa 2026 Winter Symposium (February 11-13, 2026)\n- Motion passed calling on Ontario to increase social assistance rates (Ontario Works and ODSP) and index them to inflation\n\n## Main Topics\n- **Leadership elections**: The Board elected new leadership for 2026, with Rick Champagne as Chairperson and Sara Inch as Vice-Chairperson.\n- **Annual meeting schedule**: The Board approved a schedule of regular meetings throughout 2026, with one meeting planned for the Parry Sound branch office on June 24.\n- **Food and housing affordability**: Staff presented data showing that households relying on social assistance do not have enough income to cover basic living costs including food and housing in the Nipissing and Parry Sound districts.\n- **Committee structure**: The Board confirmed two standing committees to handle financial and personnel matters throughout the year.\n\n## Notable Items\n- The Board passed a resolution supporting efforts to reduce health inequities related to poverty, homelessness, and food insecurity\n- Correspondence about social assistance rates will be sent to provincial government officials, municipalities, and other health agencies\n- 2025 corporate sponsorships and donations report provided for information\n- 2025 quality issue report provided for information\n- Vaccine refrigerator procurement and disposal briefing provided for information\n\n---\n*Next regular meeting: February 25, 2026*",
@@ -1977,8 +2107,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-01-28-agenda__5c41ac76.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit/2026/boh-minutes-2026-01-28-signiture-ready__f0f6e125.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2026/boh-2026-01-28-agenda__9ffb548a.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit/2026/boh-minutes-2026-01-28-signiture-ready__4b2dac45.pdf"
         },
         {
           "date": "2025-11-26",
@@ -1994,8 +2124,8 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/fqlnzgsi/boh-2025-11-26-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/sh1os4rk/boh-minutes-2025-11-26-signiture-ready.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/fqlnzgsi/boh-2025-11-26-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/sh1os4rk/boh-minutes-2025-11-26-signiture-ready.pdf",
           "package_url": null,
           "extra_docs": [
             {
@@ -2027,6 +2157,46 @@
               "label": "Resolution 2025/11/04: Deferring of the 2025 Evaluation of the Medical Officer of Health/Executive Officer to Q1 2026",
               "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/un4f2tq1/resolution-boh-2025-11-04.pdf",
               "archived": "files/archive/boards/healthunit/healthunit/2025/resolution-boh-2025-11-04__2a636a64.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/fqlnzgsi/boh-2025-11-26-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-11-26-agenda__de210f61.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/sh1os4rk/boh-minutes-2025-11-26-signiture-ready.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/boh-minutes-2025-11-26-signiture-ready__adbb7b98.pdf"
+            },
+            {
+              "label": "Medical Officer of Health report: November Report",
+              "url": "https://www.myhealthunit.ca/media/dyfhvx2d/boh-2025-11-26-medical-officer-of-health-report-to-board-of-health.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-11-26-medical-officer-of-health-report-to-board-of-health__b05f5d4d.pdf"
+            },
+            {
+              "label": "Resolution 2025/11/08: 2025 BOH Schedule Revision",
+              "url": "https://www.myhealthunit.ca/media/1wtjoyo5/resolution-boh-2025-11-08.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/resolution-boh-2025-11-08__0b5ca47b.pdf"
+            },
+            {
+              "label": "Resolution 2025/11/07: Association of Local Public Health Agencies 2026 Annual General Meeting and Conference Participation",
+              "url": "https://www.myhealthunit.ca/media/z3sbbboh/resolution-boh-2025-11-07.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/resolution-boh-2025-11-07__5b4bc678.pdf"
+            },
+            {
+              "label": "Resolution 2025/11/06: All Staff Holiday Season Celebration Luncheon",
+              "url": "https://www.myhealthunit.ca/media/3lbo4v0m/resolution-boh-2025-11-06.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/resolution-boh-2025-11-06__e14c29fc.pdf"
+            },
+            {
+              "label": "Resolution 2025/11/05: Changes to the Collective Agreements between NBPSDHU, ONA, OPSEU, MNU",
+              "url": "https://www.myhealthunit.ca/media/vlpfgxug/resolution-boh-2025-11-05.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/resolution-boh-2025-11-05__10bd9c6c.pdf"
+            },
+            {
+              "label": "Resolution 2025/11/04: Deferring of the 2025 Evaluation of the Medical Officer of Health/Executive Officer to Q1 2026",
+              "url": "https://www.myhealthunit.ca/media/un4f2tq1/resolution-boh-2025-11-04.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/resolution-boh-2025-11-04__e1e555ba.pdf"
             }
           ],
           "summary": "# Health Unit Meeting Summary\n\n**Nov 26, 2025**\n\n## Key Decisions\n\n- **Approved** the 2024–2027 Strategic Plan implementation progress, including updates on leadership development, poverty and homelessness reduction efforts, and public awareness initiatives\n- **Deferred** the Medical Officer of Health performance evaluation from 2025 to Q1 2026 due to competing organizational priorities and limited capacity\n- **Approved** new collective agreements with Ontario Nurses' Association and Ontario Public Services Employees Union, and revised Management/Non-Union Employment Policy, effective April 1, 2025 to March 31, 2027, with monetary adjustments matching union negotiations\n- **Authorized** Board members to attend the All Staff Holiday Celebration Luncheon on December 10, 2025\n- **Authorized** three Board members to attend the alPHa 2026 Annual General Meeting and Conference (June 8–10, 2026, in Toronto)\n- **Approved** revisions to the 2025 Board of Health meeting schedule, including additional meetings in December 2025 and January 2026\n\n## Main Topics\n\n- **Strategic Plan Updates**: Staff presented progress on three priority areas—improving leadership and succession planning, reducing poverty and homelessness through systems-level collaboration, and raising public awareness of Health Unit services\n- **Labour Relations**: Two collective agreements with unions were ratified in November 2025 after negotiations. Management and non-union staff will receive the same monetary adjustments as negotiated with the unions\n- **Financial Reports**: Third quarter financial statements and expense reports for both the Medical Officer of Health and Board of Health were reviewed\n- **Meeting Schedule**: The Board adjusted its 2025 meeting calendar to add a December 3 Finance and Property Committee meeting and a January 28, 2026 meeting extended to 8 p.m.\n\n## Notable Items\n\n- Medical Officer of Health evaluation now scheduled for **Q1 2026** instead of 2025\n- New collective agreements and employment policy effective **April 1, 2025 to March 31, 2027**\n- All Staff Holiday Celebration Luncheon: **December 10, 2025, 12:00–1:00 p.m.** at Best Western North Bay Hotel & Conference Centre\n- alPHa Conference: **June 8–10, 2026** in Toronto; attending Board members must report back to the Board\n- An in-camera session was held to discuss confidential labour relations and contractual matters\n\n---\n\n*Next regular meeting: January 28, 2026, 5:00 p.m.–8:00 p.m., Nipissing Room, North Bay Office*",
@@ -2036,8 +2206,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-11-26-agenda__de210f61.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit/2025/boh-minutes-2025-11-26-signiture-ready__adbb7b98.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-11-26-agenda__35af6d0c.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit/2025/boh-minutes-2025-11-26-signiture-ready__6db3fbf0.pdf"
         },
         {
           "date": "2025-09-24",
@@ -2053,8 +2223,8 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/yzxjwevi/boh-2025-09-24-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/aicfnk3i/boh-minutes-2025-09-24.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/yzxjwevi/boh-2025-09-24-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/aicfnk3i/boh-minutes-2025-09-24.pdf",
           "package_url": null,
           "extra_docs": [
             {
@@ -2066,6 +2236,26 @@
               "label": "Resolution 2025/09/03: Association of Local Public Health Agencies 2025 Fall Symposium Participation",
               "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/mzhpcmjo/resolution-boh-2025-09-03.pdf",
               "archived": "files/archive/boards/healthunit/healthunit/2025/resolution-boh-2025-09-03__3ba0bd6b.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/yzxjwevi/boh-2025-09-24-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-09-24-agenda__0dc3a997.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/aicfnk3i/boh-minutes-2025-09-24.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/boh-minutes-2025-09-24__a72aa40c.pdf"
+            },
+            {
+              "label": "Medical Officer of Health report: September Report",
+              "url": "https://www.myhealthunit.ca/media/qtjjd0gc/boh-2025-09-24-item-90-medical-officer-of-health-report-to-board-of-health.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-09-24-item-90-medical-officer-of-health-report-to-board-of-health__b3507c77.pdf"
+            },
+            {
+              "label": "Resolution 2025/09/03: Association of Local Public Health Agencies 2025 Fall Symposium Participation",
+              "url": "https://www.myhealthunit.ca/media/mzhpcmjo/resolution-boh-2025-09-03.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/resolution-boh-2025-09-03__1a76f3ee.pdf"
             }
           ],
           "summary": "# Health Unit Meeting Summary\n\n**Sep 24, 2025**\n\n## Key Decisions\n- Approved the meeting agenda (Resolution #BOH/2025/09/01)\n- Approved minutes from the June 25, 2025 meeting (Resolution #BOH/2025/09/02)\n- Authorized 3 Board members to attend the Association of Local Public Health Agencies (alPHa) 2025 Fall Symposium online, November 5-7, 2025, with requirement to report back to the Board (Resolution #BOH/2025/09/03)\n- Held an in-camera session to discuss confidential financial and labour relations information (Resolutions #BOH/2025/09/04 and #BOH/2025/09/05)\n\n## Main Topics\n- **The Basics Program**: Staff presented information on this program to the Board, with questions and discussion from members\n- **Financial Reports**: The Board reviewed second quarter financial statements (April 1 to June 30, 2025) for both the Medical Officer of Health and the Board of Health\n- **Professional Development**: Board members discussed attending a national public health symposium to stay current on health agency issues\n\n## Notable Items\n- Three Board members will attend the alPHa Fall Symposium and must provide a summary to the Board at a future meeting\n- Confidential business matters were discussed in a closed session from 5:51 p.m. to 6:18 p.m.\n- The meeting was held in hybrid format with members joining both in-person and via video conference\n\n---\n*Next regular meeting: November 26, 2025*",
@@ -2075,8 +2265,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-09-24-agenda__0dc3a997.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit/2025/boh-minutes-2025-09-24__a72aa40c.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-09-24-agenda__d9f64809.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit/2025/boh-minutes-2025-09-24__57f42e97.pdf"
         },
         {
           "date": "2025-06-25",
@@ -2092,14 +2282,29 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/qvdcj24u/boh-2025-06-25-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/e0zhb5o3/boh-minutes-2025-06-25-signiture-ready.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/qvdcj24u/boh-2025-06-25-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/e0zhb5o3/boh-minutes-2025-06-25-signiture-ready.pdf",
           "package_url": null,
           "extra_docs": [
             {
               "label": "Medical Officer of Health report: June Report",
               "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/casfcwvq/boh-2025-06-25-medical-officer-of-health-report-to-board-of-health.pdf",
               "archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-06-25-medical-officer-of-health-report-to-board-of-health__9a5e974d.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/qvdcj24u/boh-2025-06-25-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-06-25-agenda__fcec9812.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/e0zhb5o3/boh-minutes-2025-06-25-signiture-ready.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/boh-minutes-2025-06-25-signiture-ready__d6c8cae3.pdf"
+            },
+            {
+              "label": "Medical Officer of Health report: June Report",
+              "url": "https://www.myhealthunit.ca/media/casfcwvq/boh-2025-06-25-medical-officer-of-health-report-to-board-of-health.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-06-25-medical-officer-of-health-report-to-board-of-health__036b30da.pdf"
             }
           ],
           "summary": "# Health Unit Meeting Summary\n\n**Jun 25, 2025**\n\n## Key Decisions\n- Approved amendment to meeting agenda to include a summary report on the alPHa 2025 Conference and Annual General Meeting (Motion #BOH/2025/04/01, carried)\n- Approved amended agenda for the June 25, 2025 meeting (Motion #BOH/2025/04/02, carried)\n- Approved minutes from the April 23, 2025 Board of Health meeting (Motion #BOH/2025/04/03, carried)\n\n## Main Topics\n- **Strategic Plan Update**: Staff presented progress on the 2024–2027 Strategic Plan, focusing on two key areas: creating a psychologically healthy and safe workplace, and advancing mental health, substance use prevention, and harm reduction initiatives\n- **alPHa Conference Report**: Board members who attended the Association of Local Public Health Agencies 2025 Conference (June 18–20) shared highlights and key takeaways with the Board\n- **Medical Officer of Health Report**: The Board received an information report from the Medical Officer of Health\n\n## Notable Items\n- Meeting held via hybrid format with some members attending in person in Parry Sound and others joining by video conference\n- No conflicts of interest were declared\n- No in-camera session was held\n\n---\n*Next regular meeting: September 24, 2025 at the Nipissing Room, North Bay Office (time to be determined)*",
@@ -2109,8 +2314,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-06-25-agenda__fcec9812.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit/2025/boh-minutes-2025-06-25-signiture-ready__d6c8cae3.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-06-25-agenda__bddc3683.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit/2025/boh-minutes-2025-06-25-signiture-ready__feaea0d5.pdf"
         },
         {
           "date": "2025-04-23",
@@ -2126,8 +2331,8 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/35tbifua/boh-2025-04-23-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/4w4jjbag/boh-minutes-2025-04-23.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/35tbifua/boh-2025-04-23-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/4w4jjbag/boh-minutes-2025-04-23.pdf",
           "package_url": null,
           "extra_docs": [
             {
@@ -2154,6 +2359,41 @@
               "label": "Resolution 2025/04/03: Audited Statements for the Year-Ended December 31, 2024",
               "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/4pdlsml2/resoultion-boh-2025-04-03.pdf",
               "archived": "files/archive/boards/healthunit/healthunit/2025/resoultion-boh-2025-04-03__611ddd97.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/35tbifua/boh-2025-04-23-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-04-23-agenda__fc1c7e52.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/4w4jjbag/boh-minutes-2025-04-23.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/boh-minutes-2025-04-23__449e7572.pdf"
+            },
+            {
+              "label": "Medical Officer of Health report: April Report",
+              "url": "https://www.myhealthunit.ca/media/f41jmbb4/boh-2025-04-23-medical-officer-of-health-report-to-board-of-health.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-04-23-medical-officer-of-health-report-to-board-of-health__68b88176.pdf"
+            },
+            {
+              "label": "Resolution 2025/04/09: Association of Local Public Health Agencies 2025 Annual General Meeting and Conference Participation",
+              "url": "https://www.myhealthunit.ca/media/pdqf1miv/resolution-boh-2025-04-09.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/resolution-boh-2025-04-09__2c394c49.pdf"
+            },
+            {
+              "label": "Resolution 2025/04/08: Continuation of the Ad Hoc Committee called the \"Medical Officer of Health Performance Evaluation Committee\"",
+              "url": "https://www.myhealthunit.ca/media/v5tffdv4/resolution-boh-2025-04-08.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/resolution-boh-2025-04-08__bfdaa30f.pdf"
+            },
+            {
+              "label": "Resolution 2025/04/06: Submission of a Request for two Purpose-Built Vaccine Refrigerators",
+              "url": "https://www.myhealthunit.ca/media/4vpahfby/resolution-boh-2025-04-06.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/resolution-boh-2025-04-06__8e65d437.pdf"
+            },
+            {
+              "label": "Resolution 2025/04/03: Audited Statements for the Year-Ended December 31, 2024",
+              "url": "https://www.myhealthunit.ca/media/4pdlsml2/resoultion-boh-2025-04-03.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/resoultion-boh-2025-04-03__22e767eb.pdf"
             }
           ],
           "summary": "# Health Unit Meeting Summary\n\n**Apr 23, 2025**\n\n## Key Decisions\n\n- Approved transfer of $154,064 from general account to municipal reserve fund and accepted audited financial statements for year-ended December 31, 2024\n- Approved Kimberly Gervais, Manager Finance, as a signing officer for 2025 following creation of new position through reorganization\n- Approved Manager Finance as level III Representative with Canada Revenue Agency (CRA) with no set end date\n- Approved submission of funding request for two purpose-built vaccine refrigerators at total cost of $30,816.00\n- Updated approval thresholds for legal documents, purchases, and asset capitalization for first time since 2007 to reflect inflation and cost of living changes\n- Approved continuation of Medical Officer of Health Performance Evaluation Committee and authorized remuneration for committee members\n- Authorized two Board members to attend Association of Local Public Health Agencies (alPHa) 2025 Annual General Meeting and Conference June 18-20 in Toronto, with expenses covered per Board bylaw\n\n## Main Topics\n\n- **Financial management**: Board reviewed and approved 2024 audited financial statements and approved reserve fund transfers to ensure financial stability\n- **Organizational changes**: New Manager Finance position created through Health Unit reorganization, with authority to sign official documents and represent the Health Unit with tax authorities\n- **Equipment procurement**: Health Unit received approval to request funding for new vaccine refrigerators to support immunization programs\n- **Policy updates**: Spending and approval thresholds updated to reflect current economic conditions after remaining unchanged for 18 years\n- **Leadership evaluation**: Established process to conduct annual performance evaluation of Medical Officer of Health/Executive Officer Dr. Carol Zimbalatti\n\n## Notable Items\n\n- Vaccine refrigerator funding request: $30,816.00 for two units\n- Approval thresholds last updated in 2007; new thresholds now in effect\n- alPHa Conference dates: June 18-20, 2025 in Toronto\n- Municipal reserve fund transfer: $154,064\n\n---\n*Next regular meeting: June 26, 2025 at Georgian Room, Parry Sound Office (time to be determined)*",
@@ -2163,8 +2403,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-04-23-agenda__fc1c7e52.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit/2025/boh-minutes-2025-04-23__449e7572.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-04-23-agenda__0fd055ca.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit/2025/boh-minutes-2025-04-23__f103ad38.pdf"
         },
         {
           "date": "2025-02-26",
@@ -2180,8 +2420,8 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/ozmplixi/boh-2025-02-26-item-20-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/cqyher50/boh-minutes-2025-02-26.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/ozmplixi/boh-2025-02-26-item-20-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/cqyher50/boh-minutes-2025-02-26.pdf",
           "package_url": null,
           "extra_docs": [
             {
@@ -2193,6 +2433,26 @@
               "label": "Resolution 2025/02/26: IPAC Hub budgets for 2024-25 and 2025-26",
               "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/gbwj55ia/resolution-boh-2025-02-03.pdf",
               "archived": "files/archive/boards/healthunit/healthunit/2025/resolution-boh-2025-02-03__3e6e5b40.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/ozmplixi/boh-2025-02-26-item-20-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-02-26-item-20-agenda__77944751.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/cqyher50/boh-minutes-2025-02-26.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/boh-minutes-2025-02-26__32fa1723.pdf"
+            },
+            {
+              "label": "Medical Officer of Health report: February Report",
+              "url": "https://www.myhealthunit.ca/media/lx3lzavu/moh-report-2025-02-26.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/moh-report-2025-02-26__1fa5981c.pdf"
+            },
+            {
+              "label": "Resolution 2025/02/26: IPAC Hub budgets for 2024-25 and 2025-26",
+              "url": "https://www.myhealthunit.ca/media/gbwj55ia/resolution-boh-2025-02-03.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/resolution-boh-2025-02-03__dcbd50a7.pdf"
             }
           ],
           "summary": "# Health Unit Meeting Summary\n\n**Feb 26, 2025**\n\n## Key Decisions\n- Approved the meeting agenda (Resolution #BOH/2025/02/01)\n- Approved January 22, 2025 meeting minutes (Resolution #BOH/2025/02/02)\n- Approved Infection Prevention and Control Hub (IPAC Hub) budgets for 2024-25 ($479,094) and 2025-26 ($498,442) following receipt of new provincial funding (Resolution #BOH/2025/02/03)\n\n## Main Topics\n- **IPAC Hub Funding**: The Ministry of Health issued a new transfer payment agreement on November 27, 2024, providing base and one-time funding for the Infection Prevention and Control Hub program for congregate settings for at least the next five years. This funding was not included in the budget approved in December 2024, so the Board approved updated budgets for the two fiscal years.\n- **Medical Officer of Health Report**: Dr. Carol Zimbalatti presented her report to the Board for information.\n- **alPHa Winter Symposium**: Dr. Zimbalatti provided a verbal update on the Association of Local Public Health Agencies Winter Symposium held February 12-14, 2025.\n\n## Notable Items\n- IPAC Hub receives new multi-year provincial funding commitment (minimum 5 years)\n- Total approved spending: $977,536 across two fiscal years for IPAC Hub operations\n- Next regular meeting scheduled for April 23, 2025 (time and location to be determined)\n\n---\n*Next regular meeting: April 23, 2025*",
@@ -2202,8 +2462,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-02-26-item-20-agenda__77944751.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit/2025/boh-minutes-2025-02-26__32fa1723.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-02-26-item-20-agenda__64d080b6.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit/2025/boh-minutes-2025-02-26__990cf910.pdf"
         },
         {
           "date": "2025-01-22",
@@ -2219,8 +2479,8 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/3rvkc0yy/boh-2025-01-22-1-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/ygvltfv1/boh-minutes-2025-01-22.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/3rvkc0yy/boh-2025-01-22-1-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/ygvltfv1/boh-minutes-2025-01-22.pdf",
           "package_url": null,
           "extra_docs": [
             {
@@ -2237,6 +2497,31 @@
               "label": "Resolution 2025/01/10: Association of Local Public Health Agencies 2025 Winter Symposium",
               "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/l0dnle2a/resolution-boh-2025-01-10.pdf",
               "archived": "files/archive/boards/healthunit/healthunit/2025/resolution-boh-2025-01-10__d77dce5f.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/3rvkc0yy/boh-2025-01-22-1-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-01-22-1-agenda__f62d4696.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/ygvltfv1/boh-minutes-2025-01-22.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/boh-minutes-2025-01-22__1a20d014.pdf"
+            },
+            {
+              "label": "Medical Officer of Health report: January Report",
+              "url": "https://www.myhealthunit.ca/media/wbrjoyy1/boh-2025-01-22-report-of-the-medical-officer-of-health.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-01-22-report-of-the-medical-officer-of-health__a672688a.pdf"
+            },
+            {
+              "label": "Resolution 2025/01/11: Elimination and Archiving of Board of Health Policies",
+              "url": "https://www.myhealthunit.ca/media/erbnmpwc/resolution-boh-2025-01-11.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/resolution-boh-2025-01-11__e69bac70.pdf"
+            },
+            {
+              "label": "Resolution 2025/01/10: Association of Local Public Health Agencies 2025 Winter Symposium",
+              "url": "https://www.myhealthunit.ca/media/l0dnle2a/resolution-boh-2025-01-10.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2025/resolution-boh-2025-01-10__fa8d463e.pdf"
             }
           ],
           "summary": "# Health Unit Meeting Summary\n\n**Jan 22, 2025**\n\n## Key Decisions\n- Rick Champagne elected Chairperson for 2025; Jamie Lowery elected Vice-Chairperson for 2025\n- Approved 2025 meeting schedule with regular Board of Health meetings and committee meetings scheduled throughout the year; one meeting to be held in Parry Sound on June 25, 2025\n- Approved two standing committees for 2025: Finance and Property Committee and Personnel Policy, Labour/Employee Relations Committee (both comprised of all Board members)\n- Appointed signing officers for 2025, including the Chairperson, Vice-Chairperson, Medical Officer of Health, and five Executive Directors\n- Appointed legal advisors for 2025 across four categories: corporate, enforcement, health protection, and labour relations\n- Authorized up to three Board members to attend the alPHa 2025 Winter Symposium (February 12-14, 2025) with expenses covered\n- Approved elimination and archiving of 38 Board of Health policies, consolidating governance content into three core documents (Bylaws, Governance Manual, and Code of Conduct)\n\n## Main Topics\n- **Funding concerns**: Chairperson reported on a meeting with the Deputy Minister of Health regarding a 1% funding increase for public health units and the ongoing financial burden on municipalities due to insufficient provincial funding\n- **Governance restructuring**: The Board completed implementation of a new governance documentation system that streamlines policies into core documents while integrating operational content into Health Unit policies\n- **2024 reports**: Board reviewed reports on corporate sponsorships and donations, requests for proposal, and quality issues from 2024 for information purposes\n\n## Notable Items\n- alPHa Winter Symposium attendance authorized for February 12-14, 2025\n- One Board of Health meeting scheduled for Parry Sound on June 25, 2025\n- All 38 archived Board of Health policies have been consolidated into three core governance documents\n- No conflicts of interest declared; one Board member (Jamie Lowery) abstained from voting on legal advisors appointment due to conflict\n\n---\n*Next regular meeting: February 26, 2025*",
@@ -2246,8 +2531,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-01-22-1-agenda__f62d4696.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit/2025/boh-minutes-2025-01-22__1a20d014.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2025/boh-2025-01-22-1-agenda__d4c0311c.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit/2025/boh-minutes-2025-01-22__a4738d7e.pdf"
         },
         {
           "date": "2024-12-04",
@@ -2263,10 +2548,21 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/1v2d5jzp/boh-2024-12-04-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/oobprpem/boh-minutes-2024-12-04.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/1v2d5jzp/boh-2024-12-04-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/oobprpem/boh-minutes-2024-12-04.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/1v2d5jzp/boh-2024-12-04-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-12-04-agenda__0f0e63b4.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/oobprpem/boh-minutes-2024-12-04.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-12-04__eeaa7c64.pdf"
+            }
+          ],
           "summary": "# Health Unit Meeting Summary\n\n**Dec 4, 2024**\n\n## Key Decisions\n- Approved the 2025 Board of Health Public Health Budget with a total shareable base of $17,610,286\n- Authorized Board of Health members to attend the All Staff Holiday Celebration Luncheon on December 11, 2024, and approved related expenses\n- Approved the performance appraisal for Dr. Carol Zimbalatti, Medical Officer of Health/Executive Officer, completed on November 28, 2024\n\n## Main Topics\n- The Board reviewed and approved the agenda and previous meeting minutes from November 27, 2024\n- The Finance and Property Committee presented the 2025 budget for Board approval\n- Board members were invited to attend the Health Unit's holiday celebration luncheon at Canadore College\n- A closed session was held to discuss a personnel matter and to finalize the Medical Officer of Health's performance appraisal\n\n## Notable Items\n- 2025 budget total: $17,610,286\n- Holiday luncheon date: December 11, 2024, from 12:30 to 1:30 p.m. at Canadore College, 100 College Drive, North Bay\n- Performance appraisal meeting with Medical Officer of Health held on November 28, 2024\n\n---\n*Next regular meeting: January 22, 2025*",
           "events": [],
           "cancelled": false,
@@ -2274,8 +2570,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-12-04-agenda__0f0e63b4.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-12-04__eeaa7c64.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-12-04-agenda__eaf74fdd.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-12-04__56aefb5c.pdf"
         },
         {
           "date": "2024-11-27",
@@ -2291,14 +2587,29 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/4wsosd1y/boh-2024-11-27-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/x1hd5srp/boh-minutes-2024-11-27.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/4wsosd1y/boh-2024-11-27-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/x1hd5srp/boh-minutes-2024-11-27.pdf",
           "package_url": null,
           "extra_docs": [
             {
               "label": "Medical Officer of Health report: November Report",
               "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/520fntmr/boh-2024-11-27-report-of-the-medical-officer-of-health.pdf",
               "archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-11-27-report-of-the-medical-officer-of-health__0f28702d.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/4wsosd1y/boh-2024-11-27-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-11-27-agenda__7e090029.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/x1hd5srp/boh-minutes-2024-11-27.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-11-27__0ae223fc.pdf"
+            },
+            {
+              "label": "Medical Officer of Health report: November Report",
+              "url": "https://www.myhealthunit.ca/media/520fntmr/boh-2024-11-27-report-of-the-medical-officer-of-health.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-11-27-report-of-the-medical-officer-of-health__f10e46d0.pdf"
             }
           ],
           "summary": "# Health Unit Meeting Summary\n\n**Nov 27, 2024**\n\n## Key Decisions\n- **Approved** the Medical Officer of Health performance appraisal survey results for Dr. Carol Zimbalatti and authorized remuneration for the appraisal activity\n- **Declared redundant** the Executive Director, Human Resources position effective January 1, 2025\n- **Created** a new Executive Director, Organizational Effectiveness position with expedited hiring process\n- **Approved** revisions to Board of Health Bylaws, including the addition of a land acknowledgement requirement at the first meeting of the schedule\n\n## Main Topics\n- The Board reviewed and approved minutes from the October 16, 2024 special meeting\n- Two Board members provided a verbal update on the Association of Local Public Health Agencies (alPHa) Fall Symposium held November 6-8, 2024\n- The Board received the Medical Officer of Health's report for information\n- Third quarter expenses (July 1 to September 30, 2024) for the Medical Officer of Health/Executive Officer were presented for information\n\n## Notable Items\n- Executive Director position restructuring takes effect January 1, 2025\n- Bylaw revisions add a land acknowledgement to be read at the first meeting on the schedule\n- All motions passed unanimously with no votes against or abstentions\n\n---\n*Next regular meeting: December 4, 2024*",
@@ -2308,8 +2619,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-11-27-agenda__7e090029.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-11-27__0ae223fc.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-11-27-agenda__3c3d065c.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-11-27__a5e49973.pdf"
         },
         {
           "date": "2024-10-16",
@@ -2325,10 +2636,21 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/bsiebrzn/boh-2024-10-16-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/d2ffstkt/boh-minutes-2024-10-16.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/bsiebrzn/boh-2024-10-16-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/d2ffstkt/boh-minutes-2024-10-16.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/bsiebrzn/boh-2024-10-16-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-10-16-agenda__66630281.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/d2ffstkt/boh-minutes-2024-10-16.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-10-16__ba73c3af.pdf"
+            }
+          ],
           "summary": "# Health Unit Meeting Summary\n\n**Oct 16, 2024**\n\n## Key Decisions\n- Approved the meeting agenda (Resolution #BOH/2024/10/01)\n- Approved minutes from the September 25, 2024 meeting (Resolution #BOH/2024/10/04)\n- Passed a motion to include a Land Acknowledgement as a regular agenda item at all future Board of Health meetings, to be read immediately after the Call to Order (Resolution #BOH/2024/10/05, as amended)\n- Amended the Land Acknowledgement resolution to remove the requirement for Board members to create personalized acknowledgements on a rotational basis\n\n## Main Topics\n- **Land Acknowledgement Practice**: The Board discussed and approved adding a formal Land Acknowledgement to every future meeting agenda. This recognizes the traditional territories of Indigenous peoples and demonstrates the Health Unit's commitment to reconciliation and positive relationships with Indigenous communities. If a committee meeting precedes the Board meeting on the same day, the acknowledgement will be made at the first meeting.\n\n## Notable Items\n- The meeting included an in-camera (closed) session from 5:09 p.m. to 6:30 p.m. to discuss confidential trade, financial, and labour relations information\n- The meeting was held via hybrid format with members joining both in person and virtually\n- Live streaming to the public was paused during the in-camera session and resumed afterward\n\n---\n*Next regular meeting: November 27, 2024 (time and location to be determined)*",
           "events": [],
           "cancelled": false,
@@ -2336,8 +2658,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-10-16-agenda__66630281.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-10-16__ba73c3af.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-10-16-agenda__f0800b6e.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-10-16__e0f26bff.pdf"
         },
         {
           "date": "2024-09-25",
@@ -2353,10 +2675,16 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/qwloytwg/boh-2024-09-25-agenda.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/qwloytwg/boh-2024-09-25-agenda.pdf",
           "minutes_url": null,
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/qwloytwg/boh-2024-09-25-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-09-25-agenda__0641490f.pdf"
+            }
+          ],
           "summary": null,
           "events": [],
           "cancelled": false,
@@ -2364,7 +2692,7 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-09-25-agenda__0641490f.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-09-25-agenda__5bea542e.pdf"
         },
         {
           "date": "2024-06-26",
@@ -2380,10 +2708,21 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/2t3bzsqv/boh-2024-06-26-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/2pgjzkw0/2024-06-26-boh-minutes.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/2t3bzsqv/boh-2024-06-26-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/2pgjzkw0/2024-06-26-boh-minutes.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/2t3bzsqv/boh-2024-06-26-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-06-26-agenda__25bee6cf.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/2pgjzkw0/2024-06-26-boh-minutes.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/2024-06-26-boh-minutes__5c411081.pdf"
+            }
+          ],
           "summary": "# Health Unit Meeting Summary\n\n**Jun 26, 2024**\n\n## Key Decisions\n\n- **Approved the 2024-2027 Strategic Plan** with a focus on organizational well-being, health equity, and communication/collaboration\n- **Approved revisions to Board of Health Bylaws** covering agenda procedures, committee structure, and appointment of acting Medical Officer of Health\n- **Approved continuation of insurance contract** with Healthcare Insurance Reciprocal of Canada (HIROC), with annual updates to Finance and Property Committee\n- **Passed resolution on private well water testing** recommending Public Health Ontario coordinate drop-off locations and courier services to maintain free testing access for rural residents\n- **Approved April 24, 2024 meeting minutes**\n\n## Main Topics\n\n- **Strategic Plan Presentation**: The Health Unit presented its new 2024-2027 strategic plan with updated mission (\"A healthy community for all\"), vision, and core values including accountability, adaptability, collaboration, equity, and empathy. Board members appreciated the plan but noted they should have been more involved in the planning process.\n\n- **Bylaw Updates**: The Board approved changes to governance procedures, including how agenda items can be proposed and added, committee structure, and provisions for appointing an acting Medical Officer of Health from other specified health units if needed.\n\n- **Private Well Water Testing**: The Board expressed concern about potential changes to free private water testing services and recommended that Public Health Ontario improve coordination of sample drop-off locations and courier services, particularly for rural areas where private wells are more common.\n\n- **Board Self-Evaluation**: Members completed a mandatory self-evaluation survey in April with results and an action plan presented. The action plan will be updated as improvements are made.\n\n- **Conference Report**: Two Board members attended the Association of Local Public Health Agencies (alPHa) conference June 5-7, reporting on topics including health unit mergers, population growth impacts, private well water testing, nicotine pouches, and alcohol outlet expansion.\n\n## Notable Items\n\n- Internal reporting on strategic plan implementation will begin in 2025\n- Board members requested greater involvement in future strategic planning processes\n- Correspondence regarding private well water testing will be sent to provincial government officials, Public Health Ontario, and other health agencies\n- The Board encouraged members to review the Chief Medical Officer of Health's 2023 Annual Report on substance use data\n\n---\n*Next regular meeting: September 25, 2024*",
           "events": [],
           "cancelled": false,
@@ -2391,8 +2730,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-06-26-agenda__25bee6cf.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit/2024/2024-06-26-boh-minutes__5c411081.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-06-26-agenda__650d9a92.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit/2024/2024-06-26-boh-minutes__255ec6d1.pdf"
         },
         {
           "date": "2024-04-24",
@@ -2408,14 +2747,29 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/f3pkd1ke/boh-2024-04-24-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/uw2cpuy2/boh-minutes-2024-04-24.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/f3pkd1ke/boh-2024-04-24-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/uw2cpuy2/boh-minutes-2024-04-24.pdf",
           "package_url": null,
           "extra_docs": [
             {
               "label": "Medical Officer of Health report: April Report",
               "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/u2xn2iqr/moh-report-2024-04-24.pdf",
               "archived": "files/archive/boards/healthunit/healthunit/2024/moh-report-2024-04-24__c3e126a9.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/f3pkd1ke/boh-2024-04-24-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-04-24-agenda__2e2989b5.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/uw2cpuy2/boh-minutes-2024-04-24.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-04-24__06f1dba4.pdf"
+            },
+            {
+              "label": "Medical Officer of Health report: April Report",
+              "url": "https://www.myhealthunit.ca/media/u2xn2iqr/moh-report-2024-04-24.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/moh-report-2024-04-24__0cccf34f.pdf"
             }
           ],
           "summary": "# Health Unit Meeting Summary\n\n**Apr 24, 2024**\n\n## Key Decisions\n\n- Approved revised Board of Health Bylaws, Governance Manual, and Code of Conduct\n- Approved creation of an ad hoc \"Medical Officer of Health Performance Evaluation Committee\" to conduct Dr. Carol Zimbalatti's performance review; approved remuneration for committee members\n- Approved transfer of $77,211 from the Health Unit general account to the municipal reserve fund\n- Approved the audited financial statements for the year ended December 31, 2023\n- Authorized 3 Board members to attend the Association of Local Public Health Agencies (alPHa) 2024 Annual General Meeting and Conference (June 5-7, Toronto); approved related expenses\n- Passed resolution urging Ontario and federal governments to restrict youth access to nicotine pouches (Zonnic brand) by limiting sales to pharmacies and requiring prescription status\n\n## Main Topics\n\n- **Board Governance**: The Board adopted updated bylaws and governance documentation that had been under review since February 2024.\n\n- **Medical Officer of Health Evaluation**: An evaluation committee will be established to assess Dr. Zimbalatti's performance following her appointment as full-time MOH/Executive Officer in July 2023.\n\n- **Financial Statements**: The Health Unit's 2023 audited financial statements were reviewed and approved, with a $77,211 transfer to the municipal reserve fund.\n\n- **Nicotine Pouches and Youth Health**: The Board expressed concern about unregulated nicotine pouches being marketed to youth and called on provincial and federal governments to close regulatory gaps by restricting sales to pharmacies and requiring prescriptions.\n\n- **Professional Development**: Board members will have the opportunity to attend the provincial public health agencies conference in June 2024.\n\n- **Indigenous Engagement**: Board member Maurice Switzer raised the topic of Indigenous engagement at the Health Unit for discussion.\n\n## Notable Items\n\n- Audited financial statements for 2023 will be forwarded to member municipalities\n- 2024 Board Self-Evaluation Survey will be distributed to all Board members in April 2024\n- Nicotine pouch products (Zonnic) have been available in Ontario retail settings since October 2023 without age restrictions\n- Correspondence regarding the nicotine pouch resolution will be sent to provincial MPPs, the Premier, Ontario Minister of Health, federal MPs, and the federal Minister of Health\n\n---\n*Next regular meeting: June 26, 2024*",
@@ -2425,8 +2779,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-04-24-agenda__2e2989b5.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-04-24__06f1dba4.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-04-24-agenda__41ee16ab.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-04-24__bb0e7e6e.pdf"
         },
         {
           "date": "2024-04-17",
@@ -2442,10 +2796,21 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/2igf2vrs/boh-2024-04-17-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/zczcedec/boh-2024-04-17-minutes.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/2igf2vrs/boh-2024-04-17-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/zczcedec/boh-2024-04-17-minutes.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/2igf2vrs/boh-2024-04-17-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-04-17-agenda__ad61f30f.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/zczcedec/boh-2024-04-17-minutes.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-04-17-minutes__a698bbc2.pdf"
+            }
+          ],
           "summary": "# Health Unit Meeting Summary\n\n**Apr 17, 2024**\n\n## Key Decisions\n- Approved the April 17, 2024 meeting agenda\n- Approved minutes from three previous meetings (March 6 and March 11, 2024)\n- Approved revised 2024 Board of Health meeting schedule with updated dates and times\n- Held an in-camera session to discuss negotiation positions and procedures\n\n## Main Topics\n- The Board reviewed and approved meeting minutes from earlier sessions in March\n- The Board updated its meeting schedule for 2024, making revisions to previously approved dates\n- A closed session was held to discuss negotiation matters related to Board business\n\n## Notable Items\n- Next regular Board of Health meeting scheduled for April 24, 2024 (time to be determined)\n- All meetings are held at 345 Oak Street West, North Bay, Ontario\n- Meetings run from 5:00 to 7:00 p.m.\n- No Medical Officer of Health report, committee reports, or correspondence were presented at this meeting\n\n---\n*Next regular meeting: April 24, 2024*",
           "events": [],
           "cancelled": false,
@@ -2453,8 +2818,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-04-17-agenda__ad61f30f.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-04-17-minutes__a698bbc2.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-04-17-agenda__d06eb932.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-04-17-minutes__45424a84.pdf"
         },
         {
           "date": "2024-03-11",
@@ -2470,10 +2835,21 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/momh0kra/boh-2024-03-11-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/ermacupo/boh-minutes-2024-03-11.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/momh0kra/boh-2024-03-11-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/ermacupo/boh-minutes-2024-03-11.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/momh0kra/boh-2024-03-11-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-03-11-agenda__f8699fd0.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/ermacupo/boh-minutes-2024-03-11.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-03-11__3470512f.pdf"
+            }
+          ],
           "summary": "# Health Unit Meeting Summary\n\n**Mar 11, 2024**\n\n## Key Decisions\n- Approved the revised 2024 Board of Health meeting schedule with meetings scheduled through January 2025\n- Agreed in principle to merge with Renfrew County and District Health Unit (RCDHU), subject to five conditions including Ontario government approval and sufficient funding\n- Directed the Medical Officer of Health, Executive Director of Finance, Board Chairperson, and two board members to complete a Voluntary Merger Business Case by April 2, 2024\n- Appointed Marianne Stickland and Jamie Lowery to the Joint Merger Working Group (in addition to the Board Chairperson)\n\n## Main Topics\n- **2024 Meeting Schedule**: The board reviewed and approved revisions to the regular meeting dates for the year, with most meetings scheduled for 5–7 p.m.\n- **Proposed Health Unit Merger**: The board discussed a feasibility study for merging North Bay Parry Sound District Health Unit with Renfrew County and District Health Unit. The merger was prompted by the Ontario Ministry of Health's Strengthening Public Health initiative announced in August 2023, which offers funding for voluntary mergers. A feasibility report was completed in February 2024 by consultants.\n\n## Notable Items\n- **Merger Business Case Deadline**: April 2, 2024 — the Joint Merger Working Group must submit the completed business case to the Ministry of Health\n- **Conditions on Merger**: The board's agreement is conditional on Ontario government approval, sufficient funding for transition costs and service stability, a negotiated merger agreement addressing board composition and municipal funding differences, and RCDHU's matching resolution\n- **Joint Merger Working Group Dissolution**: The working group is set to dissolve on December 31, 2024, to be replaced by a new group appointed by the merged entity\n- **Future Board Deliberation**: The board will meet again to decide whether to proceed once the Ministry of Health provides approval terms\n\n---\n*Next regular meeting: April 24, 2024*",
           "events": [],
           "cancelled": false,
@@ -2481,8 +2857,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-03-11-agenda__f8699fd0.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-03-11__3470512f.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-03-11-agenda__92e084c6.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-03-11__6fbb852a.pdf"
         },
         {
           "date": "2024-03-06",
@@ -2498,14 +2874,29 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/z3nnygw0/boh-2024-03-06-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/kd4dry5y/boh-minutes-2024-03-06.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/z3nnygw0/boh-2024-03-06-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/kd4dry5y/boh-minutes-2024-03-06.pdf",
           "package_url": null,
           "extra_docs": [
             {
               "label": "Medical Officer of Health report: March Report",
               "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/ovubdvoj/moh-report-2024-03-06.pdf",
               "archived": "files/archive/boards/healthunit/healthunit/2024/moh-report-2024-03-06__d5bad3d3.pdf"
+            },
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/z3nnygw0/boh-2024-03-06-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-03-06-agenda__993bff6d.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/kd4dry5y/boh-minutes-2024-03-06.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-03-06__d16d0144.pdf"
+            },
+            {
+              "label": "Medical Officer of Health report: March Report",
+              "url": "https://www.myhealthunit.ca/media/ovubdvoj/moh-report-2024-03-06.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/moh-report-2024-03-06__d6f971cc.pdf"
             }
           ],
           "summary": "# Health Unit Meeting Summary\n\n**Mar 6, 2024**\n\n## Key Decisions\n- Approved the March 6, 2024 meeting agenda\n- Approved minutes from the January 24, 2024 Board of Health meeting\n- Approved in-camera minutes from the January 24, 2024 meeting\n- Approved revised 2024 Board of Health meeting schedule with updated dates and times\n- Held in-camera session to discuss negotiation positions and procedures\n\n## Main Topics\n- **Measles outbreak concerns**: Dr. Zimbalatti reported an increasing number of measles cases in Ontario and across Canada. The Health Unit is promoting measles vaccine uptake and preparing internally to respond to potential local cases or outbreaks.\n- **Food premises risk ratings**: Board members asked about high-risk food premises. Dr. Zimbalatti explained that risk ratings consider multiple factors including client vulnerability and food type, not just inspection history, and vary seasonally.\n- **alPHa Winter Symposium 2024**: Dr. Zimbalatti reported on the February symposium, which covered climate-resilient health systems, managing organizational change, and updates from the Chief Medical Officer of Health on toxic drug supply, immunization, and early childhood experiences.\n- **Governance updates**: The Board received notice that proposed changes to bylaws, an updated governance manual, and a new code of conduct will be presented for approval at the April meeting.\n\n## Notable Items\n- Rising measles cases in Ontario require increased vaccine promotion and local outbreak preparedness\n- Next regular Board of Health meeting scheduled for April 24, 2024 at 5–7 p.m.\n- 2024 meeting schedule approved with meetings scheduled through January 2025\n- Public Health Ontario lab closures and discontinuation of well water testing raised as concerns by delegates\n\n---\n*Next regular meeting: April 24, 2024*",
@@ -2515,8 +2906,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-03-06-agenda__993bff6d.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-03-06__d16d0144.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-03-06-agenda__3aff3f35.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-03-06__2d038ce1.pdf"
         },
         {
           "date": "2024-01-24",
@@ -2532,10 +2923,21 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/tnppdajf/boh-2024-01-24-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/sptf2nzf/boh-minutes-2024-01-24.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/tnppdajf/boh-2024-01-24-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/sptf2nzf/boh-minutes-2024-01-24.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/tnppdajf/boh-2024-01-24-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-01-24-agenda__8b59b90c.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/sptf2nzf/boh-minutes-2024-01-24.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-01-24__384eae0f.pdf"
+            }
+          ],
           "summary": "# Health Unit Meeting Summary\n\n**Jan 24, 2024**\n\n## Key Decisions\n- Rick Champagne elected as Chairperson for 2024\n- Jamie Lowery elected as Vice-Chairperson for 2024\n- Approved 2024 meeting schedule with regular meetings held at North Bay main office and one meeting at Parry Sound branch office (date to be determined)\n- Established two standing committees for 2024: Finance and Property Committee, and Personnel Policy, Labour/Employee Relations Committee (both include all Board members)\n- Approved eight signing officers for 2024, including the Chairperson, Vice-Chairperson, Medical Officer of Health, and six Executive Directors\n- Approved legal advisors for 2024 across four categories: corporate, enforcement, health protection, and labour relations\n- Authorized three Board members to attend the alPHa 2024 Winter Symposium (February 14-16, 2024) with expenses covered under Board remuneration policy\n- Approved revisions to the 2023 meeting schedule\n\n## Main Topics\n- **Elections**: Board members elected leadership for 2024 and confirmed committee structures to handle finance, property, personnel, and labour relations matters\n- **Meeting Schedule**: Established regular meeting dates throughout 2024, with most meetings held 5–7 p.m. at the North Bay location\n- **Legal Support**: Appointed multiple law firms and legal advisors to support the Health Unit across corporate, enforcement, health protection, and labour relations matters\n- **Medical Officer of Health Report**: Dr. Zimbalatti provided updates on Ontario Public Health Standards (OPHS) review process, funding formula discussions, and respiratory virus monitoring through the Health Unit's online dashboard\n- **Quality and Professional Development**: Reviewed 2023 Quality Issue Reports and supported Board member attendance at provincial public health symposium\n\n## Notable Items\n- One Board member (Jamie Lowery) declared a conflict of interest regarding legal advisor Lucenti Orlando Professional Corporation due to family relation\n- alPHa Winter Symposium is virtual, scheduled for February 14-16, 2024\n- OPHS Review Committee is being formed with representation from local public health units; Health Unit staff have been nominated to participate\n- Respiratory virus dashboard available on Health Unit website for public access to outbreak and local health indicator information\n- In-camera session held to discuss negotiation positions and procedures (no details disclosed)\n\n---\n*Next regular meeting: February 28, 2024*",
           "events": [],
           "cancelled": false,
@@ -2543,8 +2945,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-01-24-agenda__8b59b90c.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-01-24__384eae0f.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit/2024/boh-2024-01-24-agenda__ede9f9e1.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit/2024/boh-minutes-2024-01-24__1d58f3fc.pdf"
         }
       ],
       "name": "Health Unit: Board of Health",
@@ -2714,6 +3116,167 @@
           "title": "Association of Local Public Health Agencies 2025 Winter Symposium",
           "topic": "Operational/Admin",
           "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/l0dnle2a/resolution-boh-2025-01-10.pdf"
+        },
+        {
+          "month": "2026-10",
+          "number": "2026/10/03",
+          "title": "Approval of the 2027 Board of Health Public Health Budget",
+          "topic": "Operational/Admin",
+          "url": "https://www.myhealthunit.ca/media/fqkmb55t/resoultion-boh-2026-10-03.pdf"
+        },
+        {
+          "month": "2026-06",
+          "number": "2026/06/06",
+          "title": "Blastomycosis Inquest Recommendations",
+          "topic": "Operational/Admin",
+          "url": "https://www.myhealthunit.ca/media/0e3endvg/resolution-boh-2026-06-06.pdf"
+        },
+        {
+          "month": "2026-06",
+          "number": "2026/06/05",
+          "title": "Health Impacts of \"Bring-Your-Own\" Alcohol at Outdoor Public Events in the Nipissing-Parry Sound Districts",
+          "topic": "Advocacy",
+          "url": "https://www.myhealthunit.ca/media/uptlr0sa/resoultion-boh-2026-06-05.pdf"
+        },
+        {
+          "month": "2026-06",
+          "number": "2026/06/04",
+          "title": "Endorsement of Public Health Sudbury and Districts Health Smiles Ontario Fee Schedule and Access to Dental Care",
+          "topic": "Health Equity",
+          "url": "https://www.myhealthunit.ca/media/10ulijks/resoultion-boh-2026-06-04.pdf"
+        },
+        {
+          "month": "2026-04",
+          "number": "2026/04/04",
+          "title": "Audited Statements for the Year-Ended December 31, 2025",
+          "topic": "Operational/Admin",
+          "url": "https://www.myhealthunit.ca/media/aylfkzd1/resolution-boh-2026-04-04.pdf"
+        },
+        {
+          "month": "2026-02",
+          "number": "2026/02/04",
+          "title": "Formation of an Ad Hoc Committee to Support the Board of Health Self-Evaluation Process",
+          "topic": "Operational/Admin",
+          "url": "https://www.myhealthunit.ca/media/m24isi4p/resoultion-boh-2026-02-04.pdf"
+        },
+        {
+          "month": "2026-02",
+          "number": "2026/02/03",
+          "title": "Strengthening Coordination of Provincial and Federal Dental Programs",
+          "topic": "Health Equity",
+          "url": "https://www.myhealthunit.ca/media/jazdubzk/resoultion-boh-2026-02-03.pdf"
+        },
+        {
+          "month": "2026-01",
+          "number": "2026/01/12",
+          "title": "Letter of Support - Food Insecurity and Housing Insecurity",
+          "topic": "Health Equity",
+          "url": "https://www.myhealthunit.ca/media/o50hczhw/resolution-boh-2026-01-12.pdf"
+        },
+        {
+          "month": "2026-01",
+          "number": "2026/01/11",
+          "title": "Association of Local Public Health Agencies 2026 Winter Symposium Participation",
+          "topic": "Operational/Admin",
+          "url": "https://www.myhealthunit.ca/media/szvjsywv/resolution-boh-2026-01-11.pdf"
+        },
+        {
+          "month": "2026-01",
+          "number": "2026/01/10",
+          "title": "Approval of the 2026 Board of Health Public Health Budget",
+          "topic": "Operational/Admin",
+          "url": "https://www.myhealthunit.ca/media/doelpk20/resolution-boh-2026-01-10.pdf"
+        },
+        {
+          "month": "2025-11",
+          "number": "2025/11/08",
+          "title": "2025 BOH Schedule Revision",
+          "topic": "Operational/Admin",
+          "url": "https://www.myhealthunit.ca/media/1wtjoyo5/resolution-boh-2025-11-08.pdf"
+        },
+        {
+          "month": "2025-11",
+          "number": "2025/11/07",
+          "title": "Association of Local Public Health Agencies 2026 Annual General Meeting and Conference Participation",
+          "topic": "Operational/Admin",
+          "url": "https://www.myhealthunit.ca/media/z3sbbboh/resolution-boh-2025-11-07.pdf"
+        },
+        {
+          "month": "2025-11",
+          "number": "2025/11/06",
+          "title": "All Staff Holiday Season Celebration Luncheon",
+          "topic": "Operational/Admin",
+          "url": "https://www.myhealthunit.ca/media/3lbo4v0m/resolution-boh-2025-11-06.pdf"
+        },
+        {
+          "month": "2025-11",
+          "number": "2025/11/05",
+          "title": "Changes to the Collective Agreements between NBPSDHU, ONA, OPSEU, MNU",
+          "topic": "Operational/Admin",
+          "url": "https://www.myhealthunit.ca/media/vlpfgxug/resolution-boh-2025-11-05.pdf"
+        },
+        {
+          "month": "2025-11",
+          "number": "2025/11/04",
+          "title": "Deferring of the 2025 Evaluation of the Medical Officer of Health/Executive Officer to Q1 2026",
+          "topic": "Operational/Admin",
+          "url": "https://www.myhealthunit.ca/media/un4f2tq1/resolution-boh-2025-11-04.pdf"
+        },
+        {
+          "month": "2025-09",
+          "number": "2025/09/03",
+          "title": "Association of Local Public Health Agencies 2025 Fall Symposium Participation",
+          "topic": "Operational/Admin",
+          "url": "https://www.myhealthunit.ca/media/mzhpcmjo/resolution-boh-2025-09-03.pdf"
+        },
+        {
+          "month": "2025-04",
+          "number": "2025/04/09",
+          "title": "Association of Local Public Health Agencies 2025 Annual General Meeting and Conference Participation",
+          "topic": "Operational/Admin",
+          "url": "https://www.myhealthunit.ca/media/pdqf1miv/resolution-boh-2025-04-09.pdf"
+        },
+        {
+          "month": "2025-04",
+          "number": "2025/04/08",
+          "title": "Continuation of the Ad Hoc Committee called the \"Medical Officer of Health Performance Evaluation Committee\"",
+          "topic": "Operational/Admin",
+          "url": "https://www.myhealthunit.ca/media/v5tffdv4/resolution-boh-2025-04-08.pdf"
+        },
+        {
+          "month": "2025-04",
+          "number": "2025/04/06",
+          "title": "Submission of a Request for two Purpose-Built Vaccine Refrigerators",
+          "topic": "Operational/Admin",
+          "url": "https://www.myhealthunit.ca/media/4vpahfby/resolution-boh-2025-04-06.pdf"
+        },
+        {
+          "month": "2025-04",
+          "number": "2025/04/03",
+          "title": "Audited Statements for the Year-Ended December 31, 2024",
+          "topic": "Operational/Admin",
+          "url": "https://www.myhealthunit.ca/media/4pdlsml2/resoultion-boh-2025-04-03.pdf"
+        },
+        {
+          "month": "2025-02",
+          "number": "2025/02/26",
+          "title": "IPAC Hub budgets for 2024-25 and 2025-26",
+          "topic": "Operational/Admin",
+          "url": "https://www.myhealthunit.ca/media/gbwj55ia/resolution-boh-2025-02-03.pdf"
+        },
+        {
+          "month": "2025-01",
+          "number": "2025/01/11",
+          "title": "Elimination and Archiving of Board of Health Policies",
+          "topic": "Operational/Admin",
+          "url": "https://www.myhealthunit.ca/media/erbnmpwc/resolution-boh-2025-01-11.pdf"
+        },
+        {
+          "month": "2025-01",
+          "number": "2025/01/10",
+          "title": "Association of Local Public Health Agencies 2025 Winter Symposium",
+          "topic": "Operational/Admin",
+          "url": "https://www.myhealthunit.ca/media/l0dnle2a/resolution-boh-2025-01-10.pdf"
         }
       ]
     },
@@ -2734,10 +3297,16 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/fe4lglpk/fp-2026-10-07-item-30-agenda.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/fe4lglpk/fp-2026-10-07-item-30-agenda.pdf",
           "minutes_url": null,
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/fe4lglpk/fp-2026-10-07-item-30-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-2026-10-07-item-30-agenda__5771119e.pdf"
+            }
+          ],
           "summary": null,
           "events": [],
           "cancelled": false,
@@ -2745,7 +3314,7 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-2026-10-07-item-30-agenda__5771119e.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-2026-10-07-item-30-agenda__78455bff.pdf"
         },
         {
           "date": "2026-06-24",
@@ -2761,10 +3330,21 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/33ud13p2/fp-2026-06-24-item-30-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/hcffw04z/fp-minutes-2026-06-24.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/33ud13p2/fp-2026-06-24-item-30-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/hcffw04z/fp-minutes-2026-06-24.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/33ud13p2/fp-2026-06-24-item-30-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-2026-06-24-item-30-agenda__cd281220.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/hcffw04z/fp-minutes-2026-06-24.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-minutes-2026-06-24__65d0ee96.pdf"
+            }
+          ],
           "summary": "# Health Unit F&P Meeting Summary\n\n**Jun 24, 2026**\n\n## Key Decisions\n- Approved the meeting agenda (motion FP/2026/06/01)\n- Approved previous meeting minutes from April 22, 2026 (motion FP/2026/06/02)\n- No conflicts of interest were declared\n- No closed-session items required discussion\n\n## Main Topics\n- **First Quarter Financial Review**: The committee reviewed first quarter financial statements for the Health Unit\n- **Medical Officer and Board Expenses**: First quarter spending reports for the Medical Officer of Health/Executive Officer and Board of Health were presented for information\n- **Insurance and Risk Management**: The committee reviewed the annual Insurance Program Report and the Risk Management Assessment Report\n\n## Notable Items\n- All financial and administrative reports were presented for information purposes only, with no motions or approvals required\n- Committee members asked questions and provided comments on the financial statements\n\n---\n*Next regular meeting: September 23, 2026 at the Nipissing Room, North Bay Office*",
           "events": [],
           "cancelled": false,
@@ -2772,8 +3352,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-2026-06-24-item-30-agenda__cd281220.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-minutes-2026-06-24__65d0ee96.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-2026-06-24-item-30-agenda__5e11285a.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-minutes-2026-06-24__95c692f2.pdf"
         },
         {
           "date": "2026-04-22",
@@ -2789,10 +3369,21 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/lykpzatk/fp-2026-04-22-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/xlxjtwfu/fp-minutes-2026-04-22-signiture-ready.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/lykpzatk/fp-2026-04-22-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/xlxjtwfu/fp-minutes-2026-04-22-signiture-ready.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/lykpzatk/fp-2026-04-22-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-2026-04-22-agenda__6723f87b.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/xlxjtwfu/fp-minutes-2026-04-22-signiture-ready.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-minutes-2026-04-22-signiture-ready__2913d95c.pdf"
+            }
+          ],
           "summary": "# Health Unit F&P Meeting Summary\n\n**Apr 22, 2026**\n\n## Key Decisions\n- Approved the April 22, 2026 meeting agenda\n- Approved the February 25, 2026 meeting minutes\n- Approved the 2025 year-end audited financial statements for the North Bay Parry Sound District Health Unit\n- Approved transfer of $265,474 from the Health Unit general account to the municipal reserve fund\n- Directed that the audited financial statements and municipal reserve fund details be sent to member municipalities\n\n## Main Topics\n- **2025 Audit Report**: KPMG auditors presented the year-end audit, which was substantially complete with no identified risks, accounting errors, control deficiencies, or financial reporting issues\n- **Financial Statements**: The committee reviewed and approved the audited financial statements for the year ended December 31, 2025\n- **Municipal Reserve Fund**: The committee approved moving $265,474 into the municipal reserve fund, which was established in 2008 and had its cap removed in 2012\n\n## Notable Items\n- The audit found no problems or concerns with the Health Unit's financial management\n- $265,474 will be transferred to the municipal reserve fund\n- Audited financial statements will be shared with all member municipalities\n- No conflicts of interest were declared\n\n---\n*Next regular meeting: June 24, 2026*",
           "events": [],
           "cancelled": false,
@@ -2800,8 +3391,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-2026-04-22-agenda__6723f87b.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-minutes-2026-04-22-signiture-ready__2913d95c.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-2026-04-22-agenda__ef2dbceb.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-minutes-2026-04-22-signiture-ready__f9911d77.pdf"
         },
         {
           "date": "2026-02-25",
@@ -2817,10 +3408,21 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/1oelw2tw/fp-2026-02-25-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/axpiflrh/fp-2026-02-25-minutes-signature-ready.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/1oelw2tw/fp-2026-02-25-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/axpiflrh/fp-2026-02-25-minutes-signature-ready.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/1oelw2tw/fp-2026-02-25-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-2026-02-25-agenda__bc6596b4.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/axpiflrh/fp-2026-02-25-minutes-signature-ready.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-2026-02-25-minutes-signature-ready__752a9f79.pdf"
+            }
+          ],
           "summary": "# Health Unit F&P Meeting Summary\n\n**Feb 25, 2026**\n\n## Key Decisions\n- Approved the meeting agenda (motion FP/2026/02/01, carried)\n- Approved the January 28, 2026 meeting minutes (motion FP/2026/02/02, carried)\n- Received fourth quarter financial statements for information\n- Received fourth quarter Medical Officer of Health/Executive Officer expenses for information\n- Received fourth quarter Board of Health expenses for information\n\n## Main Topics\n- **Audit Planning**: KPMG representatives presented the audit plan for the 2025 fiscal year and answered committee questions\n- **Financial Review**: The committee reviewed fourth quarter financial statements and expense reports for the Medical Officer of Health and the Board of Health\n\n## Notable Items\n- No conflicts of interest were declared\n- No closed session was required\n- Meeting was held in hybrid format (in-person and virtual attendance)\n\n---\n*Next regular meeting: April 22, 2026*",
           "events": [],
           "cancelled": false,
@@ -2828,8 +3430,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-2026-02-25-agenda__bc6596b4.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-2026-02-25-minutes-signature-ready__752a9f79.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-2026-02-25-agenda__26e5b6f9.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2026/fp-2026-02-25-minutes-signature-ready__4917283f.pdf"
         },
         {
           "date": "2026-01-28",
@@ -2871,10 +3473,21 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/y1oocspi/fp-2025-06-25-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/htyinomz/fp-minutes-2025-06-25-signature-ready.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/y1oocspi/fp-2025-06-25-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/htyinomz/fp-minutes-2025-06-25-signature-ready.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/y1oocspi/fp-2025-06-25-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2025/fp-2025-06-25-agenda__c0228084.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/htyinomz/fp-minutes-2025-06-25-signature-ready.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2025/fp-minutes-2025-06-25-signature-ready__8dab43cb.pdf"
+            }
+          ],
           "summary": "# Health Unit F&P Meeting Summary\n\n**Jun 25, 2025**\n\n## Key Decisions\n- Approved the June 25, 2025 meeting agenda (Motion #FP/2025/04/01)\n- Approved the April 23, 2025 meeting minutes as presented (Motion #FP/2025/04/02)\n- Reviewed the annual General Insurance Program report\n- Reviewed the annual Risk Management Assessment Report\n\n## Main Topics\n- **Insurance Program**: The committee received and discussed the annual review of the health unit's general insurance coverage, as required by the Board of Health.\n- **Risk Management**: Staff presented an annual report on risk management activities, including a breakdown of active risks and details on risk assessment sessions conducted over the past year.\n\n## Notable Items\n- The meeting was brief, lasting 10 minutes (5:02 p.m. to 5:12 p.m.)\n- No conflicts of interest were declared\n- No closed session was required\n\n---\n*Next regular meeting: September 24, 2025 at the Nipissing Room, North Bay Office*",
           "events": [],
           "cancelled": false,
@@ -2882,8 +3495,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2025/fp-2025-06-25-agenda__c0228084.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2025/fp-minutes-2025-06-25-signature-ready__8dab43cb.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2025/fp-2025-06-25-agenda__b41a359e.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2025/fp-minutes-2025-06-25-signature-ready__54203040.pdf"
         },
         {
           "date": "2025-04-23",
@@ -2899,10 +3512,21 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/slimqy5x/fp-2025-04-23-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/tudjvhjk/fp-minutes-2025-04-23.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/slimqy5x/fp-2025-04-23-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/tudjvhjk/fp-minutes-2025-04-23.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/slimqy5x/fp-2025-04-23-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2025/fp-2025-04-23-agenda__f745d4ab.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/tudjvhjk/fp-minutes-2025-04-23.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2025/fp-minutes-2025-04-23__6dc2dee3.pdf"
+            }
+          ],
           "summary": "# Health Unit F&P Meeting Summary\n\n**Apr 23, 2025**\n\n## Key Decisions\n- **Approved 2024 audited financial statements** with no identified audit risks, misstatements, or internal control issues\n- **Approved $154,064 transfer** from general account to municipal reserve fund\n- **Approved Kimberly Gervais** as signing officer for 2025 in new Manager, Finance position\n- **Approved Manager, Finance as CRA representative** to replace retiring Executive Director, Finance\n- **Approved $30,816 funding request** for two purpose-built vaccine refrigerators through Ministry of Health program\n- **Updated approval thresholds** for legal documents, purchases, and asset capitalization for first time since 2007\n\n## Main Topics\n- **2024 Audit Results**: KPMG LLP presented a clean audit with no concerns regarding accounting policies, financial reporting, or new accounting standards\n- **Staffing Changes**: Health Unit is reorganizing; the Executive Director, Finance position will not be refilled after retirement, with duties transitioning to new Manager, Finance role\n- **Equipment Funding**: Health Unit applied for provincial funding to purchase new vaccine refrigerators to support vaccination programs\n- **Financial Thresholds**: Committee updated spending and approval limits to reflect inflation and cost-of-living changes since 2007\n\n## Notable Items\n- **No audit concerns**: The 2024 financial statements received full approval with no identified risks or deficiencies\n- **$30,816 vaccine refrigerator investment**: Approved through Ministry of Health one-time funding opportunity\n- **Staffing transition**: Manager, Finance position created through reorganization will assume signing authority and CRA representation duties\n- **First time threshold update in 18 years**: New approval thresholds now reflect current economic conditions\n\n---\n*Next regular meeting: June 25, 2025 at Georgian Room, Parry Sound Office*",
           "events": [],
           "cancelled": false,
@@ -2910,8 +3534,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2025/fp-2025-04-23-agenda__f745d4ab.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2025/fp-minutes-2025-04-23__6dc2dee3.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2025/fp-2025-04-23-agenda__712e8c3c.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2025/fp-minutes-2025-04-23__8e912f5e.pdf"
         },
         {
           "date": "2025-02-26",
@@ -2927,10 +3551,16 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/0efazcdl/fp-2025-02-26-item-30-agenda.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/0efazcdl/fp-2025-02-26-item-30-agenda.pdf",
           "minutes_url": null,
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/0efazcdl/fp-2025-02-26-item-30-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2025/fp-2025-02-26-item-30-agenda__04b18891.pdf"
+            }
+          ],
           "summary": null,
           "events": [],
           "cancelled": false,
@@ -2938,7 +3568,7 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2025/fp-2025-02-26-item-30-agenda__04b18891.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2025/fp-2025-02-26-item-30-agenda__7e8d9359.pdf"
         },
         {
           "date": "2025-01-28",
@@ -2955,9 +3585,15 @@
           "external": true,
           "all_agendas": true,
           "agenda_url": null,
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/0pzbf2md/fp-minutes-2025-01-28.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/0pzbf2md/fp-minutes-2025-01-28.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/0pzbf2md/fp-minutes-2025-01-28.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2025/fp-minutes-2025-01-28__90ce3b9c.pdf"
+            }
+          ],
           "summary": "# Health Unit F&P Meeting Summary\n\n**Jan 28, 2026**\n\n## Key Decisions\n- Sara Inch elected Chairperson of the Finance and Property Committee for 2026\n- Karen Cook elected Vice-Chairperson of the Finance and Property Committee for 2026\n- Meeting agenda for January 28, 2026 approved\n- Previous meeting minutes from June 25, 2025 approved\n- Committee recommended that the Board of Health approve the 2026 Public Health Budget as presented\n\n## Main Topics\n- Election of committee leadership positions for the year ahead\n- Review and approval of the Health Unit's 2026 Operational Plan and Financial Budget Proposal, including discussion of budget highlights and committee member questions\n\n## Notable Items\n- All motions passed unanimously\n- The next regular meeting date has not yet been scheduled\n- Meeting held at 345 Oak Street West in North Bay, with both in-person and virtual attendance\n\n---\n*Next regular meeting: Date to be determined*",
           "events": [],
           "cancelled": false,
@@ -2965,7 +3601,7 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2025/fp-minutes-2025-01-28__90ce3b9c.pdf"
+          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2025/fp-minutes-2025-01-28__a5020d68.pdf"
         },
         {
           "date": "2024-12-04",
@@ -2981,10 +3617,21 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/mbwjcgw1/fp-2024-12-04-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/1zhmp0on/fp-minutes-2024-12-04.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/mbwjcgw1/fp-2024-12-04-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/1zhmp0on/fp-minutes-2024-12-04.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/mbwjcgw1/fp-2024-12-04-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-2024-12-04-agenda__bff69da9.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/1zhmp0on/fp-minutes-2024-12-04.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-minutes-2024-12-04__e8126d01.pdf"
+            }
+          ],
           "summary": "# Health Unit F&P Meeting Summary\n\n**Dec 4, 2024**\n\n## Key Decisions\n- Approved the December 4, 2024 meeting agenda\n- Approved the June 26, 2024 meeting minutes as presented\n- Approved the 2025 Board of Health Public Health Budget with a total sharable base of $17,610,286\n\n## Main Topics\n- Review of the Health Unit's Operational Plan and Financial Budget Proposal for 2025, including highlights and questions from committee members\n\n## Notable Items\n- The 2025 budget totals $17,610,286 in sharable costs\n- Committee members asked questions about the budget proposal, which were addressed during the meeting\n\n---\n*Next regular meeting: January 22, 2025*",
           "events": [],
           "cancelled": false,
@@ -2992,8 +3639,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-2024-12-04-agenda__bff69da9.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-minutes-2024-12-04__e8126d01.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-2024-12-04-agenda__6617812b.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-minutes-2024-12-04__63aa4789.pdf"
         },
         {
           "date": "2024-06-26",
@@ -3009,10 +3656,21 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/5cvlkrtb/fp-2024-06-26-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/t5rjjlus/fp-minutes-2024-06-26.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/5cvlkrtb/fp-2024-06-26-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/t5rjjlus/fp-minutes-2024-06-26.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/5cvlkrtb/fp-2024-06-26-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-2024-06-26-agenda__256c8ca5.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/t5rjjlus/fp-minutes-2024-06-26.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-minutes-2024-06-26__d49ff150.pdf"
+            }
+          ],
           "summary": "# Health Unit F&P Meeting Summary\n\n**Jun 26, 2024**\n\n## Key Decisions\n- Approved the June 26, 2024 meeting agenda\n- Approved the April 24, 2024 meeting minutes\n- Approved continuation of the general insurance contract with Healthcare Insurance Reciprocal of Canada (HIROC), which has been in place since 2013\n- Agreed to receive annual updates on insurance matters from the Finance and Property Committee\n\n## Main Topics\n- **Insurance Program**: The Health Unit reviewed its ongoing contract with HIROC for general insurance coverage. Management and the Board have been satisfied with both the service provider and costs, so the contract will continue.\n- **Risk Management**: The committee received an annual risk management assessment report. The report noted that investigation work related to potential mergers with neighbouring health units has affected the number of risk assessment sessions conducted this year, though current work is focused on risks associated with not merging.\n- **Financial Reports**: The committee reviewed first quarter financial statements and Medical Officer of Health expenses covering January 1 to May 31, 2024, for information purposes.\n\n## Notable Items\n- The Health Unit has maintained its insurance contract with HIROC since 2013 with satisfactory results\n- Risk management work has been impacted by ongoing merger discussions with neighbouring health units\n- No conflicts of interest were declared\n\n---\n*Next regular meeting: September 25, 2024*",
           "events": [],
           "cancelled": false,
@@ -3020,8 +3678,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-2024-06-26-agenda__256c8ca5.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-minutes-2024-06-26__d49ff150.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-2024-06-26-agenda__c1327365.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-minutes-2024-06-26__8fa91fea.pdf"
         },
         {
           "date": "2024-04-24",
@@ -3037,10 +3695,21 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/5hlbxk2x/fp-2024-04-24-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/qazpfpua/fp-minutes-2024-04-24.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/5hlbxk2x/fp-2024-04-24-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/qazpfpua/fp-minutes-2024-04-24.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/5hlbxk2x/fp-2024-04-24-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-2024-04-24-agenda__e2af997e.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/qazpfpua/fp-minutes-2024-04-24.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-minutes-2024-04-24__5f6456f9.pdf"
+            }
+          ],
           "summary": "# Health Unit F&P Meeting Summary\n\n**Apr 24, 2024**\n\n## Key Decisions\n- Approved the April 24, 2024 meeting agenda\n- Approved minutes from the March 6, 2024 Finance and Property Committee meeting\n- Approved the 2023 year-end audited financial statements for the North Bay Parry Sound District Health Unit\n- Approved transfer of $77,211 from the Health Unit general account to the municipal reserve fund\n- Directed that audited financial statements be forwarded to member municipalities\n\n## Main Topics\n- **2023 Audit Presentation**: KPMG LLP presented the completed audit for the year ended December 31, 2023. The Health Unit successfully converted to a new accounting system during 2023 with no discrepancies found during the conversion process. The audit is complete except for some remaining administrative procedures.\n- **Financial Statements**: The committee reviewed and approved the audited financial statements, which include details about the municipal reserve fund transactions for 2023.\n\n## Notable Items\n- The municipal reserve fund, established in 2008 and uncapped since 2012, received a transfer of $77,211 from general operating funds\n- The new accounting system conversion was completed successfully with no errors identified\n- Audited financial statements will be shared with all member municipalities\n\n---\n*Next regular meeting: June 26, 2024*",
           "events": [],
           "cancelled": false,
@@ -3048,8 +3717,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-2024-04-24-agenda__e2af997e.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-minutes-2024-04-24__5f6456f9.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-2024-04-24-agenda__4f4e7fee.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-minutes-2024-04-24__2c2d4063.pdf"
         },
         {
           "date": "2024-03-06",
@@ -3065,10 +3734,21 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/hnxfgmx0/fp-2024-03-06-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/ntbgnp3n/fp-2024-03-06-minutes.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/hnxfgmx0/fp-2024-03-06-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/ntbgnp3n/fp-2024-03-06-minutes.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/hnxfgmx0/fp-2024-03-06-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-2024-03-06-agenda__e1393b00.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/ntbgnp3n/fp-2024-03-06-minutes.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-2024-03-06-minutes__0826243f.pdf"
+            }
+          ],
           "summary": "# Health Unit F&P Meeting Summary\n\n**Mar 6, 2024**\n\n## Key Decisions\n- Marianne Stickland elected Chairperson of the Finance and Property Committee for 2024\n- Jamie McGarvey elected Vice-Chairperson of the Finance and Property Committee for 2024\n- Meeting agenda for March 6, 2024 approved\n- Minutes from November 29, 2023 Finance and Property Committee meeting approved\n\n## Main Topics\n- **Audit Planning**: KPMG LLP presented the audit plan for 2024, covering audit quality, scope, strategy, risk assessment, key milestones, and independence requirements. No concerns were raised.\n- **Financial Reports**: The committee reviewed the fourth quarter income statements for the period ending December 31, 2023, and the Medical Officer of Health expenses from September 1 to December 31, 2023. Both reports were presented for information with no questions or concerns noted.\n\n## Notable Items\n- No conflicts of interest were declared by committee members\n- The meeting was held in a hybrid format with in-person attendance at 345 Oak Street West, North Bay, and virtual participation via Teams\n- The meeting was open to the public with live streaming available\n\n---\n*Next regular meeting: April 24, 2024*",
           "events": [],
           "cancelled": false,
@@ -3076,8 +3756,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-2024-03-06-agenda__e1393b00.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-2024-03-06-minutes__0826243f.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-2024-03-06-agenda__6b710fc8.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-2024-03-06-minutes__57978040.pdf"
         },
         {
           "date": "2024-02-26",
@@ -3094,9 +3774,15 @@
           "external": true,
           "all_agendas": true,
           "agenda_url": null,
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/uwzjbr3k/fp-minutes-2024-02-26.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/uwzjbr3k/fp-minutes-2024-02-26.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/uwzjbr3k/fp-minutes-2024-02-26.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-minutes-2024-02-26__be13e0a9.pdf"
+            }
+          ],
           "summary": "# Health Unit F&P Meeting Summary\n\n**Feb 26, 2025**\n\n## Key Decisions\n- Dave Wolfe elected Chairperson of the Finance and Property Committee for 2025\n- Tim Sheppard elected Vice-Chairperson of the Finance and Property Committee for 2025\n- Meeting agenda for February 26, 2025 approved\n- December 4, 2024 meeting minutes approved\n- IPAC Hub budgets approved for 2024-25 ($479,094) and 2025-26 ($498,442) — funding received from Ministry of Health for Infection Prevention and Control programs in congregate settings\n\n## Main Topics\n- **Audit Planning**: KPMG LLP presented the 2025 audit plan, covering audit quality, scope, significant risks, audit technology use, key milestones, and operational insights\n- **IPAC Hub Funding**: Committee reviewed and approved budgets for the Infection Prevention and Control Hub, which received new multi-year funding from the Ministry of Health starting November 2024\n- **Financial Reports**: Fourth quarter financial statements (as of December 31, 2024) and Medical Officer of Health expenses (September 30 to December 31, 2024) were presented for information\n\n## Notable Items\n- IPAC Hub funding was not included in the original Operation Plan and Financial Budget approved in December 2024, requiring separate approval\n- IPAC Hub funding is confirmed for at least the next five years\n- No conflicts of interest were declared\n- No closed session was required\n\n---\n*Next regular meeting: April 23, 2025*",
           "events": [],
           "cancelled": false,
@@ -3104,7 +3790,7 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-minutes-2024-02-26__be13e0a9.pdf"
+          "minutes_archived": "files/archive/boards/healthunit/healthunit-finance/2024/fp-minutes-2024-02-26__db79dfda.pdf"
         }
       ],
       "name": "Health Unit: Finance and Property Committee",
@@ -3131,10 +3817,16 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/abrpbqoo/ppler-2026-06-24-item-30-agenda.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/abrpbqoo/ppler-2026-06-24-item-30-agenda.pdf",
           "minutes_url": null,
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/abrpbqoo/ppler-2026-06-24-item-30-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-personnel/2026/ppler-2026-06-24-item-30-agenda__492c9097.pdf"
+            }
+          ],
           "summary": null,
           "events": [],
           "cancelled": false,
@@ -3142,7 +3834,7 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit-personnel/2026/ppler-2026-06-24-item-30-agenda__492c9097.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit-personnel/2026/ppler-2026-06-24-item-30-agenda__031fbad9.pdf"
         },
         {
           "date": "2025-11-26",
@@ -3158,10 +3850,21 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/wv2cvztv/ppler-2025-11-26-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/m0hdgfup/ppler-minutes-2025-11-26-signiture-ready.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/wv2cvztv/ppler-2025-11-26-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/m0hdgfup/ppler-minutes-2025-11-26-signiture-ready.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/wv2cvztv/ppler-2025-11-26-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-personnel/2025/ppler-2025-11-26-agenda__d3245ed8.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/m0hdgfup/ppler-minutes-2025-11-26-signiture-ready.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-personnel/2025/ppler-minutes-2025-11-26-signiture-ready__cbdf56fc.pdf"
+            }
+          ],
           "summary": "# Health Unit Personnel Meeting Summary\n\n**Nov 26, 2025**\n\n## Key Decisions\n- Approved the meeting agenda\n- Approved minutes from the April 23, 2025 meeting (both public and in-camera sessions)\n- Appointed Paul Massicotte as Secretary Pro Tem for confidential in-camera discussions\n- Deferred the Medical Officer of Health/Executive Officer performance evaluation from 2025 to Q1 2026 due to competing organizational priorities and limited capacity\n- Approved updated collective agreements with Ontario Nurses' Association and Ontario Public Services Employees Union, effective April 1, 2025 to March 31, 2027\n- Approved revised Management/Non-Union Employment Policy with monetary adjustments matching the union agreements, effective April 1, 2025 to March 31, 2027\n\n## Main Topics\n- **Collective Agreement Negotiations**: Both the Ontario Nurses' Association and Ontario Public Services Employees Union ratified their respective agreements in November 2025. The Management/Non-Union Employment Policy was updated to include identical monetary adjustments negotiated with the unions.\n- **Medical Officer of Health Evaluation**: The committee discussed deferring the required 2025 performance evaluation to the first quarter of 2026, citing organizational capacity constraints.\n- **In-Camera Session**: The committee held a closed session to discuss a personal matter about an identifiable individual and labour relations or employee negotiations.\n\n## Notable Items\n- Performance evaluation for Medical Officer of Health/Executive Officer now scheduled for Q1 2026 (originally due in 2025)\n- New collective agreements and employment policy effective April 1, 2025 through March 31, 2027\n- Committee members continue to receive remuneration for evaluation committee work per Board Bylaw Section VI, #79\n\n---\n*Next regular meeting: Date, time, and place to be determined*",
           "events": [],
           "cancelled": false,
@@ -3169,8 +3872,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit-personnel/2025/ppler-2025-11-26-agenda__d3245ed8.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit-personnel/2025/ppler-minutes-2025-11-26-signiture-ready__cbdf56fc.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit-personnel/2025/ppler-2025-11-26-agenda__ff6a8955.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit-personnel/2025/ppler-minutes-2025-11-26-signiture-ready__70a55569.pdf"
         },
         {
           "date": "2025-04-23",
@@ -3186,10 +3889,21 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/hqhjxpzk/ppler-2025-04-23-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/rgxlcode/ppler-minutes-2025-04-23.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/hqhjxpzk/ppler-2025-04-23-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/rgxlcode/ppler-minutes-2025-04-23.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/hqhjxpzk/ppler-2025-04-23-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-personnel/2025/ppler-2025-04-23-agenda__3a9a7842.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/rgxlcode/ppler-minutes-2025-04-23.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-personnel/2025/ppler-minutes-2025-04-23__62d5e458.pdf"
+            }
+          ],
           "summary": "# Health Unit Personnel Meeting Summary\n\n**Apr 23, 2025**\n\n## Key Decisions\n- Jamie Lowery elected Chairperson of the Personnel Policy, Labour/Employee Relations Committee for 2025\n- Karen Cook elected Vice-Chairperson of the Personnel Policy, Labour/Employee Relations Committee for 2025\n- April 23, 2025 meeting agenda approved\n- November 27, 2024 meeting minutes approved\n- November 27, 2024 in-camera minutes approved\n- Committee approved continuation of the \"Medical Officer of Health Performance Evaluation Committee\" to conduct Dr. Carol Zimbalatti's 2025 performance evaluation, with remuneration approved in accordance with Board of Health Bylaw\n\n## Main Topics\n- **Leadership elections**: The committee held elections for chairperson and vice-chairperson positions for 2025, with all votes carried unanimously.\n- **Medical Officer of Health evaluation**: The committee discussed and approved the continuation of an ad hoc committee to evaluate the performance of Dr. Carol Zimbalatti, who has served as full-time Medical Officer of Health/Executive Officer since July 11, 2023. A performance evaluation was previously conducted in 2024, and the Board directed that the next evaluation occur in 2025.\n- **In-camera session**: The committee held a closed session to discuss labour relations/employee negotiations and a personal matter about an identifiable individual.\n\n## Notable Items\n- The evaluation committee will consist of the Board of Health Chairperson, the Personnel Policy Committee Chairperson, and the Executive Director of Corporate Services\n- Committee members will receive remuneration for evaluation activities as per Board of Health Bylaw Section VI, #79\n\n---\n*Next regular meeting: June 25, 2025, Georgian Room, Parry Sound Office (time to be determined)*",
           "events": [],
           "cancelled": false,
@@ -3197,8 +3911,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit-personnel/2025/ppler-2025-04-23-agenda__3a9a7842.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit-personnel/2025/ppler-minutes-2025-04-23__62d5e458.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit-personnel/2025/ppler-2025-04-23-agenda__838e66a4.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit-personnel/2025/ppler-minutes-2025-04-23__13e71553.pdf"
         },
         {
           "date": "2024-11-27",
@@ -3214,10 +3928,21 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/tkkdlbgj/ppler-2024-11-27-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/5dznnwjc/ppler-minutes-2024-11-27.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/tkkdlbgj/ppler-2024-11-27-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/5dznnwjc/ppler-minutes-2024-11-27.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/tkkdlbgj/ppler-2024-11-27-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-personnel/2024/ppler-2024-11-27-agenda__cf59bf8c.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/5dznnwjc/ppler-minutes-2024-11-27.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-personnel/2024/ppler-minutes-2024-11-27__a773e9db.pdf"
+            }
+          ],
           "summary": "# Health Unit Personnel Meeting Summary\n\n**Nov 27, 2024**\n\n## Key Decisions\n- Approved the meeting agenda (Motion #PPLER/2024/11/01) – Carried unanimously\n- Approved minutes from the April 24, 2024 meeting (Motion #PPLER/2024/11/02) – Carried unanimously\n- Approved proceeding with performance appraisal of the Medical Officer of Health/Executive Officer, Dr. Carol Zimbalatti, through an Ad Hoc Performance Appraisal Committee (Motion #PPLER/2024/11/05) – Carried unanimously\n- Approved remuneration for the Ad Hoc committee members conducting the performance appraisal, in accordance with Board of Health Bylaw Section VI, #79\n\n## Main Topics\n- **Performance Appraisal Process**: The committee discussed the performance appraisal for Dr. Carol Zimbalatti, Medical Officer of Health/Executive Officer. A survey was sent to 26 people including all Board of Health members, Executive Team members, selected managers, and staff. Responses and comments were summarized by theme to inform the appraisal.\n- **In-Camera Session**: The committee held a closed session to discuss a personnel matter involving an identifiable individual (details not disclosed in public minutes).\n\n## Notable Items\n- A performance appraisal survey was completed with input from 26 respondents across multiple levels of the organization\n- The Ad Hoc Performance Appraisal Committee will conduct the formal appraisal as required by Board of Health Bylaw Section IV, #54\n- Committee members will receive compensation for their appraisal work per established bylaws\n\n---\n*Next regular meeting: At the call of the Chair (date and time to be determined)*",
           "events": [],
           "cancelled": false,
@@ -3225,8 +3950,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit-personnel/2024/ppler-2024-11-27-agenda__cf59bf8c.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit-personnel/2024/ppler-minutes-2024-11-27__a773e9db.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit-personnel/2024/ppler-2024-11-27-agenda__09aa519c.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit-personnel/2024/ppler-minutes-2024-11-27__866c84c0.pdf"
         },
         {
           "date": "2024-04-24",
@@ -3242,10 +3967,21 @@
           "source_kind": "board",
           "external": true,
           "all_agendas": true,
-          "agenda_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/x41d3vnt/ppler-2024-04-24-agenda.pdf",
-          "minutes_url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/ni2mmbrk/minutes-ppler-2024-04-24.pdf",
+          "agenda_url": "https://www.myhealthunit.ca/media/x41d3vnt/ppler-2024-04-24-agenda.pdf",
+          "minutes_url": "https://www.myhealthunit.ca/media/ni2mmbrk/minutes-ppler-2024-04-24.pdf",
           "package_url": null,
-          "extra_docs": [],
+          "extra_docs": [
+            {
+              "label": "Earlier agenda version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/x41d3vnt/ppler-2024-04-24-agenda.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-personnel/2024/ppler-2024-04-24-agenda__c18b8a93.pdf"
+            },
+            {
+              "label": "Earlier minutes version",
+              "url": "https://media-003-ca.cdn.govstack.com/myhealthunit-ca/media/ni2mmbrk/minutes-ppler-2024-04-24.pdf",
+              "archived": "files/archive/boards/healthunit/healthunit-personnel/2024/minutes-ppler-2024-04-24__6619cae3.pdf"
+            }
+          ],
           "summary": "# Health Unit Personnel Meeting Summary\n\n**Apr 24, 2024**\n\n## Key Decisions\n- Jamie Lowery elected Chairperson of the Personnel Policy, Labour/Employee Relations Committee for 2024\n- Maurice Switzer elected Vice-Chairperson of the Personnel Policy, Labour/Employee Relations Committee for 2024\n- Approved agenda for April 24, 2024 meeting\n- Approved minutes from August 16, 2023 meeting (public session)\n- Approved minutes from August 16, 2023 in-camera meeting\n- Approved creation of an Ad Hoc Committee for the Performance Evaluation of the Medical Officer of Health/Executive Officer, comprised of the Board of Health Chairperson, PPLER Chairperson, and Executive Director of Human Resources\n- Approved remuneration for the Ad Hoc Committee in accordance with Board of Health policy on member remuneration\n\n## Main Topics\n- Committee leadership elections for the 2024 year\n- Routine approval of previous meeting minutes from August 2023\n- Creation of a new ad hoc committee to conduct a performance evaluation of Dr. Carol Zimbalatti, who was appointed as full-time Medical Officer of Health/Executive Officer effective July 11, 2023\n\n## Notable Items\n- No conflicts of interest were declared\n- Next regular meeting scheduled for September 25, 2024 (time and location to be determined)\n- The performance evaluation committee will include the Board of Health Chairperson, the PPLER Chairperson, and the Executive Director of Human Resources\n\n---\n*Next regular meeting: September 25, 2024*",
           "events": [],
           "cancelled": false,
@@ -3253,8 +3989,8 @@
           "postponed": false,
           "is_future": false,
           "video_url": null,
-          "agenda_archived": "files/archive/boards/healthunit/healthunit-personnel/2024/ppler-2024-04-24-agenda__c18b8a93.pdf",
-          "minutes_archived": "files/archive/boards/healthunit/healthunit-personnel/2024/minutes-ppler-2024-04-24__6619cae3.pdf"
+          "agenda_archived": "files/archive/boards/healthunit/healthunit-personnel/2024/ppler-2024-04-24-agenda__6769e9d2.pdf",
+          "minutes_archived": "files/archive/boards/healthunit/healthunit-personnel/2024/minutes-ppler-2024-04-24__079a9e33.pdf"
         }
       ],
       "name": "Health Unit: Personnel Policy, Employee/Labour Relations Committee",
@@ -3990,7 +4726,7 @@
           "municipality": "Municipality of Powassan"
         }
       ],
-      "members_checked": "2026-12-15",
+      "members_checked": "2026-12-16",
       "drive_folders": {
         "agenda": "https://drive.google.com/drive/folders/1Z6dnutXqtE9px7DQC1Jt6zG4O0M1cK4n",
         "minutes": "https://drive.google.com/drive/folders/1ZGer-dtqzuCqskaGW_sbzwlD-A4cka2E"
@@ -7001,17 +7737,18 @@
           "body_id": "recreation",
           "source_kind": "board",
           "agenda_url": "https://nipissingtownship.com/wp-content/uploads/2026/11/Recreation-Agenda-December-14-2026.pdf",
-          "minutes_url": null,
+          "minutes_url": "https://nipissingtownship.com/wp-content/uploads/2026/12/Recreation-Minutes-December-14-2026.pdf",
           "package_url": null,
           "extra_docs": [],
-          "summary": null,
+          "summary": "# Recreation Committee Meeting Summary\n\n**Dec 14, 2026**\n\n## Key Decisions\n- Approved October 5, 2026 meeting minutes\n- Approved 2027 Recreation Committee meeting schedule (12 meetings) and bottle collection dates\n- Approved 2027 budget of $12,470.00 for recreation programming, plus $5,000.00 for Canada Day (taxation-supported event)\n- Approved 2027 event planning calendar including Chair Yoga, Cards, Family Fun Day, Teen Dances, Roast Beef Dinner, and other community activities\n\n## Main Topics\n- **2026 Year-End Review**: Bottle drive raised $5,299.55 as of December 1. Teen Dance drew 25 children with strong canteen sales. Cards program (Tuesdays, October–November) was well-received. Roast Beef Dinner sold out with strong takeout participation and local sourcing. Holiday Urns workshop had 39 total attendees over two days at $45 per person.\n- **Teen Dance Improvements**: Committee recommended changing event time to 6:30–9:00 p.m., adding a third chaperone, asking parents to come inside during drop-off and pick-up, and using caution tape to secure emergency exits.\n- **2027 Planning**: Committee set 12 regular meeting dates and corresponding bottle collection dates throughout the year, and finalized a diverse events calendar with budgets for each activity.\n\n## Notable Items\n- Bottle drive revenue as of Dec 1, 2026: $5,299.55\n- Holiday Urns workshop fees: $45 per participant; 39 total attendees\n- 2027 estimated budget: $12,470.00 (plus $5,000.00 for Canada Day)\n- Teen Dance time change proposed: 6:30–9:00 p.m. (from previous time)\n- David Linklater donated all greenery for Holiday Urns workshop\n\n---\n*Next regular meeting: January 18, 2027*",
           "events": [],
           "cancelled": false,
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
           "video_url": "https://www.youtube.com/watch?v=Cm0pXFXxUm4",
-          "agenda_archived": "files/archive/boards/recreation/2026/Recreation-Agenda-December-14-2026__ab3ad94d.pdf"
+          "agenda_archived": "files/archive/boards/recreation/2026/Recreation-Agenda-December-14-2026__ab3ad94d.pdf",
+          "minutes_archived": "files/archive/boards/recreation/2026/Recreation-Minutes-December-14-2026__cd6c13f2.pdf"
         },
         {
           "date": "2026-11-23",
