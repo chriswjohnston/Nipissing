@@ -1899,10 +1899,41 @@
     "https://nipissingtownship.com/wp-content/uploads/2026/12/Agenda-Package-December-15-2026.pdf": {
       "status": "not-coa",
       "checked": "2026-12-14"
+    },
+    "https://nipissingtownship.com/wp-content/uploads/2026/12/02-April-13-2026-Agenda.pdf": {
+      "status": "not-coa",
+      "checked": "2026-12-17"
+    },
+    "https://nipissingtownship.com/wp-content/uploads/2026/12/AGENDA-December-15-2026-COA.pdf": {
+      "kind": "agenda",
+      "source": "media-index",
+      "checked": "2026-12-17",
+      "status": "ok",
+      "date": "2026-12-15",
+      "date_source": "filename+pdf",
+      "archived": "files/archive/boards/adjustment/2026/AGENDA-December-15-2026-COA__ddbbfd1e.pdf"
+    },
+    "https://nipissingtownship.com/wp-content/uploads/2026/12/Minutes-COA-December-1-2026.pdf": {
+      "kind": "minutes",
+      "source": "media-index",
+      "checked": "2026-12-17",
+      "status": "ok",
+      "date": "2026-12-01",
+      "date_source": "filename+pdf",
+      "archived": "files/archive/boards/adjustment/2026/Minutes-COA-December-1-2026__b39a6edf.pdf"
+    },
+    "https://nipissingtownship.com/wp-content/uploads/2026/12/Minutes-COA-December-15-2026.pdf": {
+      "kind": "minutes",
+      "source": "media-index",
+      "checked": "2026-12-17",
+      "status": "ok",
+      "date": "2026-12-15",
+      "date_source": "filename+pdf",
+      "archived": "files/archive/boards/adjustment/2026/Minutes-COA-December-15-2026__76b13e51.pdf"
     }
   },
   "meta": {
-    "wayback_checked": "2026-12-10",
+    "wayback_checked": "2026-12-17",
     "wayback_pages_checked": "2026-12-13",
     "snapshot_queue": [],
     "snapshots_seen": [

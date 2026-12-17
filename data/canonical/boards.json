@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "source": "board pages",
   "boards": [
     {
@@ -16,24 +16,31 @@
           "body": "Committee of Adjustment",
           "body_id": "adjustment",
           "source_kind": "board",
-          "agenda_url": null,
-          "minutes_url": null,
+          "agenda_url": "https://nipissingtownship.com/wp-content/uploads/2026/12/AGENDA-December-15-2026-COA.pdf",
+          "minutes_url": "https://nipissingtownship.com/wp-content/uploads/2026/12/Minutes-COA-December-15-2026.pdf",
           "package_url": null,
           "extra_docs": [
             {
               "label": "Public Notice: CAO PUBLIC NOTICE A2026 04",
               "url": "https://nipissingtownship.com/wp-content/uploads/2026/12/CAO-PUBLIC-NOTICE-A2026-04.pdf",
               "archived": "files/archive/boards/adjustment/2026/CAO-PUBLIC-NOTICE-A2026-04__bc451d8b.pdf"
+            },
+            {
+              "label": "Decision: Decision A2026 04",
+              "url": "https://nipissingtownship.com/wp-content/uploads/2026/12/Decision-A2026-04.pdf",
+              "archived": "files/archive/boards/adjustment/2026/Decision-A2026-04__4a804d18.pdf"
             }
           ],
-          "summary": null,
+          "summary": "# Committee of Adjustment Meeting Summary\n\n**Dec 15, 2026**\n\n## Key Decisions\n- Kristin Linklater appointed as Acting Secretary-Treasurer for this meeting\n- Approved minutes from the December 1, 2026 meeting\n- Granted Minor Variance Application A2026-04 for Patrick Barton to reduce the waterfront setback requirement for a sea container\n\n## Main Topics\n- The committee heard one minor variance application requesting permission to place a 40-foot by 8-foot sea container closer to the water than township rules normally allow\n- The applicant requested a setback of 23 metres from the water's edge instead of the required 30 metres\n- The committee determined the proposal met the legal tests required to approve a minor variance\n\n## Notable Items\n- Applicant must obtain all necessary permits before proceeding with the work\n- Committee member Jake Barton recused himself from the decision because the applicant is his father\n- Meeting was held in person at the Township of Nipissing Community Centre and livestreamed on YouTube\n- Meeting lasted 4 minutes (6:00 p.m. to 6:04 p.m.)",
           "events": [],
           "cancelled": false,
           "rescheduled": false,
           "postponed": false,
           "is_future": false,
           "all_agendas": true,
-          "video_url": "https://www.youtube.com/watch?v=qPqLDVGIOfs"
+          "video_url": "https://www.youtube.com/watch?v=qPqLDVGIOfs",
+          "agenda_archived": "files/archive/boards/adjustment/2026/AGENDA-December-15-2026-COA__ddbbfd1e.pdf",
+          "minutes_archived": "files/archive/boards/adjustment/2026/Minutes-COA-December-15-2026__76b13e51.pdf"
         },
         {
           "date": "2026-12-01",
@@ -47,7 +54,7 @@
           "body_id": "adjustment",
           "source_kind": "board",
           "agenda_url": "https://nipissingtownship.com/wp-content/uploads/2026/11/AGENDA-December-1-2026-COA-1.pdf",
-          "minutes_url": null,
+          "minutes_url": "https://nipissingtownship.com/wp-content/uploads/2026/12/Minutes-COA-December-1-2026.pdf",
           "package_url": null,
           "extra_docs": [
             {
@@ -66,7 +73,7 @@
               "archived": "files/archive/boards/adjustment/2026/Decision-A206-03__6515762c.pdf"
             }
           ],
-          "summary": null,
+          "summary": "# Committee of Adjustment Meeting Summary\n\n**Dec 1, 2026**\n\n## Key Decisions\n- Approved Minor Variance Application A2026-03 for property owner Jeff Warner\n- Granted reduction of water yard setback from 30 metres to 22 metres to allow construction of a one-storey dwelling and associated decks\n- Confirmed legal non-complying status of existing frame shed (13.4 m²)\n- Adopted October 6, 2026 Committee of Adjustment meeting minutes\n\n## Main Topics\n- Reviewed and approved a minor variance request from Jeff Warner to reduce the required distance from water for a new residential building\n- The applicant must remove an existing 1.24m × 1.24m privy as part of the approval conditions\n\n## Notable Items\n- Applicant must obtain all necessary permits before proceeding with construction\n- Variance was approved because it met the four legal tests required for minor variances\n- Meeting was held in person at the Township of Nipissing Community Centre and livestreamed on YouTube",
           "events": [],
           "cancelled": false,
           "rescheduled": false,
@@ -74,7 +81,8 @@
           "is_future": false,
           "agenda_archived": "files/archive/boards/adjustment/2026/AGENDA-December-1-2026-COA__0c8ecb7c.pdf",
           "all_agendas": true,
-          "video_url": "https://www.youtube.com/watch?v=G_lG6B6KXr8"
+          "video_url": "https://www.youtube.com/watch?v=G_lG6B6KXr8",
+          "minutes_archived": "files/archive/boards/adjustment/2026/Minutes-COA-December-1-2026__b39a6edf.pdf"
         },
         {
           "date": "2026-10-06",
@@ -342,12 +350,12 @@
               "archived": "files/archive/boards/adjustment/2026/A2026-01-Decision-Morin-1__47f0aa13.pdf"
             },
             {
-              "label": "CAO PUBLIC NOTICE A2026 01 (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version",
+              "label": "CAO PUBLIC NOTICE A2026 01 (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version",
               "url": "https://nipissingtownship.com/wp-content/uploads/2026/06/CAO-PUBLIC-NOTICE-A2026-01.pdf",
               "archived": "files/archive/boards/adjustment/2026/CAO-PUBLIC-NOTICE-A2026-01__45298a92.pdf"
             },
             {
-              "label": "CAO PUBLIC NOTICE A2026 01 (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version)",
+              "label": "CAO PUBLIC NOTICE A2026 01 (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version (earlier version)",
               "url": "https://nipissingtownship.com/wp-content/uploads/2026/02/CAO-PUBLIC-NOTICE-A2026-01.pdf",
               "archived": "files/archive/boards/adjustment/2026/CAO-PUBLIC-NOTICE-A2026-01__4cd836b0.pdf"
             }
@@ -4726,7 +4734,7 @@
           "municipality": "Municipality of Powassan"
         }
       ],
-      "members_checked": "2026-12-16",
+      "members_checked": "2026-12-17",
       "drive_folders": {
         "agenda": "https://drive.google.com/drive/folders/1Z6dnutXqtE9px7DQC1Jt6zG4O0M1cK4n",
         "minutes": "https://drive.google.com/drive/folders/1ZGer-dtqzuCqskaGW_sbzwlD-A4cka2E"

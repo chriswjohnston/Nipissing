@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "bodies": {
     "council": {
       "meetings": 235,
@@ -133,15 +133,12 @@
     "adjustment": {
       "meetings": 38,
       "totals": {
-        "no_agenda": 6,
         "duplicate_docs": 1,
         "no_minutes": 4,
-        "no_video": 2
+        "no_video": 2,
+        "no_agenda": 5
       },
       "issues": {
-        "2026-12-15 Board": {
-          "no_agenda": true
-        },
         "2026-02-17 Board": {
           "duplicate_docs": {
             "count": 1,
