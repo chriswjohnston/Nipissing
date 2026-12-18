@@ -115,6 +115,20 @@
       "cancelled": false
     },
     {
+      "date": "2027-07-13",
+      "display_date": "Jul 13, 2027",
+      "year": 2027,
+      "meeting_type": "Regular",
+      "title": "",
+      "agenda_url": null,
+      "minutes_url": null,
+      "package_url": null,
+      "extra_docs": [],
+      "video_url": null,
+      "summary": null,
+      "cancelled": false
+    },
+    {
       "date": "2027-06-22",
       "display_date": "Jun 22, 2027",
       "year": 2027,
@@ -507,20 +521,6 @@
       "agenda_archived": "files/archive/meetings/2026/July-14-2026-Agenda__b9fbdf53.pdf",
       "package_archived": "https://github.com/chriswjohnston/Nipissing/releases/download/document-archive/Agenda-Package-July-14-2026-2__5c1bf541.pdf",
       "minutes_archived": "files/archive/meetings/2026/Minutes-July-14-2026__88ca223c.pdf"
-    },
-    {
-      "date": "2026-07-13",
-      "display_date": "Jul 13, 2026",
-      "year": 2026,
-      "meeting_type": "Regular",
-      "title": "",
-      "agenda_url": null,
-      "minutes_url": null,
-      "package_url": null,
-      "extra_docs": [],
-      "video_url": null,
-      "summary": null,
-      "cancelled": false
     },
     {
       "date": "2026-06-30",

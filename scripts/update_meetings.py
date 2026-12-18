@@ -65,6 +65,29 @@ def classify_link(label: str, url: str) -> str:
     return "extra"
 
 
+# The Township's own page sometimes carries typos. Each entry maps a date as
+# printed on the page to the date it was meant to be. Remove an entry once the
+# Township fixes its page (it is harmless to leave: it only matches that date).
+#  - "July 13, 2026" sits under the "July 2027" heading; R2026-245 (Dec 1,
+#    2026) sets the 2027 schedule with July 13, 2027. No council meeting was
+#    held July 13, 2026 (the real one was July 14).
+DATE_CORRECTIONS = {"2026-07-13": "2027-07-13"}
+
+
+def drop_phantoms(meetings: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    """Remove carried-forward records for typo'd dates (no documents, no video),
+    so a corrected date doesn't leave its mistaken twin behind."""
+    out = []
+    for m in meetings:
+        if (m.get("date") in DATE_CORRECTIONS
+                and not (m.get("agenda_url") or m.get("minutes_url")
+                         or m.get("package_url") or m.get("video_url")
+                         or m.get("extra_docs") or m.get("summary"))):
+            continue
+        out.append(m)
+    return out
+
+
 def meeting_key(m: Dict[str, Any]) -> Tuple[str, str]:
     return (m["date"], m.get("meeting_type", "Regular"))
 
@@ -236,6 +259,9 @@ def extract_meetings(content: Tag) -> List[Dict[str, Any]]:
             f"{month.capitalize()} {int(day)}, {year}",
             "%B %d, %Y"
         )
+        fixed = DATE_CORRECTIONS.get(dt.strftime("%Y-%m-%d"))
+        if fixed:
+            dt = datetime.strptime(fixed, "%Y-%m-%d")
 
         meeting_type, cancelled = flags_from_context(context_text)
         if meeting_type == "Regular" and "special" in " ".join(pending).lower():
@@ -572,7 +598,7 @@ def main() -> None:
     else:
         existing_meetings = payload.get("meetings", [])
 
-    existing_meetings = relabel_specials(existing_meetings)
+    existing_meetings = relabel_specials(drop_phantoms(existing_meetings))
     final_meetings = merge_meetings(scraped_meetings, existing_meetings)
 
     previous_meetings: List[Dict[str, Any]] = []
