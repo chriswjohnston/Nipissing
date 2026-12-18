@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "source": "https://nipissingtownship.com/by-law/by-laws/",
   "bylaws": [
     {
@@ -4815,7 +4815,7 @@
       "year": 2019,
       "title": "Minimum Maintenance Standards – Roads",
       "date_passed": "2019-11-19",
-      "pdf_url": "https://nipissingtownship.com/wp-content/uploads/2026/07/2019-41.pdf",
+      "pdf_url": "https://nipissingtownship.com/wp-content/uploads/2026/12/2019-41-Adopt-MMS-for-Municipal-Highways-Consolidated.pdf",
       "page_url": "https://nipissingtownship.com/by-law/by-laws/",
       "source": "bylaws_page",
       "status": "approved",
@@ -4845,11 +4845,16 @@
           "label": "Earlier upload (2026-05-20): 2019-41-Adopt-MMS-for-Municipal-Highways.pdf",
           "url": "https://nipissingtownship.com/wp-content/uploads/2026/05/2019-41-Adopt-MMS-for-Municipal-Highways.pdf",
           "archived": "files/archive/bylaws/2019/2019-41-Adopt-MMS-for-Municipal-Highways__84e8a753.pdf"
+        },
+        {
+          "label": "Earlier upload (2026-07-10): 2019-41.pdf",
+          "url": "https://nipissingtownship.com/wp-content/uploads/2026/07/2019-41.pdf",
+          "archived": "files/archive/bylaws/2019/2019-41__fa43d965.pdf"
         }
       ],
       "pdf_source": "township_site",
-      "pdf_url_archived": "files/archive/bylaws/2019/2019-41__fa43d965.pdf",
-      "date_passed_source": "pdf"
+      "date_passed_source": "pdf",
+      "pdf_url_archived": "files/archive/bylaws/2019/2019-41-Adopt-MMS-for-Municipal-Highways-Consolidated__91350d70.pdf"
     },
     {
       "number": "2017-04",
