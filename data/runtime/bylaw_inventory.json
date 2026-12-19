@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-18",
-  "site_pdfs_scanned": 580,
+  "checked": "2026-12-19",
+  "site_pdfs_scanned": 581,
   "bylaws": {
     "1088": {
       "in_archive": true,
@@ -255,20 +255,33 @@
     "2019-41": {
       "in_archive": true,
       "archive_title": "Minimum Maintenance Standards",
-      "archive_pdf": "https://nipissingtownship.com/wp-content/uploads/2026/12/2019-41-Adopt-MMS-for-Municipal-Highways-Consolidated.pdf",
+      "archive_pdf": "https://nipissingtownship.com/wp-content/uploads/2026/12/2019-41-Adopt-MMS-for-Municipal-Highways-Consolidated-with-maps.pdf",
       "archive_source": "bylaws_page",
       "site_files": [
+        {
+          "url": "https://nipissingtownship.com/wp-content/uploads/2026/12/2019-41-Adopt-MMS-for-Municipal-Highways-Consolidated-with-maps.pdf",
+          "title": "2019-41 Adopt MMS for Municipal Highways Consolidated with maps",
+          "uploaded": "2026-12-18",
+          "in_media_library": true,
+          "found_on": [
+            "By-Laws & Enforcement | https://nipissingtownship.com/by-law/by-laws/",
+            "Roads | https://nipissingtownship.com/public-works/roads/"
+          ],
+          "link_texts": [
+            "2019-41",
+            "2019-41 – Minimum Maintenance Standards"
+          ],
+          "numbers": [
+            "2019-41"
+          ]
+        },
         {
           "url": "https://nipissingtownship.com/wp-content/uploads/2026/12/2019-41-Adopt-MMS-for-Municipal-Highways-Consolidated.pdf",
           "title": "2019-41 Adopt MMS for Municipal Highways Consolidated",
           "uploaded": "2026-12-18",
           "in_media_library": true,
-          "found_on": [
-            "By-Laws & Enforcement | https://nipissingtownship.com/by-law/by-laws/"
-          ],
-          "link_texts": [
-            "2019-41"
-          ],
+          "found_on": [],
+          "link_texts": [],
           "numbers": [
             "2019-41"
           ]
@@ -278,12 +291,8 @@
           "title": "2019-41",
           "uploaded": "2026-07-10",
           "in_media_library": true,
-          "found_on": [
-            "Roads | https://nipissingtownship.com/public-works/roads/"
-          ],
-          "link_texts": [
-            "2019-41 – Minimum Maintenance Standards"
-          ],
+          "found_on": [],
+          "link_texts": [],
           "numbers": [
             "2019-41"
           ]
