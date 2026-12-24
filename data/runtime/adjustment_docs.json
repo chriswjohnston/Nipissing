@@ -1930,10 +1930,14 @@
       "date": "2026-12-15",
       "date_source": "filename+pdf",
       "archived": "files/archive/boards/adjustment/2026/Minutes-COA-December-15-2026__76b13e51.pdf"
+    },
+    "https://nipissingtownship.com/wp-content/uploads/2026/12/CEMETERY-Committee-AGENDA-January-2027.pdf": {
+      "status": "not-coa",
+      "checked": "2026-12-24"
     }
   },
   "meta": {
-    "wayback_checked": "2026-12-17",
+    "wayback_checked": "2026-12-24",
     "wayback_pages_checked": "2026-12-20",
     "snapshot_queue": [],
     "snapshots_seen": [
