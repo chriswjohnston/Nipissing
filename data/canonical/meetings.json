@@ -288,13 +288,14 @@
       "year": 2027,
       "meeting_type": "Regular",
       "title": "",
-      "agenda_url": null,
+      "agenda_url": "https://nipissingtownship.com/wp-content/uploads/2026/12/Agenda-January-5-2027.pdf",
       "minutes_url": null,
       "package_url": null,
       "extra_docs": [],
       "video_url": null,
       "summary": null,
-      "cancelled": false
+      "cancelled": false,
+      "agenda_archived": "files/archive/meetings/2027/Agenda-January-5-2027__e928b0b9.pdf"
     },
     {
       "date": "2026-12-15",
