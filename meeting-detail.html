@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="shared.css?v=8610d98b9f">
+<link rel="stylesheet" href="shared.css?v=18b06fb637">
 </head>
 <body>
 
@@ -61,6 +61,11 @@
         <div class="summary-body" id="summary-content"></div>
         <p class="ai-note">Written by AI from the minutes. The minutes are the official record.</p>
       </div>
+      <section id="chapters-section" hidden aria-labelledby="chap-title" style="margin-top:40px">
+        <h2 class="section-title" id="chap-title">In the recording</h2>
+        <p class="section-note">Chapters from the YouTube recording. Each one opens the video at that point.</p>
+        <div id="chapter-lists"></div>
+      </section>
       <section id="decisions-section" hidden aria-labelledby="dec-title" style="margin-top:40px">
         <h2 class="section-title" id="dec-title">Decisions at this meeting</h2>
         <p class="section-note">In council’s own words, from the minutes.</p>
@@ -115,7 +120,7 @@
 </footer>
 <!-- /chrome:footer -->
 
-<script src="shared.js?v=e8cab7aa16"></script>
+<script src="shared.js?v=30b94c4d3b"></script>
 
 <script>
 
@@ -291,6 +296,16 @@ async function init(){
     : (called_off
         ? `<p class="empty-note">No documents. The meeting was ${called_off}.</p>`
         : '<p class="empty-note">The township hasn’t posted documents for this meeting yet.</p>');
+
+  // Chapters the township added to its recordings (video_chapters.json).
+  try {
+    const chapters = await (await fetch('data/canonical/video_chapters.json', {cache: 'no-cache'})).json();
+    const html = videos.map(v => chapterListHtml(v, chapters, videos.length > 1)).join('');
+    if (html) {
+      document.getElementById('chapter-lists').innerHTML = html;
+      document.getElementById('chapters-section').hidden = false;
+    }
+  } catch (e) { /* no chapters yet */ }
 
   // Council decisions made at this meeting (resolutions and by-laws).
   if((meeting.body_id || 'council') === 'council'){

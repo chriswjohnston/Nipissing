@@ -144,6 +144,20 @@ function meetingVideos(meeting) {
   }));
 }
 
+// The chapter list of one recording (an entry from meetingVideos), each line
+// linking to that moment on YouTube. chapters is video_chapters.json.
+function chapterListHtml(video, chapters, showPart) {
+  const id = (String(video?.url || '').match(/(?:[?&]v=|youtu\.be\/)([\w-]{6,})/) || [])[1];
+  const list = (id && chapters?.[id]) || [];
+  if (!list.length) return '';
+  const clock = s => {
+    const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60, pad = n => String(n).padStart(2, '0');
+    return h ? `${h}:${pad(m)}:${pad(s % 60)}` : `${m}:${pad(s % 60)}`;
+  };
+  const rows = list.map(c => `<li><a href="https://www.youtube.com/watch?v=${id}&amp;t=${Number(c.start)}s" target="_blank" rel="noopener"><span class="chapter-time">${clock(c.start)}</span><span>${escHtml(c.title)}</span></a></li>`).join('');
+  return `${showPart ? `<h3 class="pkg-sub">${escHtml(video.label.replace('Video, part', 'Part'))}</h3>` : ''}<ol class="chapter-list">${rows}</ol>`;
+}
+
 // --- Notices -------------------------------------------------------------------
 // Notices the township posted to its news page, kept as a running history
 // (data/canonical/notices.json). A notice is never removed from the record,
