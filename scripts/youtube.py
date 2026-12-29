@@ -44,6 +44,9 @@ CACHE = Path("data/runtime/youtube_cache.json")
 # Records when a full API backfill has completed, so later runs only read the
 # newest page(s) instead of the whole channel history every time.
 BACKFILL_STATE = Path("data/runtime/youtube_backfill.json")
+# Chapter lists by video ID, shown on meeting pages. Part of the permanent
+# record: an entry is updated when the Township edits it, never removed.
+CHAPTERS = Path("data/canonical/video_chapters.json")
 _BACKFILL_DONE_THIS_RUN = False
 LOCAL_TZ = ZoneInfo("America/Toronto")
 
@@ -220,6 +223,69 @@ def backfill_from_api(cache: Dict[str, Dict[str, Any]]) -> int:
         # Never log the URL: it contains the key.
         print(f"  Warning: YouTube API backfill failed ({type(ex).__name__})")
     return added
+
+
+# "0:00 Call to order", "1:02:15 - By-laws", "(12:30) Delegations"
+CHAPTER_RE = re.compile(
+    r"^\s*[\(\[]?((?:\d{1,2}:)?\d{1,2}:\d{2})[\)\]]?\s*[-\u2013\u2014:|]?\s*(\S.*?)\s*$")
+
+
+def parse_chapters(description: str) -> List[Dict[str, Any]]:
+    """
+    [{start: seconds, title}] from the timestamp lines of a video description.
+    Follows YouTube's own rule for chapters (the first is at 0:00, at least
+    three, in order), so a stray time in the text is not read as a chapter.
+    """
+    out: List[Dict[str, Any]] = []
+    for line in (description or "").splitlines():
+        m = CHAPTER_RE.match(line)
+        if not m:
+            continue
+        seconds = 0
+        for part in m.group(1).split(":"):
+            seconds = seconds * 60 + int(part)
+        out.append({"start": seconds, "title": m.group(2)})
+    starts = [c["start"] for c in out]
+    if len(out) < 3 or starts[0] != 0 or any(b <= a for a, b in zip(starts, starts[1:])):
+        return []
+    return out
+
+
+def refresh_chapters(cache: Dict[str, Dict[str, Any]]) -> int:
+    """
+    Read every cached video's description (YouTube Data API, needs
+    YOUTUBE_API_KEY) and save the chapter lists to CHAPTERS. All videos are
+    read each run because chapters can be added long after a meeting; the cost
+    is 1 quota unit per 50 videos. Returns how many lists were new or changed.
+    """
+    key = os.environ.get("YOUTUBE_API_KEY", "").strip()
+    if not key:
+        print("  Chapters: no YOUTUBE_API_KEY, skipped")
+        return 0
+    saved = _load(CHAPTERS, {})
+    ids = sorted(cache)
+    changed = 0
+    for i in range(0, len(ids), 50):
+        try:
+            r = requests.get("https://www.googleapis.com/youtube/v3/videos",
+                             params={"part": "snippet", "id": ",".join(ids[i:i + 50]),
+                                     "key": key}, timeout=20)
+            r.raise_for_status()
+            items = r.json().get("items", [])
+        except Exception as ex:
+            # Never log the URL: it contains the key.
+            print(f"  Warning: could not read video descriptions ({type(ex).__name__})")
+            continue
+        for item in items:
+            chapters = parse_chapters((item.get("snippet") or {}).get("description", ""))
+            vid = item.get("id")
+            if vid and chapters and saved.get(vid) != chapters:
+                saved[vid] = chapters
+                changed += 1
+    if changed:
+        _save(CHAPTERS, dict(sorted(saved.items())))
+    print(f"  Chapters: {len(saved)} video(s) have them ({changed} new or changed)")
+    return changed
 
 
 def refresh() -> Dict[str, Dict[str, Any]]:

@@ -375,6 +375,11 @@ a.amend-mark:hover{text-decoration:underline}
 .decision-group-sub a{font-weight:600;text-decoration:none}
 .decision-group-sub a:hover{text-decoration:underline}
 .group-note{color:var(--muted)}
+.chapter-list{list-style:none;border-top:2px solid var(--ink)}
+.chapter-list li{border-bottom:1px solid var(--rule)}
+.chapter-list a{display:flex;gap:16px;align-items:baseline;min-height:44px;padding:10px 4px;color:var(--ink);text-decoration:none}
+.chapter-list a:hover{background:var(--ledger-tint);color:var(--ink)}
+.chapter-time{flex:0 0 5.5em;color:var(--ledger);font-weight:600;font-variant-numeric:tabular-nums}
 .decision-list{list-style:none;border-top:2px solid var(--ink)}
 .decision-row{display:grid;grid-template-columns:136px minmax(0,1fr);gap:4px 24px;padding:14px 0;border-bottom:1px solid var(--rule);align-items:baseline}
 .decision-num{font-weight:600;text-decoration:none;font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}

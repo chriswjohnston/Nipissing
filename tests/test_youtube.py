@@ -101,5 +101,20 @@ class SecondRecording(unittest.TestCase):
         self.assertNotIn("videos", spec)
 
 
+class Chapters(unittest.TestCase):
+    def test_reads_timestamp_lines(self):
+        text = "Agenda\n0:00 Call to order\n(12:30) Delegations\n1:02:15 - By-laws\n"
+        self.assertEqual(youtube.parse_chapters(text), [
+            {"start": 0, "title": "Call to order"},
+            {"start": 750, "title": "Delegations"},
+            {"start": 3735, "title": "By-laws"},
+        ])
+
+    def test_times_that_are_not_chapters_are_ignored(self):
+        self.assertEqual(youtube.parse_chapters("6:00 pm start\n7:30 pm break\n9:00 pm end"), [])
+        self.assertEqual(youtube.parse_chapters("0:00 Start\n5:00 One more"), [])
+        self.assertEqual(youtube.parse_chapters(""), [])
+
+
 if __name__ == "__main__":
     unittest.main()

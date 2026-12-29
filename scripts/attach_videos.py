@@ -94,6 +94,7 @@ def main() -> None:
     print("=" * 60)
     cache = json.loads((ROOT / youtube.CACHE).read_text(encoding="utf-8")) \
         if (ROOT / youtube.CACHE).exists() else {}
+    youtube.refresh_chapters(cache)
     meetings_payload = json.loads(MEETINGS_FILE.read_text(encoding="utf-8"))
     council = meetings_payload["meetings"] if isinstance(meetings_payload, dict) else meetings_payload
     boards_payload = json.loads(BOARDS_FILE.read_text(encoding="utf-8"))
