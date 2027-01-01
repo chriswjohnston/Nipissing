@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "bodies": {
     "council": {
       "meetings": 235,
@@ -237,11 +237,14 @@
       "meetings": 21,
       "totals": {
         "no_agenda": 1,
-        "no_minutes": 1
+        "no_minutes": 2
       },
       "issues": {
         "2026-12-21 Board": {
           "no_agenda": true
+        },
+        "2026-11-16 Board": {
+          "no_minutes": true
         },
         "2026-09-21 Board": {
           "no_minutes": true
